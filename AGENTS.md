@@ -3,9 +3,50 @@
 Каталог установленных навыков для AI-агента (Claude Code / Claude.ai / совместимых сред).
 Все навыки расположены в `/home/z/my-project/skills/`.
 
+**Всего навыков: 117** | **Категорий: 11** | **Файлов: 4000+**
+
 ---
 
-## Установленные навыки (10 шт.)
+## Документация проекта
+
+| Файл | Назначение |
+|------|-----------|
+| **[DEVELOPMENT.md](./DEVELOPMENT.md)** | Мастер-логика: архитектура, quality gates, пайплайны, антипаттерны |
+| **[WORKFLOWS.md](./WORKFLOWS.md)** | 10 готовых сценариев: копируй промпт → вставь → получи результат |
+| **[AGENTS.md](./AGENTS.md)** | Этот файл: каталог навыков с описаниями и примерами |
+
+---
+
+## Быстрый старт
+
+```
+1. Прочитай DEVELOPMENT.md — пойми систему
+2. Выбери сценарий из WORKFLOWS.md — под свою задачу
+3. Обратись к навыку по имени: "Используй grill-me"
+```
+
+---
+
+## Ключевые навыки (Tier 1 — Core)
+
+Эти навыки образуют ядро системы и обязательны для любого проекта:
+
+| Навык | Роль | Когда |
+|-------|------|-------|
+| `orchestrator-agent` | Координатор | Сложные задачи, мульти-агентная работа |
+| `superpowers` | Методология | Планирование, TDD, code review, debugging |
+| `spec-kit` | Спецификации | Spec-Driven Development |
+| `writing-plans` | Планирование | Детальные планы с задачами |
+| `handoff` | Персистентность | Контекст между сессиями |
+| `playwright-skill` | QA | Браузерное тестирование |
+| `coderabbit-skills` | Review | Автоматический code review |
+| `grill-me` | Валидация | Стресстест идей |
+
+Подробно про все 117 навыков — в [DEVELOPMENT.md](./DEVELOPMENT.md#карта-навыков-по-категориям).
+
+---
+
+## Навыки-ядро (подробно)
 
 ### 1. grill-me
 
@@ -363,3 +404,15 @@ GATHER → DECOMPOSE → DEBATE → DELEGATE → EXECUTE → REFLECT → SYNTHES
 4. Для playwright-skill — потребуется предварительная установка: `cd skills/playwright-skill && npm run setup`.
 5. Для last30days — для расширенных источников требуются API-ключи (базовые Reddit, HN, Polymarket работают без ключей).
 6. Для orchestrator-agent — загрузите `SYSTEM_PROMPT_FINAL.md` как system prompt или используйте Python-скелет. Адаптации для OpenAI Agents SDK, CrewAI и LangGraph — в `frameworks/`.
+
+---
+
+## Дополнительные ресурсы
+
+- **[DEVELOPMENT.md](./DEVELOPMENT.md)** — полная мастер-логика: архитектура системы, матрица оркестрации, 5 Quality Gates, 7 пайплайнов, 10 антипаттернов
+- **[WORKFLOWS.md](./WORKFLOWS.md)** — 10 практических сценариев с готовыми промптами (копируй и вставляй)
+- **[skills/orchestrator-agent/SKILL.md](./skills/orchestrator-agent/SKILL.md)** — документация мульти-агентной оркестрации
+- **[skills/superpowers/](./skills/superpowers/)** — 14 поднавыков разработки (TDD, brainstorming, debugging, git-worktrees)
+- **[skills/spec-kit/](./skills/spec-kit/)** — Spec-Driven Development от GitHub (9 slash-команд, 30+ интеграций)
+- **[skills/agency-agents/](./skills/agency-agents/)** — 200+ AI-агентов-специалистов (14 дивизионов)
+- **[skills/last30days/](./skills/last30days/)** — ресерч за 30 дней из 14+ источников
