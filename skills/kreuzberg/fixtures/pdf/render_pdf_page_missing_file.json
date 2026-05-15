@@ -1,0 +1,19 @@
+{
+  "id": "render_pdf_page_missing_file",
+  "category": "pdf",
+  "description": "render_pdf_page_to_png: missing file",
+  "call": "render_pdf_page_to_png",
+  "skip": {
+    "skip_languages": ["rust"],
+    "reason": "bytes arg type loads file at test-run time; missing-file error path not expressible via Rust fixture path"
+  },
+  "input": {
+    "pdf_path": "nonexistent/file.pdf",
+    "page_index": 0
+  },
+  "assertions": [
+    {
+      "type": "error"
+    }
+  ]
+}

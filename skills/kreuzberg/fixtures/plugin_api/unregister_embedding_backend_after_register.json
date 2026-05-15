@@ -1,0 +1,40 @@
+{
+  "id": "unregister_embedding_backend_after_register",
+  "category": "plugin_api",
+  "description": "unregister_embedding_backend",
+  "call": "unregister_embedding_backend",
+  "input": {
+    "name": "test-embedding-backend"
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "skip": {
+    "languages": [
+      "rust",
+      "python",
+      "node",
+      "go",
+      "ruby",
+      "php",
+      "java",
+      "csharp",
+      "kotlin",
+      "kotlin_android",
+      "swift",
+      "dart",
+      "wasm",
+      "r",
+      "elixir",
+      "zig",
+      "ffi"
+    ],
+    "reason": "Trait-bridge fixture support deferred to alef-e2e v0.14.5+"
+  },
+  "tags": [
+    "plugin-lifecycle",
+    "trait-bridge"
+  ]
+}

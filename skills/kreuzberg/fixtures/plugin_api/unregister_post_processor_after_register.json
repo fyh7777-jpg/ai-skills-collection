@@ -1,0 +1,40 @@
+{
+  "id": "unregister_post_processor_after_register",
+  "category": "plugin_api",
+  "description": "unregister_post_processor",
+  "call": "unregister_post_processor",
+  "input": {
+    "name": "test-processor"
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    }
+  ],
+  "skip": {
+    "languages": [
+      "rust",
+      "python",
+      "node",
+      "go",
+      "ruby",
+      "php",
+      "java",
+      "csharp",
+      "kotlin",
+      "kotlin_android",
+      "swift",
+      "dart",
+      "wasm",
+      "r",
+      "elixir",
+      "zig",
+      "ffi"
+    ],
+    "reason": "Trait-bridge fixture support deferred to alef-e2e v0.14.5+"
+  },
+  "tags": [
+    "plugin-lifecycle",
+    "trait-bridge"
+  ]
+}

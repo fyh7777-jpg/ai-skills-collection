@@ -1,0 +1,22 @@
+{
+  "name": "kreuzberg-root",
+  "version": "5.0.0-rc.1",
+  "private": true,
+  "scripts": {
+    "typecheck": "pnpm -r --if-present run typecheck"
+  },
+  "devDependencies": {
+    "@emnapi/core": "^1.10.0",
+    "@emnapi/runtime": "1.10.0",
+    "@vitest/coverage-v8": "^4.1.6",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.6"
+  },
+  "packageManager": "pnpm@11.1.2+sha512.415a1cc25974731e75455c1468371be74c5aa5fb7621b50d4056d222451609f11412f23fd602e6169f1e060466641f798597e1be961a10688836a67b16569499",
+  "pnpm": {
+    "overrides": {
+      "glob": "10.5.0"
+    }
+  }
+}

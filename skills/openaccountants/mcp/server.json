@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.openaccountants/openaccountants-mcp",
+  "description": "Open-source tax skills for AI across 134 countries.",
+  "version": "0.1.1",
+  "homepage": "https://openaccountants.com",
+  "repository": {
+    "url": "https://github.com/openaccountants/openaccountants.git",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "openaccountants-mcp",
+      "version": "0.1.1",
+      "runtimeHint": "python",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

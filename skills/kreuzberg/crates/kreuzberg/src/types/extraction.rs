@@ -1,0 +1,729 @@
+//! Core extraction types and results.
+
+use bytes::Bytes;
+use serde::{Deserialize, Serialize};
+use std::borrow::Cow;
+use std::collections::HashMap;
+
+use super::djot::DjotContent;
+use super::document_structure::DocumentStructure;
+use super::metadata::Metadata;
+use super::ocr_elements::OcrElement;
+use super::page::PageContent;
+use super::tables::Table;
+
+/// How the extracted text was produced.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "api", derive(utoipa::ToSchema))]
+#[serde(rename_all = "snake_case")]
+pub enum ExtractionMethod {
+    Native,
+    Ocr,
+    Mixed,
+}
+
+impl ExtractionMethod {
+    pub fn as_str(self) -> &'static str {
+        match self {
+            Self::Native => "native",
+            Self::Ocr => "ocr",
+            Self::Mixed => "mixed",
+        }
+    }
+
+    pub fn used_ocr(self) -> bool {
+        !matches!(self, Self::Native)
+    }
+
+    pub(crate) fn from_metadata_value(value: &str) -> Option<Self> {
+        match value {
+            "native" => Some(Self::Native),
+            "ocr" => Some(Self::Ocr),
+            "mixed" => Some(Self::Mixed),
+            _ => None,
+        }
+    }
+}
+
+/// General extraction result used by the core extraction API.
+///
+/// This is the main result type returned by all extraction functions.
+#[derive(Debug, Clone, Default, Serialize, Deserialize)]
+#[cfg_attr(feature = "api", derive(utoipa::ToSchema))]
+#[cfg_attr(feature = "api", schema(no_recursion))]
+pub struct ExtractionResult {
+    pub content: String,
+    #[cfg_attr(feature = "api", schema(value_type = String))]
+    pub mime_type: Cow<'static, str>,
+    pub metadata: Metadata,
+    /// Extraction strategy used to produce the returned text.
+    ///
+    /// Populated when the extractor can reliably distinguish native text extraction,
+    /// OCR-only extraction, or mixed native/OCR output.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    #[serde(default)]
+    pub extraction_method: Option<ExtractionMethod>,
+    pub tables: Vec<Table>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub detected_languages: Option<Vec<String>>,
+
+    /// Text chunks when chunking is enabled.
+    ///
+    /// When chunking configuration is provided, the content is split into
+    /// overlapping chunks for efficient processing. Each chunk contains the text,
+    /// optional embeddings (if enabled), and metadata about its position.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub chunks: Option<Vec<Chunk>>,
+
+    /// Extracted images from the document.
+    ///
+    /// When image extraction is enabled via `ImageExtractionConfig`, this field
+    /// contains all images found in the document with their raw data and metadata.
+    /// Each image may optionally contain a nested `ocr_result` if OCR was performed.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub images: Option<Vec<ExtractedImage>>,
+
+    /// Per-page content when page extraction is enabled.
+    ///
+    /// When page extraction is configured, the document is split into per-page content
+    /// with tables and images mapped to their respective pages.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub pages: Option<Vec<PageContent>>,
+
+    /// Semantic elements when element-based result format is enabled.
+    ///
+    /// When result_format is set to ElementBased, this field contains semantic
+    /// elements with type classification, unique identifiers, and metadata for
+    /// Unstructured-compatible element-based processing.
+    #[serde(skip_serializing_if = "Option::is_none", default)]
+    pub elements: Option<Vec<Element>>,
+
+    /// Rich Djot content structure (when extracting Djot documents).
+    ///
+    /// When extracting Djot documents with structured extraction enabled,
+    /// this field contains the full semantic structure including:
+    /// - Block-level elements with nesting
+    /// - Inline formatting with attributes
+    /// - Links, images, footnotes
+    /// - Math expressions
+    /// - Complete attribute information
+    ///
+    /// The `content` field still contains plain text for backward compatibility.
+    ///
+    /// Always `None` for non-Djot documents.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    #[serde(default)]
+    pub djot_content: Option<DjotContent>,
+
+    /// OCR elements with full spatial and confidence metadata.
+    ///
+    /// When OCR is performed with element extraction enabled, this field contains
+    /// the structured representation of detected text including:
+    /// - Bounding geometry (rectangles or quadrilaterals)
+    /// - Confidence scores (detection and recognition)
+    /// - Rotation information
+    /// - Hierarchical relationships (Tesseract only)
+    ///
+    /// This field preserves all metadata that would otherwise be lost when
+    /// converting to plain text or markdown output formats.
+    ///
+    /// Only populated when `OcrElementConfig.include_elements` is true.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    #[serde(default)]
+    pub ocr_elements: Option<Vec<OcrElement>>,
+
+    /// Structured document tree (when document structure extraction is enabled).
+    ///
+    /// When `include_document_structure` is true in `ExtractionConfig`, this field
+    /// contains the full hierarchical representation of the document including:
+    /// - Heading-driven section nesting
+    /// - Table grids with cell-level metadata
+    /// - Content layer classification (body, header, footer, footnote)
+    /// - Inline text annotations (formatting, links)
+    /// - Bounding boxes and page numbers
+    ///
+    /// Independent of `result_format` — can be combined with Unified or ElementBased.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    #[serde(default)]
+    pub document: Option<DocumentStructure>,
+
+    /// Extracted keywords when keyword extraction is enabled.
+    ///
+    /// When keyword extraction (RAKE or YAKE) is configured, this field contains
+    /// the extracted keywords with scores, algorithm info, and position data.
+    /// Previously stored in `metadata.additional["keywords"]`.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    #[serde(default)]
+    #[cfg(any(feature = "keywords-yake", feature = "keywords-rake"))]
+    pub extracted_keywords: Option<Vec<crate::keywords::Keyword>>,
+
+    /// Document quality score from quality analysis.
+    ///
+    /// A value between 0.0 and 1.0 indicating the overall text quality.
+    /// Previously stored in `metadata.additional["quality_score"]`.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    #[serde(default)]
+    pub quality_score: Option<f64>,
+
+    /// Non-fatal warnings collected during processing pipeline stages.
+    ///
+    /// Captures errors from optional pipeline features (embedding, chunking,
+    /// language detection, output formatting) that don't prevent extraction
+    /// but may indicate degraded results.
+    /// Previously stored as individual keys in `metadata.additional`.
+    #[serde(skip_serializing_if = "Vec::is_empty")]
+    #[serde(default)]
+    pub processing_warnings: Vec<ProcessingWarning>,
+
+    /// PDF annotations extracted from the document.
+    ///
+    /// When annotation extraction is enabled via `PdfConfig::extract_annotations`,
+    /// this field contains text notes, highlights, links, stamps, and other
+    /// annotations found in PDF documents.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    #[serde(default)]
+    pub annotations: Option<Vec<super::annotations::PdfAnnotation>>,
+
+    /// Nested extraction results from archive contents.
+    ///
+    /// When extracting archives, each processable file inside produces its own
+    /// full extraction result. Set to `None` for non-archive formats.
+    /// Use `max_archive_depth` in config to control recursion depth.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    #[serde(default)]
+    pub children: Option<Vec<ArchiveEntry>>,
+
+    /// URIs/links discovered during document extraction.
+    ///
+    /// Contains hyperlinks, image references, citations, email addresses, and
+    /// other URI-like references found in the document. Always extracted when
+    /// present in the source document.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    #[serde(default)]
+    pub uris: Option<Vec<super::uri::Uri>>,
+
+    /// Structured extraction output from LLM-based JSON schema extraction.
+    ///
+    /// When `structured_extraction` is configured in `ExtractionConfig`, the
+    /// extracted document content is sent to a VLM with the provided JSON schema.
+    /// The response is parsed and stored here as a JSON value matching the schema.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    #[serde(default)]
+    pub structured_output: Option<serde_json::Value>,
+
+    /// Code intelligence results from tree-sitter analysis.
+    ///
+    /// Populated when extracting source code files with the `tree-sitter` feature.
+    /// Contains metrics, structural analysis, imports/exports, comments,
+    /// docstrings, symbols, diagnostics, and optionally chunked code segments.
+    #[cfg(feature = "tree-sitter")]
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    #[cfg_attr(feature = "api", schema(value_type = Option<serde_json::Value>))]
+    pub code_intelligence: Option<tree_sitter_language_pack::ProcessResult>,
+
+    /// LLM token usage and cost data for all LLM calls made during this extraction.
+    ///
+    /// Contains one entry per LLM call. Multiple entries are produced when
+    /// VLM OCR, structured extraction, and/or LLM embeddings all run during
+    /// the same extraction.
+    ///
+    /// `None` when no LLM was used.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    #[serde(default)]
+    pub llm_usage: Option<Vec<LlmUsage>>,
+
+    /// Pre-rendered content in the requested output format.
+    ///
+    /// Populated during `derive_extraction_result` before tree derivation consumes
+    /// element data. `apply_output_format` swaps this into `content` at the end
+    /// of the pipeline, after post-processors have operated on plain text.
+    #[serde(skip)]
+    pub formatted_content: Option<String>,
+
+    /// Structured hOCR document for the OCR+layout pipeline.
+    ///
+    /// When tesseract produces hOCR output, the parsed `InternalDocument` carries
+    /// paragraph structure with bounding boxes and confidence scores. The layout
+    /// classification step enriches these elements before final rendering.
+    #[serde(skip)]
+    pub ocr_internal_document: Option<super::internal::InternalDocument>,
+}
+
+/// A single file extracted from an archive.
+///
+/// When archives (ZIP, TAR, 7Z, GZIP) are extracted with recursive extraction
+/// enabled, each processable file produces its own full `ExtractionResult`.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[cfg_attr(feature = "api", derive(utoipa::ToSchema))]
+pub struct ArchiveEntry {
+    /// Archive-relative file path (e.g. "folder/document.pdf").
+    pub path: String,
+    /// Detected MIME type of the file.
+    pub mime_type: String,
+    /// Full extraction result for this file.
+    pub result: Box<ExtractionResult>,
+}
+
+/// A non-fatal warning from a processing pipeline stage.
+///
+/// Captures errors from optional features that don't prevent extraction
+/// but may indicate degraded results.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[cfg_attr(feature = "api", derive(utoipa::ToSchema))]
+pub struct ProcessingWarning {
+    /// The pipeline stage or feature that produced this warning
+    /// (e.g., "embedding", "chunking", "language_detection", "output_format").
+    #[cfg_attr(feature = "api", schema(value_type = String))]
+    pub source: Cow<'static, str>,
+    /// Human-readable description of what went wrong.
+    #[cfg_attr(feature = "api", schema(value_type = String))]
+    pub message: Cow<'static, str>,
+}
+
+/// Token usage and cost data for a single LLM call made during extraction.
+///
+/// Populated when VLM OCR, structured extraction, or LLM-based embeddings
+/// are used. Multiple entries may be present when multiple LLM calls occur
+/// within one extraction (e.g. VLM OCR + structured extraction).
+#[derive(Debug, Clone, Default, Serialize, Deserialize)]
+#[cfg_attr(feature = "api", derive(utoipa::ToSchema))]
+pub struct LlmUsage {
+    /// The LLM model identifier (e.g. "openai/gpt-4o", "anthropic/claude-sonnet-4-20250514").
+    pub model: String,
+    /// The pipeline stage that triggered this LLM call
+    /// (e.g. "vlm_ocr", "structured_extraction", "embeddings").
+    pub source: String,
+    /// Number of input/prompt tokens consumed.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub input_tokens: Option<u64>,
+    /// Number of output/completion tokens generated.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub output_tokens: Option<u64>,
+    /// Total tokens (input + output).
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub total_tokens: Option<u64>,
+    /// Estimated cost in USD based on the provider's published pricing.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub estimated_cost: Option<f64>,
+    /// Why the model stopped generating (e.g. "stop", "length", "content_filter").
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub finish_reason: Option<String>,
+}
+
+/// Semantic structural classification of a text chunk.
+///
+/// Assigned by the heuristic classifier in `chunking::classifier`.
+/// Defaults to `Unknown` when no rule matches.
+/// Designed to be extended in future versions without breaking changes.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, Default)]
+#[cfg_attr(feature = "api", derive(utoipa::ToSchema))]
+#[serde(rename_all = "snake_case")]
+pub enum ChunkType {
+    /// Section heading or document title.
+    Heading,
+    /// Party list: names, addresses, and signatories.
+    PartyList,
+    /// Definition clause ("X means…", "X shall mean…").
+    Definitions,
+    /// Operative clause containing legal/contractual action verbs.
+    OperativeClause,
+    /// Signature block with signatures, names, and dates.
+    SignatureBlock,
+    /// Schedule, annex, appendix, or exhibit section.
+    Schedule,
+    /// Table-like content with aligned columns or repeated patterns.
+    TableLike,
+    /// Mathematical formula or equation.
+    Formula,
+    /// Code block or preformatted content.
+    CodeBlock,
+    /// Embedded or referenced image content.
+    Image,
+    /// Organizational chart or hierarchy diagram.
+    OrgChart,
+    /// Diagram, figure, or visual illustration.
+    Diagram,
+    /// Unclassified or mixed content.
+    #[default]
+    Unknown,
+}
+
+/// A text chunk with optional embedding and metadata.
+///
+/// Chunks are created when chunking is enabled in `ExtractionConfig`. Each chunk
+/// contains the text content, optional embedding vector (if embedding generation
+/// is configured), and metadata about its position in the document.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[cfg_attr(feature = "api", derive(utoipa::ToSchema))]
+pub struct Chunk {
+    /// The text content of this chunk.
+    pub content: String,
+
+    /// Semantic structural classification of this chunk.
+    ///
+    /// Assigned by the heuristic classifier based on content patterns and
+    /// heading context. Defaults to `ChunkType::Unknown` when no rule matches.
+    #[serde(default)]
+    pub chunk_type: ChunkType,
+
+    /// Optional embedding vector for this chunk.
+    ///
+    /// Only populated when `EmbeddingConfig` is provided in chunking configuration.
+    /// The dimensionality depends on the chosen embedding model.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub embedding: Option<Vec<f32>>,
+
+    /// Metadata about this chunk's position and properties.
+    pub metadata: ChunkMetadata,
+}
+
+/// Heading context for a chunk within a Markdown document.
+///
+/// Contains the heading hierarchy from document root to this chunk's section.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[cfg_attr(feature = "api", derive(utoipa::ToSchema))]
+pub struct HeadingContext {
+    /// The heading hierarchy from document root to this chunk's section.
+    /// Index 0 is the outermost (h1), last element is the most specific.
+    pub headings: Vec<HeadingLevel>,
+}
+
+/// A single heading in the hierarchy.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[cfg_attr(feature = "api", derive(utoipa::ToSchema))]
+pub struct HeadingLevel {
+    /// Heading depth (1 = h1, 2 = h2, etc.)
+    pub level: u8,
+    /// The text content of the heading.
+    pub text: String,
+}
+
+/// Metadata about a chunk's position in the original document.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[cfg_attr(feature = "api", derive(utoipa::ToSchema))]
+pub struct ChunkMetadata {
+    /// Byte offset where this chunk starts in the original text (UTF-8 valid boundary).
+    pub byte_start: usize,
+
+    /// Byte offset where this chunk ends in the original text (UTF-8 valid boundary).
+    pub byte_end: usize,
+
+    /// Number of tokens in this chunk (if available).
+    ///
+    /// This is calculated by the embedding model's tokenizer if embeddings are enabled.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub token_count: Option<usize>,
+
+    /// Zero-based index of this chunk in the document.
+    pub chunk_index: usize,
+
+    /// Total number of chunks in the document.
+    pub total_chunks: usize,
+
+    /// First page number this chunk spans (1-indexed).
+    ///
+    /// Only populated when page tracking is enabled in extraction configuration.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub first_page: Option<u32>,
+
+    /// Last page number this chunk spans (1-indexed, equal to first_page for single-page chunks).
+    ///
+    /// Only populated when page tracking is enabled in extraction configuration.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub last_page: Option<u32>,
+
+    /// Heading context when using Markdown chunker.
+    ///
+    /// Contains the heading hierarchy this chunk falls under.
+    /// Only populated when `ChunkerType::Markdown` is used.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    #[serde(default)]
+    pub heading_context: Option<HeadingContext>,
+
+    /// Indices into `ExtractionResult.images` for images on pages covered by this chunk.
+    ///
+    /// Contains zero-based indices into the top-level `images` collection for every
+    /// image whose `page_number` falls within `[first_page, last_page]`.
+    /// Empty when image extraction is disabled or the chunk spans no pages with images.
+    #[serde(skip_serializing_if = "Vec::is_empty", default)]
+    pub image_indices: Vec<u32>,
+}
+
+/// Heuristic classification of what an image likely depicts.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
+#[cfg_attr(feature = "api", derive(utoipa::ToSchema))]
+#[serde(rename_all = "snake_case")]
+pub enum ImageKind {
+    /// Photographic image (natural scene, photograph)
+    Photograph,
+    /// Technical or schematic diagram
+    Diagram,
+    /// Chart, graph, or plot
+    Chart,
+    /// Freehand or technical drawing
+    Drawing,
+    /// Text-heavy image (scanned text, document)
+    TextBlock,
+    /// Decorative element or border
+    Decoration,
+    /// Logo or brand mark
+    Logo,
+    /// Small icon
+    Icon,
+    /// Fragment of a larger tiled image (tile of a technical drawing)
+    TileFragment,
+    /// Mask or transparency map
+    Mask,
+    /// Could not classify with reasonable confidence
+    Unknown,
+}
+
+/// Extracted image from a document.
+///
+/// Contains raw image data, metadata, and optional nested OCR results.
+/// Raw bytes allow cross-language compatibility - users can convert to
+/// PIL.Image (Python), Sharp (Node.js), or other formats as needed.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[cfg_attr(feature = "api", derive(utoipa::ToSchema))]
+pub struct ExtractedImage {
+    /// Raw image data (PNG, JPEG, WebP, etc. bytes).
+    /// Uses `bytes::Bytes` for cheap cloning of large buffers.
+    #[cfg_attr(feature = "api", schema(value_type = Vec<u8>, format = "binary"))]
+    pub data: Bytes,
+
+    /// Image format (e.g., "jpeg", "png", "webp")
+    /// Uses Cow<'static, str> to avoid allocation for static literals.
+    #[cfg_attr(feature = "api", schema(value_type = String))]
+    pub format: Cow<'static, str>,
+
+    /// Zero-indexed position of this image in the document/page
+    pub image_index: u32,
+
+    /// Page/slide number where image was found (1-indexed)
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub page_number: Option<u32>,
+
+    /// Image width in pixels
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub width: Option<u32>,
+
+    /// Image height in pixels
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub height: Option<u32>,
+
+    /// Colorspace information (e.g., "RGB", "CMYK", "Gray")
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub colorspace: Option<String>,
+
+    /// Bits per color component (e.g., 8, 16)
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub bits_per_component: Option<u32>,
+
+    /// Whether this image is a mask image
+    #[serde(default)]
+    pub is_mask: bool,
+
+    /// Optional description of the image
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub description: Option<String>,
+
+    /// Nested OCR extraction result (if image was OCRed)
+    ///
+    /// When OCR is performed on this image, the result is embedded here
+    /// rather than in a separate collection, making the relationship explicit.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    #[cfg_attr(feature = "api", schema(value_type = Option<ExtractionResult>))]
+    pub ocr_result: Option<Box<ExtractionResult>>,
+
+    /// Bounding box of the image on the page (PDF coordinates: x0=left, y0=bottom, x1=right, y1=top).
+    /// Only populated for PDF-extracted images when position data is available from the PDF extractor.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    #[serde(default)]
+    pub bounding_box: Option<BoundingBox>,
+
+    /// Original source path of the image within the document archive (e.g., "media/image1.png" in DOCX).
+    /// Used for rendering image references when the binary data is not extracted.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    #[serde(default)]
+    pub source_path: Option<String>,
+
+    /// Heuristic classification of what this image likely depicts.
+    /// `None` if classification was disabled or inconclusive.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub image_kind: Option<ImageKind>,
+
+    /// Confidence score for `image_kind`, in the range 0.0 to 1.0.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub kind_confidence: Option<f32>,
+
+    /// Identifier shared across images that form a single logical figure
+    /// (e.g. all raster tiles of one technical drawing). `None` for singletons.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub cluster_id: Option<u32>,
+}
+
+// ============================================================================
+// Element-based Output Format Types (Unstructured-compatible)
+// ============================================================================
+
+/// Result-shape selection for extraction results.
+///
+/// Distinct from [`crate::OutputFormat`] (which controls rendering — Plain, Markdown,
+/// HTML, etc.). `ResultFormat` controls the *shape* of the result: a unified content
+/// blob vs. an element-based decomposition.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, Default)]
+#[cfg_attr(feature = "api", derive(utoipa::ToSchema))]
+#[serde(rename_all = "snake_case")]
+pub enum ResultFormat {
+    /// Unified format with all content in `content` field
+    #[default]
+    Unified,
+    /// Element-based format with semantic element extraction
+    ElementBased,
+}
+
+/// Unique identifier for semantic elements.
+///
+/// Wraps a string identifier that is deterministically generated
+/// from element type, content, and page number.
+#[derive(Debug, Clone, Default, PartialEq, Eq, Hash, Serialize, Deserialize)]
+#[cfg_attr(feature = "api", derive(utoipa::ToSchema))]
+#[cfg_attr(feature = "api", schema(value_type = String))]
+pub struct ElementId(String);
+
+impl ElementId {
+    /// Create a new ElementId from a string.
+    ///
+    /// # Errors
+    ///
+    /// Returns error if the string is not valid.
+    pub(crate) fn new(hex_str: impl Into<String>) -> std::result::Result<Self, String> {
+        let s = hex_str.into();
+        if s.is_empty() {
+            return Err("ElementId cannot be empty".to_string());
+        }
+        Ok(ElementId(s))
+    }
+}
+
+impl AsRef<str> for ElementId {
+    fn as_ref(&self) -> &str {
+        &self.0
+    }
+}
+
+impl std::fmt::Display for ElementId {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        write!(f, "{}", self.0)
+    }
+}
+
+/// Semantic element type classification.
+///
+/// Categorizes text content into semantic units for downstream processing.
+/// Supports the element types commonly found in Unstructured documents.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+#[cfg_attr(feature = "api", derive(utoipa::ToSchema))]
+#[serde(rename_all = "snake_case")]
+pub enum ElementType {
+    /// Document title
+    Title,
+    /// Main narrative text body
+    NarrativeText,
+    /// Section heading
+    Heading,
+    /// List item (bullet, numbered, etc.)
+    ListItem,
+    /// Table element
+    Table,
+    /// Image element
+    Image,
+    /// Page break marker
+    PageBreak,
+    /// Code block
+    CodeBlock,
+    /// Block quote
+    BlockQuote,
+    /// Footer text
+    Footer,
+    /// Header text
+    Header,
+}
+
+/// Bounding box coordinates for element positioning.
+#[derive(Debug, Clone, Copy, Default, PartialEq, Serialize, Deserialize)]
+#[cfg_attr(feature = "api", derive(utoipa::ToSchema))]
+pub struct BoundingBox {
+    /// Left x-coordinate
+    pub x0: f64,
+    /// Bottom y-coordinate
+    pub y0: f64,
+    /// Right x-coordinate
+    pub x1: f64,
+    /// Top y-coordinate
+    pub y1: f64,
+}
+
+/// Metadata for a semantic element.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[cfg_attr(feature = "api", derive(utoipa::ToSchema))]
+pub struct ElementMetadata {
+    /// Page number (1-indexed)
+    pub page_number: Option<u32>,
+    /// Source filename or document name
+    pub filename: Option<String>,
+    /// Bounding box coordinates if available
+    pub coordinates: Option<BoundingBox>,
+    /// Position index in the element sequence
+    pub element_index: Option<usize>,
+    /// Additional custom metadata
+    pub additional: HashMap<String, String>,
+}
+
+/// Semantic element extracted from document.
+///
+/// Represents a logical unit of content with semantic classification,
+/// unique identifier, and metadata for tracking origin and position.
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[cfg_attr(feature = "api", derive(utoipa::ToSchema))]
+pub struct Element {
+    /// Unique element identifier
+    pub element_id: ElementId,
+    /// Semantic type of this element
+    pub element_type: ElementType,
+    /// Text content of the element
+    pub text: String,
+    /// Metadata about the element
+    pub metadata: ElementMetadata,
+}
+
+impl ExtractionResult {
+    /// Convert from an OCR result.
+    pub fn from_ocr(ocr: super::formats::OcrExtractionResult) -> Self {
+        Self {
+            content: ocr.content,
+            mime_type: Cow::Owned(ocr.mime_type),
+            extraction_method: Some(ExtractionMethod::Ocr),
+            tables: ocr.tables.into_iter().map(super::tables::Table::from_ocr).collect(),
+            ocr_elements: ocr.ocr_elements,
+            ..Default::default()
+        }
+    }
+}
+
+impl super::tables::Table {
+    /// Convert from an OCR table result.
+    pub fn from_ocr(ocr: super::formats::OcrTable) -> Self {
+        Self {
+            cells: ocr.cells,
+            markdown: ocr.markdown,
+            page_number: ocr.page_number,
+            bounding_box: ocr.bounding_box.map(|b| super::extraction::BoundingBox {
+                x0: b.left as f64,
+                y0: b.top as f64,
+                x1: b.right as f64,
+                y1: b.bottom as f64,
+            }),
+        }
+    }
+}

@@ -1,0 +1,25 @@
+#nullable enable
+
+using System;
+
+namespace Kreuzberg;
+
+public class KreuzbergException : Exception
+{
+    public int Code { get; }
+
+    public KreuzbergException(int code, string message) : base(message)
+    {
+        Code = code;
+    }
+
+    public KreuzbergException(string message) : base(message)
+    {
+        Code = 0;
+    }
+
+    public KreuzbergException(string message, Exception innerException) : base(message, innerException)
+    {
+        Code = 0;
+    }
+}

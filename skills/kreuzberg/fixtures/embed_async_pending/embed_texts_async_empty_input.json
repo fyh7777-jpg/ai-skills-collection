@@ -1,0 +1,41 @@
+{
+  "id": "embed_texts_async_empty_input",
+  "category": "embed_async_pending",
+  "description": "embed_texts_async: empty text list",
+  "call": "embed_texts_async",
+  "input": {
+    "texts": []
+  },
+  "assertions": [
+    {
+      "type": "not_error"
+    },
+    {
+      "type": "count_equals",
+      "field": "embeddings",
+      "value": 0
+    }
+  ],
+  "skip": {
+    "languages": [
+      "rust",
+      "python",
+      "node",
+      "go",
+      "ruby",
+      "php",
+      "java",
+      "csharp",
+      "kotlin",
+      "kotlin_android",
+      "swift",
+      "dart",
+      "wasm",
+      "r",
+      "elixir",
+      "zig",
+      "ffi"
+    ],
+    "reason": "embed_texts_async generic+cfg-gated signature not yet supported by alef-extract; tracked in cycle-5-alef-queue.md"
+  }
+}
