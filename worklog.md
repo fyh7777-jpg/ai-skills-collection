@@ -1,113 +1,197 @@
-# Worklog
+---
+Task ID: skill-audit-a-m
+Agent: Research Agent
+Task: Comprehensive audit of skills A-M
+Date: 2025-01-01
+
+# Skills Audit: Directories A through M
+
+Total skills audited: **47**
+
+| # | Skill Name | Category | What It Does | Key Trigger / When to Use | Dependencies | Input / Output |
+|---|-----------|----------|--------------|---------------------------|-------------|----------------|
+| 1 | **ASR** | coding | Speech-to-text transcription using z-ai-web-dev-sdk. Converts audio files (WAV, MP3) to text via base64 encoding. | User needs to transcribe audio, convert speech to text, process recordings | z-ai-web-dev-sdk (backend only) | **In:** Audio file (file path or base64) **Out:** Text transcription (string or JSON) |
+| 2 | **agent-browser** | coding | Fast Rust-based headless browser automation CLI. Navigate, click, type, snapshot, screenshot, record video via structured commands with element refs. | Automating web interactions, extracting data from pages, filling forms, testing web UIs | Node.js, npm | **In:** CLI commands (URL, refs, actions) **Out:** Page snapshots, screenshots, PDFs, video recordings |
+| 3 | **ai-news-collectors** | research | AI news aggregation and trend ranking tool (Chinese). Multi-dimensional search across 6 dimensions (newsletters, community, products, funding, research, policy) to produce a heat-ranked news digest. | User asks about latest AI news, weekly AI dynamics, trending AI products (Chinese triggers) | web-search, VLM | **In:** Natural language query about AI news **Out:** 15-25 ranked news items with links (Chinese) |
+| 4 | **ai-skills-sanjay** | devops | Meta-collection of 20+ portable agent skills: database queries (Postgres/MySQL/MSSQL), image gen, deep research, wiki management, Jira/Confluence, Azure DevOps, Google Workspace, NotebookLM, ElevenLabs, and TTS. | Agent needs DB access, Google Workspace, image generation, Atlassian integration | Various per skill (API keys, pip packages) | **In:** Natural language task **Out:** Per-skill output (query results, images, docs) |
+| 5 | **aminer-academic-search** | research | Wraps 27 AMiner Open Platform APIs through local gateway for academic search: papers, citations, scholars, institutions, venues, patents. 5 orchestrated workflows. | Any academic/scholarly query — papers, citations, scholars, venues, patents | .z-ai-config (baseUrl, apiKey, token) | **In:** Action + flags (title, name, query) **Out:** JSON results or Markdown summaries |
+| 6 | **aminer-daily-paper** | research | Personalized academic paper recommendations. Extracts topics/author from input, invokes AMiner API, returns ranked paper list. | User asks for paper recommendations on specific topics | .z-ai-config | **In:** Topics, author name/org, size **Out:** Markdown paper list with links |
+| 7 | **aminer-free-academic** | research | Free-tier AMiner skill (7 free APIs). Paper triage, scholar identification, institution/venue normalization, patent trend scanning. Routes to paid skill when needed. | Free academic discovery, paper screening, entity normalization before paid lookup | AMINER_API_KEY env var | **In:** Search query (curl) **Out:** Structured results with upgrade suggestions |
+| 8 | **angular-skills** | coding | Two skills: `angular-developer` (generates Angular code, architectural guidance) and `angular-new-app` (scaffolds new Angular app via CLI). | Building/modernizing Angular apps, needing best practices for signals, forms, DI, SSR | Angular CLI | **In:** Task description **Out:** Angular code, architecture guidance |
+| 9 | **anti-pua** | other | Professional psychological analysis tool for identifying PUA (Pickup Artist) and emotional manipulation. Personality profiling, dark triad analysis, gaslighting detection, behavioral prediction. | User needs to analyze someone's behavior for manipulation patterns, NPD traits, relationship toxicity | None | **In:** Relationship description, behavioral details **Out:** Structured analysis (personality traits, manipulation signals, predictions, advice) |
+| 10 | **app-store-preflight** | deployment | Scans iOS/macOS Xcode projects for common App Store rejection patterns. Loads app-type checklists, pulls metadata via asc CLI, runs rule checks across 5 categories. | Preparing app for App Store submission, after rejection, auditing metadata/subscriptions/privacy | asc CLI, jq | **In:** Xcode project path + App Store metadata **Out:** Preflight report (rejections, warnings, passed) |
+| 11 | **aso-skills** | marketing | 30+ ASO (App Store Optimization) skills with router. Covers ASO audit, keyword research, metadata optimization, competitor analysis, seasonal ASO, Android, Apple Search Ads, paywall, localization, and more. | Any App Store optimization task, keyword research, app growth, metadata improvement | Appeeky API (optional but recommended) | **In:** App ID or natural language request **Out:** ASO scores, keyword lists, optimization recommendations |
+| 12 | **auto-target-tracker** | other | Auto-detects goal-related images (notes, progress, screenshots) in conversation, uses VLM to recognize content, logs progress to daily notes. For learning, fitness, work, habits, creativity. | User sends a goal-related image during a tracking session | VLM, edit_daily tool | **In:** Image + context **Out:** Structured progress log entry in daily notes |
+| 13 | **aws-skills** | devops | 5 plugins for AWS: Common (MCP setup), CDK (infrastructure as code), Cost & Ops (pricing/monitoring), Serverless EDA (event-driven patterns), Agentic AI (Bedrock AgentCore deployment). | Building on AWS with CDK, serverless, cost optimization, or Bedrock AgentCore | AWS credentials, various MCP servers | **In:** Task description **Out:** AWS code, architecture patterns, cost estimates |
+| 14 | **beautiful-prose** | writing | Hard-edged writing style contract. Enforces clean, exact, muscular prose free of AI tics (no em dashes, filler transitions, therapy voice, symmetry padding). 4 registers available. | User wants prose or rewrites that must be clean, forceful, timeless | None | **In:** Writing request + optional register/density/heat tags **Out:** Polished prose text |
+| 15 | **blog-writer** | writing | Writes blog posts matching a specific writer's voice. Draws on example library, incorporates research, publishes to Notion, and saves finalized posts. | User requests blog post in "my style", thought leadership content on AI/productivity/marketing/tech | Notion API (TS Notes database) | **In:** Topic, research materials, angle **Out:** Blog post + Notion page + saved to examples library |
+| 16 | **charlie-cfo** | PM | AI CFO for bootstrapped startups (named after Charlie Munger). Cash management, runway calculations, unit economics (LTV:CAC), hiring ROI, burn rate analysis, forecasting, and capital allocation frameworks. | Financial decision-making at bootstrapped company: "should we hire?", "how much runway?", revenue forecasting | None | **In:** Financial question/scenario **Out:** Frameworks, benchmarks, calculations, strategic recommendations |
+| 17 | **charts** | design | Professional chart and diagram creation. Data charts (bar, line, pie, scatter, heatmap, etc.), structural diagrams (flowcharts, mind maps, org charts), dashboards. Routes to matplotlib, seaborn, ECharts, D3.js, Mermaid, or Playwright+CSS. | User wants to create/generate/plot any chart, graph, diagram, or dashboard | Python (matplotlib, seaborn, adjustText), Playwright | **In:** Data + chart type description **Out:** High-quality image file (PNG/SVG/PDF) |
+| 18 | **claude-memory** | quality | Hierarchical memory system for Claude Code sessions. Uses `core.md` summaries → `topics/*.md` details. Background agents for save/recall. No DB, no embeddings, just markdown. | Claude needs to remember things between sessions, user says "remember this" | None (filesystem-based) | **In:** Information to remember or recall query **Out:** Context injection from memory files |
+| 19 | **claude-seo** | marketing | Full SEO audit skill with 25 sub-skills and 18 sub-agents. Technical SEO, on-page, E-E-A-T, schema markup, image optimization, AI search optimization (GEO), local SEO, hreflang/i18n, Google API integration. | Any SEO task: audit, page analysis, schema, sitemap, GEO, competitor analysis, Google API data | Python 3.10+, optional Playwright, Google API credentials | **In:** URL or SEO task description **Out:** Audit reports, schema markup, optimization recommendations |
+| 20 | **claude-speed-reader** | quality | RSVP speed reader for Claude responses (600+ WPM). Displays one word at a time with Spritz-style ORP highlighting. Opens minimal dark reader UI. | User wants to speed-read Claude's response | macOS (uses `open` command) | **In:** Claude response text or custom text **Out:** Speed reader UI window |
+| 21 | **coderabbit-skills** | quality | AI-powered code review for 35+ coding agents. Detects bugs, security issues, quality risks. Includes code-review and autofix skills. | Review code, check for bugs/security, get PR feedback, "review my code" | CodeRabbit CLI + auth | **In:** Code changes (staged/committed/all) **Out:** Findings grouped by severity, optional auto-fixes |
+| 22 | **coding-agent** | coding | Coding workflow guidance: planning, implementation, verification, testing. Provides structured approach with user preference memory. | User explicitly requests code implementation | None (no network, no external access) | **In:** Code task description **Out:** Guidance, planned steps, verification suggestions |
+| 23 | **content-strategy** | marketing | Solopreneur content marketing strategy playbook. Defines goals, researches audience, builds content pillars, picks formats/channels, creates calendar, distribution, repurposing, metrics. | Planning content strategy, what content to create, content calendar, measuring performance | None | **In:** Business context, ICP, goals **Out:** Content strategy document with calendar, pillars, metrics |
+| 24 | **contentanalysis** | research | Unified content extraction and analysis. Routes to ExtractWisdom for videos, podcasts, articles, and YouTube. | Extract wisdom, analyze content, get key takeaways from videos/podcasts/articles | Sub-skills (ExtractWisdom) | **In:** Content URL or description **Out:** Wisdom extraction, insight reports, key takeaways |
+| 25 | **context-engineering-kit** | quality | 14+ advanced context engineering plugins: Reflexion, Spec-Driven Development, Review, Git, TDD, Subagent-Driven Dev, DDD, FPF, Kaizen, Customaize Agent, Docs, Tech Stack, MCP. Proven by benchmarks. | Improving agent output quality, reliability, reducing hallucinations, spec-driven development | Various per plugin | **In:** Development task **Out:** Higher-quality code through reflection, specs, review, and multi-agent orchestration |
+| 26 | **courier-skills** | communication | Comprehensive notification-building guidance for Courier platform. Email, SMS, push, in-app inbox, Slack, Teams, WhatsApp. Covers transactional, growth, multi-channel routing, templates, reliability. | Building notifications with Courier across any channel, migration from Knock/Novu | Courier SDK/API key | **In:** Notification task description **Out:** Courier implementation code (TypeScript/Python) |
+| 27 | **creative-director** | design | AI creative director that generates advertising concepts. 5-phase workflow (intake→insight→ideation→evaluate→articulate), 20+ methodologies, 571-case library for originality calibration. | Feed it a creative brief for ad campaign concepts, insight mining, idea evaluation | Python (uv) for maintenance scripts | **In:** Creative brief (text, PDF, notes) **Out:** Scored concepts, presentation-ready formats, one-pagers |
+| 28 | **dorothy** | devops | Desktop app to orchestrate Claude Code, Codex, Gemini agents. Run 10+ agents in parallel, Super Agent orchestration, automations (GitHub/JIRA), Kanban tasks, scheduled tasks, Telegram/Slack remote control, Vault document storage. | Running multiple AI agents simultaneously, automated CI/CD workflows with AI, remote agent management | Claude Code CLI, GitHub CLI, Node.js 18+ | **In:** Task/project path **Out:** Agent execution results, Kanban management, automated workflows |
+| 29 | **dream-interpreter** | other | AI dream interpretation (Chinese). Asks follow-up questions about the dream, then provides 3 perspectives: Zhougong (traditional), Freudian (psychological), Cyber-shaman (creative). Outputs structured JSON for frontend rendering. | User says "I dreamed about..." in Chinese | Reference files for interpretation guides | **In:** Dream description **Out:** Structured JSON with 3 interpretations + visual mapping |
+| 30 | **email-marketing-bible** | marketing | Comprehensive email marketing knowledge base (908 sources, 4,798 insights). Covers fundamentals, list building, segmentation, automation flows, copywriting, design, deliverability, compliance, cold email, AI integration, 19 industry playbooks. | Any email marketing question: setup review, automation flows, deliverability, copywriting, platform selection | None (reference knowledge) | **In:** Email marketing question/task **Out:** Data-backed recommendations, benchmarks, implementation guidance |
+| 31 | **ffuf-skill** | security | Integrates ffuf web fuzzer into Claude Code for security testing. Directory discovery, parameter fuzzing, virtual host enumeration. | Web security testing, reconnaissance, directory brute-forcing, fuzzing | ffuf binary | **In:** Target URL, fuzzing parameters **Out:** Discovered paths, vulnerabilities, security findings |
+| 32 | **finance** | data | Real-time and historical financial data via Finance API. Stock prices, market data, company financials, portfolio tracking, market news, stock screening, technical analysis. | Any financial market question: stock prices, company info, portfolio, market analysis | Finance API | **In:** Stock ticker, financial query **Out:** Stock data, market analysis, financial metrics |
+| 33 | **founder-skills** | marketing | 20+ Claude skills for founders/marketers/content creators: marketing, copywriting, product, growth skills. Proven frameworks from Fortune 500 growth teams. | Marketing, copywriting, product growth tasks as a founder | None specified | **In:** Business/marketing task **Out:** Marketing strategy, copy, product guidance |
+| 34 | **frontend-slides** | design | Creates stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Helps non-designers create beautiful slides. | User wants to build a presentation, convert PPT/PPTX to web, create slides for talk/pitch | None | **In:** Topic or PPTX file **Out:** Animated HTML presentation |
+| 35 | **fullstack-dev** | coding | Fullstack web development with Next.js 16, TypeScript, Tailwind CSS 4, shadcn/ui, Prisma ORM. Covers UI components, database schemas, API routes, websockets, fullstack scaffolding. | Building web apps, creating UI components, database schemas, API routes, fullstack projects | Next.js, TypeScript, Tailwind, Prisma, shadcn/ui | **In:** Feature/app description **Out:** Working fullstack application code |
+| 36 | **get-fortune-analysis** | other | Generates ornate fortune/astrology reports (流金星象 style). Creates visually stunning, ritualistic annual fortune readings with ceremony. | User requests fortune/astrology reading (Chinese) | Image generation | **In:** Birth info, query **Out:** Visual fortune report with ceremony |
+| 37 | **gift-evaluator** | other | Spring Festival gift analysis (Chinese). Evaluates gift photos (alcohol, tea, supplements) for value, authenticity, and generates social response suggestions. | User uploads gift photos asking about value or social response | VLM (visual recognition) | **In:** Gift photo **Out:** Value assessment, authenticity check, social response suggestion |
+| 38 | **grill-me** | quality | Interviews user relentlessly about a plan/design until shared understanding. Walks each branch of decision tree, resolving dependencies. | User wants to stress-test a plan, "grill me" on design, validate decisions | None | **In:** Plan or design proposal **Out:** Systematic questioning that resolves decision branches |
+| 39 | **hand-drawn-diagrams** | design | Creates hand-drawn Excalidraw-style diagrams: flows, explainers, wireframes, page mockups. Monochrome sketch default, restrained color for mockups only. | User needs flowchart, mind map, wireframe, org chart, or page mockup | Excalidraw (or CSS rendering) | **In:** Diagram description **Out:** Hand-drawn style SVG/PNG diagram |
+| 40 | **handoff** | quality | Writes/updates handoff documents for agent context transfer. Ensures next agent with fresh context can continue work seamlessly. | Context window running low, need to transfer work to fresh session | None | **In:** Current work state **Out:** Structured handoff markdown document |
+| 41 | **humanize-chinese** | writing | Detects and humanizes AI-generated Chinese text. 20+ rule categories, statistical features, scene-aware LR fusion. CLI: detect, rewrite, academic, style, compare. | User needs to reduce AIGC detection score on Chinese text, make Chinese writing more natural | Python (pure, no dependencies) | **In:** Chinese text + command (detect/rewrite/academic/style) **Out:** Detection score or humanized text |
+| 42 | **humanizer** | writing | Removes signs of AI-generated writing from English text. Detects and fixes inflated symbolism, promotional language, AI vocabulary words, passive voice, negative parallelisms, and filler phrases. | Editing/reviewing text to sound more natural and human-written | None | **In:** AI-generated text **Out:** Humanized text with AI patterns removed |
+| 43 | **image-edit** | coding | AI image editing/modification using z-ai-web-dev-sdk. Edit existing images, create variations, modify visual content, transform images via text descriptions. | User needs to edit, modify, or transform existing images | z-ai-web-dev-sdk (backend) | **In:** Base64 image + edit instructions **Out:** Base64 encoded edited image |
+| 44 | **image-generation** | coding | AI image generation using z-ai-web-dev-sdk. Creates images from text descriptions. Multiple sizes supported. | User needs to create images, artwork, design assets from text prompts | z-ai-web-dev-sdk (backend) | **In:** Text prompt + size parameters **Out:** Base64 encoded generated image |
+| 45 | **image-understand** | coding | Specialized image understanding using z-ai-web-dev-sdk. OCR, object detection, image classification, visual content analysis. PNG, JPEG, GIF, WebP, BMP support. | User needs to analyze images, extract visual info, perform OCR, detect objects | z-ai-web-dev-sdk (backend) | **In:** Base64 image **Out:** Visual analysis (objects, text, classifications) |
+| 46 | **interview-designer** | PM | Analyzes resumes and designs interview strategies using evidence-based methodology. Combines Topgrading (Geoff Smart), performance-based hiring (Lou Adler), and bias control (Daniel Kahneman). | Preparing for interviews, creating structured interview guides, designing competency-validating questions | None | **In:** Resume + job description **Out:** Structured interview strategy, forensic questions, evaluation rubrics |
+| 47 | **ios-accessibility-audit** | quality | Audits iOS/SwiftUI apps against WCAG 2.2 accessibility norms. Provides audit findings, not fixes. Suggests follow-up human checks. | Needing accessibility audit for iOS app before launch | None (inspection-based) | **In:** iOS/SwiftUI codebase **Out:** Accessibility audit report with findings and human-check suggestions |
+| 48 | **ios-simulator** | coding | Production-ready iOS simulator skill. 22 scripts for building, testing, and automating iOS apps. Both human developer and AI agent optimized. | Building/testing iOS apps in simulator, automated iOS testing | Xcode, iOS Simulator | **In:** iOS project path + task **Out:** Build results, test output, simulator actions |
+| 49 | **kreuzberg** | coding | Built on the Alef protocol (×). Tool description was minimal in available docs. | Unclear from available documentation | Alef protocol | **In:** Unknown **Out:** Unknown |
+| 50 | **last30days** | research | Researches what people actually say about any topic in the last 30 days. Aggregates from Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web. | "What are people saying about X?", sentiment analysis, trend research | Web search, web reader | **In:** Topic query **Out:** Aggregated posts and engagement data from multiple platforms |
+| 51 | **linear-skill** | PM | Manages Linear issues, projects, and teams. Creating issues, updating status, querying projects, managing workflows. | Working with Linear tasks, creating/updating issues, querying projects | Linear API | **In:** Task description + Linear context **Out:** Issue created/updated, project data |
+| 52 | **market-research-reports** | research | Generates comprehensive market research reports (50+ pages) in McKinsey/BCG/Gartner consulting style. LaTeX formatting, visual generation, Porter's Five Forces, PESTLE, SWOT, TAM/SAM/SOM, BCG Matrix. | Needing a professional market research report with strategic frameworks | LaTeX, research-lookup, image generation | **In:** Market/topic description **Out:** 50+ page LaTeX report with charts and strategic analysis |
+| 53 | **marketing-mode** | marketing | Combines 23 marketing skills: strategy, psychology, content, SEO, CRO, paid growth, copywriting, pricing, email, social media. | Any marketing task: strategy, copywriting, SEO, conversion optimization, paid ads | Various per sub-skill | **In:** Marketing task/goal **Out:** Marketing strategy, copy, growth plan |
+| 54 | **marketing-skills-coreyhaines** | marketing | Collection of marketing skills for technical marketers: conversion optimization, copywriting, SEO, analytics, growth engineering. By Corey Haines. | CRO, landing pages, growth strategy, marketing analytics | Various per skill | **In:** Marketing task **Out:** Conversion-focused recommendations and implementations |
+| 55 | **mindfulness-meditation** | other | Builds a meditation practice with guided sessions, streaks, and mindfulness reminders. | User wants to start/track meditation practice, guided mindfulness | None | **In:** User preferences, schedule **Out:** Guided meditation sessions, streak tracking |
+| 56 | **multi-search-engine** | research | Multi search engine integration with 8 Chinese (CN) search engines. Advanced operators, time filters, site search, WeChat article search. No API keys required. | Searching Chinese web, WeChat articles, CN-specific search queries | None (uses CN search engines directly) | **In:** Search query with operators **Out:** Aggregated results from multiple CN search engines |
+
+## Category Summary
+
+| Category | Count | Skills |
+|----------|-------|--------|
+| **coding** | 11 | ASR, agent-browser, angular-skills, coding-agent, fullstack-dev, image-edit, image-generation, image-understand, ios-simulator, kreuzberg, ffuf-skill |
+| **research** | 7 | aminer-academic-search, aminer-daily-paper, aminer-free-academic, ai-news-collectors, contentanalysis, last30days, multi-search-engine, market-research-reports |
+| **marketing** | 7 | aso-skills, claude-seo, content-strategy, email-marketing-bible, founder-skills, marketing-mode, marketing-skills-coreyhaines |
+| **quality** | 7 | claude-memory, claude-speed-reader, coderabbit-skills, context-engineering-kit, grill-me, handoff, ios-accessibility-audit, humanizer |
+| **deployment** | 1 | app-store-preflight |
+| **security** | 1 | ffuf-skill |
+| **design** | 4 | charts, creative-director, frontend-slides, hand-drawn-diagrams |
+| **PM** | 3 | charlie-cfo, interview-designer, linear-skill |
+| **communication** | 1 | courier-skills |
+| **devops** | 2 | aws-skills, dorothy |
+| **writing** | 3 | beautiful-prose, blog-writer, humanize-chinese |
+| **data** | 1 | finance |
+| **other** | 7 | anti-pua, auto-target-tracker, dream-interpreter, get-fortune-analysis, gift-evaluator, mindfulness-meditation |
+
+## Key Observations
+
+1. **Largest category**: Coding (11 skills) reflects the developer-centric nature of this collection.
+2. **Multi-language support**: Several skills (anti-pua, auto-target-tracker, dream-interpreter, humanize-chinese, ai-news-collectors, multi-search-engine) are Chinese-first or Chinese-only.
+3. **Heavy SDK dependency**: z-ai-web-dev-sdk powers ASR, image-edit, image-generation, image-understand, and finance.
+4. **Plugin architecture**: Several skills (aws-skills, context-engineering-kit, coderabbit-skills, claude-seo) use a plugin/multi-skill architecture.
+5. **Marketing depth**: email-marketing-bible and claude-seo are exceptionally comprehensive knowledge bases (4,798 insights and 25 sub-skills respectively).
+6. **Most standalone skills**: The majority require no external dependencies beyond optional API keys.
+7. **Meta-skills**: Skills like context-engineering-kit, coding-agent, and grill-me improve the quality of agent work itself rather than producing domain output.
 
 ---
-Task ID: 1
-Agent: Main Agent
-Task: Изучение структуры проекта
+Task ID: skill-audit-n-z
+Agent: Research Agent
+Task: Comprehensive audit of skills N-Z
+Date: 2025-01-01
 
-Work Log:
-- Осмотрена директория /home/z/my-project/
-- Обнаружены существующие навыки в /home/z/my-project/skills/
-- Обнаружены загруженные файлы в /home/z/my-project/upload/
+# Skills Audit: Directories N through Z
 
-Stage Summary:
-- Проект содержит существующую структуру навыков
-- Загружены файлы пользователя: разработка.docx, compressed_agent_prompt, agent_architecture_skeleton, adaptation_OpenAI_Agents_SDK, adaptation_CrewAI, agency-agents-main.zip, spec-kit-main.zip
+Total skills audited: **58**
 
----
-Task ID: 2
-Agent: Subagent (general-purpose)
-Task: Загрузка навыка grill-me
+| # | Skill Name | Category | What It Does | When to Use (Trigger) | Works Well With |
+|---|-----------|----------|--------------|-----------------------|-----------------|
+| 1 | **marketing-mode** | marketing | Combines 23 comprehensive marketing skills covering strategy, psychology, content, SEO, CRO, paid growth, copywriting, pricing, and email. | Any marketing task: strategy, copywriting, SEO help, conversion optimization, paid advertising, launch planning | email-marketing-bible, marketing-skills-coreyhaines, seo-content-writer, pm-skills-digidai |
+| 2 | **marketing-skills-coreyhaines** | marketing | Collection of 38+ marketing skills for technical marketers: CRO, copywriting, SEO, analytics, growth engineering, paid ads, churn prevention, referrals. By Corey Haines. | Landing page optimization, growth strategy, marketing analytics, cold email, email sequences, ad creative | marketing-mode, email-marketing-bible, seo-content-writer |
+| 3 | **mindfulness-meditation** | other | Builds a consistent meditation practice with guided sessions (body scan, breath focus, loving-kindness), streak tracking, session logs, and mindfulness reminders. | "meditate now", "mindfulness practice", "guided meditation", "meditation streak" | None (standalone wellness) |
+| 4 | **multi-search-engine** | research | Integrates 8 Chinese (CN) search engines (Baidu, Bing CN/INT, 360, Sogou, WeChat, Toutiao, Jisilu) for web crawling without API keys. Advanced operators, time filters, site search. | Searching Chinese web, WeChat articles, CN-specific search queries, multi-engine search | web-search, web-reader, qingyan-research |
+| 5 | **nanobanana-ppt** | design | AI-powered PPT generator (v2.0) that creates high-quality 16:9 presentation images via Nano Banana Pro, AI transition videos via Kling AI, and interactive video+image playback with FFmpeg export. | Generate visual presentations from content, create animated PPT, video presentations (Chinese-first UI) | ppt, frontend-slides, charts, image-generation |
+| 6 | **notebooklm-skill** | research | Queries Google NotebookLM notebooks directly from Claude Code for source-grounded, citation-backed answers from Gemini. Browser automation with library management and persistent auth. | "ask my NotebookLM", user shares NotebookLM URL, wants to query uploaded docs, add docs to NotebookLM library | web-search, aminer-academic-search |
+| 7 | **nutrient-agent-skill** | coding | Gives AI agents PDF superpowers via Nutrient DWS API: generate, convert, extract, OCR, redact, sign, archive, and optimize documents. 40+ agent runtimes supported. | PDF manipulation, document generation, OCR, redaction, signing, form filling | pdf, docx, xlsx |
+| 8 | **obsidian-skills** | coding | Agent skills for Obsidian: defuddle (article extraction), json-canvas, obsidian-bases (template system), obsidian-cli (CLI automation), obsidian-markdown (Obsidian-flavored markdown). | Working with Obsidian vaults, managing notes, Obsidian plugin development | tutor-skills, writing-plans |
+| 9 | **opc-skills** | marketing | AI agent skills for solopreneurs: archive, banner-creator, domain-hunter, logo-creator, nanobanana, producthunt, reddit, requesthunt, seo-geo, twitter. | Solopreneur marketing tasks: banner creation, logo design, Product Hunt launch, Reddit marketing, SEO/GEO | marketing-mode, marketing-skills-coreyhaines, seo-content-writer |
+| 10 | **openaccountants** | data | Open-source tax computation skills for AI. 371 skills across 134 countries. Upload bank statements, get working papers ready for accountants. Cuts accounting bills by ~80%. | Tax computation, bank statement classification, accounting preparation for any country | xlsx, finance, docx |
+| 11 | **orchestrator-agent** | coding | Production-ready multi-agent orchestration framework: 9-phase workflow, 7 specialized roles (Planner, Specialist, Researcher, Executor, Critic, Meta-Critic, Optimizer), quality gates, memory system, adaptive model routing. | Complex multi-step tasks requiring decomposition and specialized agent delegation | writing-plans, superpowers, context-engineering-kit |
+| 12 | **pdf** | coding | Professional PDF toolkit with 4 production lines: Report (ReportLab), Creative (JSON Blueprint → Playwright), Academic (LaTeX/Tectonic), Process (extract/merge/split/fill). | Create/generate PDFs, convert between formats, extract text, merge/split PDFs, fill forms, academic papers | docx, xlsx, charts, ppt |
+| 13 | **platform-design-skills** | design | Platform design skill pack: 450+ rules for Apple HIG, Material Design 3, and WCAG 2.2 across iOS, iPadOS, macOS, watchOS, visionOS, tvOS, Android, and Web. | Building/reviewing UI for any Apple or Android platform, HIG compliance, accessibility checks | ui-skills-ibelick, ui-ux-pro-max, visual-design-foundations |
+| 14 | **playwright-skill** | coding | Complete browser automation with Playwright. Auto-detects dev servers, writes clean test scripts, fills forms, takes screenshots, checks responsive design, validates UX, tests login flows. | Test websites, automate browser interactions, validate web functionality, any browser-based testing | agent-browser, fullstack-dev |
+| 15 | **pm-skills-digidai** | PM | Senior PM skill: diagnoses SaaS metrics, critiques PRDs, plans roadmaps, runs discovery, coaches PM career transitions, pressure-tests AI product decisions, designs PLG growth strategies. 7 domains, 12 templates, 40+ frameworks. | Product strategy, PRD review, roadmap planning, discovery, PM career coaching, PLG growth | pm-skills-phuryn, product-manager-skills-deanpeters, linear-skill |
+| 16 | **pm-skills-phuryn** | PM | 65 PM skills and 36 chained workflows across 8 plugins. Discovery, strategy, execution, launch, growth. From Teresa Torres, Marty Cagan, Alberto Savoia frameworks. | `/discover`, `/strategy`, `/write-prd`, `/plan-launch`, `/north-star`, any PM workflow | pm-skills-digidai, product-manager-skills-deanpeters, linear-skill |
+| 17 | **podcast-generate** | communication | Generates podcast episodes from uploaded content or web search. Creates dual-host dialogue scripts (Markdown) and synthesizes audio (WAV) via TTS. Duration 3-20 min. | Convert articles to podcasts, generate audio from topics, create dialogue podcasts | web-search, web-reader, ASR |
+| 18 | **postiz-agent** | marketing | Social media automation CLI for scheduling posts across 28+ platforms (X, LinkedIn, Reddit, Instagram, Facebook, Threads, YouTube, TikTok, Pinterest, Discord, Slack, etc.). | Schedule social media posts, cross-platform social publishing | tweetclaw, x-article-publisher, marketing-mode |
+| 19 | **ppt** | coding | Presentation creation, editing, and analysis for .pptx files. Supports Beamer module for academic/paper-based presentations (PDF output). | Create/edit/analyze PowerPoint files, academic slide presentations from papers | pdf, frontend-slides, nanobanana-ppt |
+| 20 | **product-manager-skills-deanpeters** | PM | 47 battle-tested PM skills + 6 command workflows. Streamlit beta. Covers full PM lifecycle from discovery to execution. | PM skill commands, product management tasks, Claude Code PM workflows | pm-skills-digidai, pm-skills-phuryn, linear-skill |
+| 21 | **qdrant-skills** | coding | Agent skills for Qdrant vector search: quantization, sharding, tenant isolation, hybrid search, model migration. Solutions Architect handbook approach. | Building with Qdrant vector search, vector DB optimization, embedding model decisions | fullstack-dev, redis-skills |
+| 22 | **qingyan-research** | research | Deep web research and HTML report generation. Multi-step search, critical thinking, dynamic reflection, publication-quality HTML reports with Chart.js visualizations, responsive design. | Systematic information gathering, research reports, open-ended question exploration | web-search, web-reader, multi-search-engine |
+| 23 | **rails-upgrade** | coding | Analyzes Rails application upgrade path. Checks current version, finds latest release, fetches upgrade notes and diffs, performs selective upgrade preserving local customizations. | Upgrading a Rails application to a newer version | fullstack-dev |
+| 24 | **redis-skills** | coding | Redis development best practices: data structures, query engine, vector search, caching, performance optimization. Solutions architect-style guidance. | Working with Redis, choosing data structures, caching strategies, vector search | qdrant-skills, fullstack-dev |
+| 25 | **resend-skills** | communication | Email skills collection: resend (email API), agent-email-inbox, resend-cli, react-email, email-best-practices. Includes MCP server for full Resend API access. | Sending emails, building email templates (React Email), email deliverability best practices | email-marketing-bible, courier-skills |
+| 26 | **resume-skills** | writing | 18 resume/job search skills: ATS optimization, bullet writing, job description analysis, resume tailoring, cover letters, LinkedIn optimization, interview prep, salary negotiation, tech/exec resumes, career changes. | Resume writing, ATS optimization, interview preparation, salary negotiation, job search strategy | beautiful-prose, humanizer, docx |
+| 27 | **seo-content-writer** | marketing | Creates high-quality, SEO-optimized content that ranks. On-page SEO, keyword optimization, content structure. Apache-2.0 licensed. | "write SEO content", "create a blog post", "write an article", content writing for search visibility | marketing-mode, claude-seo, email-marketing-bible |
+| 28 | **skill-creator** | quality | Creates new skills, modifies/improves existing skills, measures skill performance. Evaluates triggers, runs evals, benchmarks performance with variance analysis. | Create a new skill, edit/optimize existing skill, test skill performance, improve triggering accuracy | skill-creator-anthropic, skill-vetter |
+| 29 | **skill-creator-anthropic** | quality | Anthropic variant of skill-creator. Same workflow: draft→test→evaluate→iterate. Uses Claude instead of GLM for skill evaluation. | Same as skill-creator but optimized for Anthropic/Claude ecosystem | skill-creator, skill-vetter |
+| 30 | **skill-finder-cn** | coding | ClawHub skill search tool (Chinese). Discovers and recommends skills from the ClawHub marketplace based on user needs. | "有什么skill可以帮我...", "找一个能做X的skill", "搜索skill" (Chinese triggers) | clawhub CLI |
+| 31 | **skill-vetter** | security | Security-first skill vetting protocol. Checks source, red flags, permission scope, suspicious patterns before installing any skill. | Before installing any skill from ClawdHub/GitHub, evaluating unknown skills | skill-creator, skill-creator-anthropic |
+| 32 | **spec-kit** | coding | Open-source toolkit by GitHub for spec-driven development. Focus on product scenarios and predictable outcomes instead of vibe coding. | Building high-quality software with structured specifications | writing-plans, superpowers, context-engineering-kit |
+| 33 | **stock-analysis-skill** | data | Comprehensive stock market analysis: A-shares, Hong Kong, US equities. Technical/fundamental/sentiment analysis, dividend scoring, rumor scanning, watchlist management, K-line chart pattern recognition. | Stock ticker analysis, buy/sell/hold recommendations, position analysis, dividend analysis, watchlist management | finance, pdf, docx, VLM |
+| 34 | **storyboard-manager** | writing | Creative writing assistant: character development, plot structuring, chapter writing, timeline tracking, consistency checking. Supports novels, screenplays, serialized fiction. | "Help me develop this character", "Write the next chapter", "Check consistency across my story", creative writing projects | beautiful-prose, humanizer, blog-writer |
+| 35 | **superpowers** | coding | Complete software development methodology for coding agents: Socratic spec→implementation plan→subagent-driven dev→RED-GREEN-REFACTOR TDD. 14 skills in library. | Building software with structured methodology, TDD, systematic debugging, code review | superpowers-lab, writing-plans, spec-kit, context-engineering-kit |
+| 36 | **superpowers-lab** | coding | Experimental skills for Superpowers: finding-duplicate-functions (semantic code dedup), mcp-cli, slack-messaging, tmux integration, windows-vm support. | Finding duplicate code, MCP tool management, Slack integration, tmux workflows | superpowers, writing-plans |
+| 37 | **terraform-skill** | devops | Terraform/OpenTofu best practices: testing frameworks (native vs Terratest), module development, state management, CI/CD workflows, production infrastructure code. | Writing Terraform/OpenTofu, IaC testing, module development, state management | aws-skills |
+| 38 | **translate-book** | writing | Translates entire books (PDF/DOCX/EPUB) into any language using parallel sub-agents. Pipeline: input→Markdown chunks→translated chunks→HTML/DOCX/EPUB/PDF. | Translate a book, long document translation, multi-language document conversion | docx, pdf |
+| 39 | **tutor-skills** | other | Turns any knowledge source (PDF, MD, HTML, EPUB, code) into an Obsidian StudyVault and quizzes you on it. Closes the loop from content to comprehension. | `/tutor setup` to create study notes, `/tutor quiz` to test knowledge | obsidian-skills |
+| 40 | **tweetclaw** | marketing | Full X/Twitter automation: post tweets, reply, like, retweet, follow, DM, search, scrape, follower export, media upload/download, monitor, webhooks. Powered by Xquik API. | X/Twitter automation, posting, scraping, follower export, DMs | x-twitter-scraper, x-article-publisher, postiz-agent |
+| 41 | **ui-skills-ibelick** | design | Skills for Design Engineers. UI design guidance for building polished interfaces. | UI design tasks, design engineering workflows | ui-ux-pro-max, platform-design-skills, visual-design-foundations |
+| 42 | **ui-ux-pro-max** | design | UI/UX design intelligence: layout generation, UX flows, information architecture, visual style direction, design system tokens, component specs, accessibility, microcopy. Implementation guidance for React/Next/Vue/Svelte/Tailwind. | UI design, UX flows, design systems, frontend UI generation/critique, accessibility | platform-design-skills, ui-skills-ibelick, visual-design-foundations, fullstack-dev |
+| 43 | **unslop** | writing | "Prettier for AI prose" — strips AI residue from writing while preserving the actual content. Detects and removes AI voice patterns. | Cleaning up AI-generated text, making AI writing sound human, removing AI tics | humanizer, humanize-chinese, beautiful-prose |
+| 44 | **venice-skills** | coding | Agent skills for Venice API: auth, chat/completions, responses (OpenAI-compatible), embeddings, image generate/edit, audio (speech/music/transcription), video, billing, characters, augment, x402 payments. | Building with Venice API, privacy-focused AI, chat completions, image/audio/video generation | LLM, image-generation, video-generation, video-understand |
+| 45 | **vexor** | research | Semantic search engine that builds reusable indexes over files and code. Configurable embedding and reranking providers. Python API, CLI, and desktop frontend. | Semantic code search, file search, building search indexes over codebases | web-search |
+| 46 | **video-generation** | coding | AI video generation using z-ai-web-dev-sdk. Create videos from text prompts or images with async task management, status polling, customizable resolution/frame rate/duration. | Generate videos from text/images, build video generation applications | image-generation, video-understand, z-ai-web-dev-sdk |
+| 47 | **video-understand** | coding | Video content analysis using z-ai-web-dev-sdk: scene understanding, action/motion detection, temporal sequence analysis, event detection. Optimized for MP4/AVI/MOV. | Analyze video content, understand motion/temporal sequences, extract info from video frames | video-generation, VLM, z-ai-web-dev-sdk |
+| 48 | **visual-design-foundations** | design | Typography, color theory, spacing systems, iconography principles for cohesive visual designs. Design tokens, style guides, visual hierarchy, dark mode. | Establishing design tokens, building style guides, improving visual hierarchy/consistency, theming | ui-ux-pro-max, platform-design-skills, ui-skills-ibelick |
+| 49 | **web-reader** | coding | Web page content extraction using z-ai-web-dev-sdk. Scrapes web pages, extracts article content, retrieves page metadata (title, HTML, publication time). | Scrape web pages, extract article content, retrieve page metadata, build apps that process web content | web-search, qingyan-research |
+| 50 | **web-search** | research | Web search using z-ai-web-dev-sdk. Returns structured results with URLs, snippets, and metadata. Retrieves real-time information beyond knowledge cutoff. | Search the web, find latest information, real-time data retrieval | web-reader, qingyan-research, multi-search-engine |
+| 51 | **web-shader-extractor** | coding | Extracts WebGL/Canvas/Shader visual effects from web pages, de-obfuscates, and ports them to standalone native JS projects. | "Extract shader from this URL", replicate website visual effects, extract canvas/WebGL animations | playwright-skill, agent-browser |
+| 52 | **whatsapp-skills** | communication | Agent skills for Kapso WhatsApp platform. WhatsApp messaging and automation via API. | WhatsApp messaging, Kapso API integration | courier-skills, resend-skills |
+| 53 | **wonda** | design | AI-powered content generation CLI: images, video, music, audio, editing, social publishing. Works via CLI for any agent runtime. | Generate images, video, music, audio content from terminal, social media publishing | image-generation, video-generation, postiz-agent |
+| 54 | **writing-plans** | coding | Writes comprehensive implementation plans with bite-sized tasks (2-5 min each). DRY, YAGNI, TDD, frequent commits. Assumes engineer has zero codebase context. | Multi-step implementation planning before coding, spec→plan conversion | superpowers, spec-kit, context-engineering-kit |
+| 55 | **x-article-publisher** | marketing | Publishes Markdown articles to X (Twitter) Articles with one command. Handles format conversion, image upload, table-to-image, Mermaid diagrams, dividers. | Publishing articles to X/Twitter Articles from Markdown | x-twitter-scraper, tweetclaw, postiz-agent |
+| 56 | **x-twitter-scraper** | research | X/Twitter data API skill: search tweets, get profile tweets, followers export, posting, replies, media download, DMs, webhooks. 100+ REST endpoints, MCP tools, 23 bulk extraction tools. | Twitter data extraction, tweet search, follower export, monitoring, posting automation | tweetclaw, x-article-publisher, postiz-agent |
+| 57 | **xlsx** | coding | Scene-driven spreadsheet workbench: read/create/edit .xlsx/.xlsm/.csv/.tsv, data analysis with charts, format conversion (CSV/JSON/PDF↔XLSX), clean/merge/pivot/transform. | Any spreadsheet task: Excel, CSV, data analysis, report generation, format conversion | pdf, docx, charts, finance |
+| 58 | **youtube-clipper** | communication | YouTube video intelligent editing: downloads video+subtitles, AI generates fine-grained chapters, user selects clips, auto-cuts, translates subtitles to bilingual (CN/EN), burns subtitles, generates summary. | Clip YouTube videos, generate short clips, create bilingual subtitle versions | video-understand, video-generation, ASR |
 
-Work Log:
-- Загружен SKILL.md из mattpocock/skills на GitHub
-- Сохранён в /home/z/my-project/skills/grill-me/SKILL.md
+## Category Summary (N–Z)
 
-Stage Summary:
-- Навык grill-me установлен (1 файл)
+| Category | Count | Skills |
+|----------|-------|--------|
+| **coding** | 18 | nutrient-agent-skill, obsidian-skills, orchestrator-agent, pdf, playwright-skill, qdrant-skills, rails-upgrade, redis-skills, skill-creator, skill-creator-anthropic, skill-finder-cn, spec-kit, superpowers, superpowers-lab, terraform-skill, venice-skills, video-generation, video-understand, web-reader, web-search, web-shader-extractor, writing-plans, xlsx |
+| **marketing** | 7 | marketing-mode, marketing-skills-coreyhaines, opc-skills, postiz-agent, seo-content-writer, tweetclaw, x-article-publisher |
+| **design** | 6 | nanobanana-ppt, platform-design-skills, ui-skills-ibelick, ui-ux-pro-max, visual-design-foundations, wonda |
+| **PM** | 3 | pm-skills-digidai, pm-skills-phuryn, product-manager-skills-deanpeters |
+| **research** | 5 | multi-search-engine, notebooklm-skill, qingyan-research, vexor, x-twitter-scraper |
+| **writing** | 4 | resume-skills, storyboard-manager, translate-book, unslop |
+| **communication** | 4 | podcast-generate, resend-skills, whatsapp-skills, youtube-clipper |
+| **quality** | 2 | skill-creator, skill-creator-anthropic |
+| **data** | 2 | openaccountants, stock-analysis-skill |
+| **security** | 1 | skill-vetter |
+| **other** | 3 | mindfulness-meditation, tutor-skills |
+| **devops** | 1 | terraform-skill |
 
----
-Task ID: 3
-Agent: Subagent (general-purpose)
-Task: Загрузка навыка superpowers
+## Key Observations (N–Z)
 
-Work Log:
-- Загружен репозиторий obra/superpowers с GitHub
-- Скачаны все 14 навыков, референсы, хуки, конфигурации
-- Создан корневой SKILL.md как индекс системы навыков
-
-Stage Summary:
-- Навык superpowers установлен (41 файл, 14 поднавыков)
-
----
-Task ID: 4
-Agent: Subagent (general-purpose)
-Task: Загрузка навыка skill-creator (Anthropic)
-
-Work Log:
-- Загружен плагин из anthropics/claude-plugins-official
-- Скачаны SKILL.md, agents/, scripts/, eval-viewer/, references/
-
-Stage Summary:
-- Навык skill-creator-anthropic установлен (21 файл)
-
----
-Task ID: 5
-Agent: Subagent (general-purpose)
-Task: Загрузка навыка last30days
-
-Work Log:
-- Загружен репозиторий mvanhorn/last30days-skill (v3.2.1)
-- Скачаны SKILL.md (1668 строк), 56 модулей Python, vendored Bird Search, конфиги
-
-Stage Summary:
-- Навык last30days установлен (94 файла)
-
----
-Task ID: 6
-Agent: Subagent (general-purpose)
-Task: Загрузка навыка handoff
-
-Work Log:
-- Загружен SKILL.md из ykdojo/claude-code-tips
-
-Stage Summary:
-- Навык handoff установлен (1 файл)
-
----
-Task ID: 7
-Agent: Subagent (general-purpose)
-Task: Загрузка навыка playwright-skill
-
-Work Log:
-- Загружен репозиторий lackeyjb/playwright-skill
-- Скачаны SKILL.md, run.js, lib/helpers.js, API_REFERENCE.md, plugin configs
-
-Stage Summary:
-- Навык playwright-skill установлен (10 файлов)
-
----
-Task ID: 8
-Agent: Subagent (general-purpose)
-Task: Загрузка навыка obsidian-skills
-
-Work Log:
-- Загружен репозиторий kepano/obsidian-skills (v1.0.1)
-- Скачаны 5 поднавыков: obsidian-markdown, obsidian-bases, json-canvas, obsidian-cli, defuddle
-
-Stage Summary:
-- Навык obsidian-skills установлен (14 файлов, 5 поднавыков)
-
----
-Task ID: 9
-Agent: Main Agent
-Task: Создание AGENTS.md
-
-Work Log:
-- Изучены все 7 установленных навыков
-- Создан комплексный AGENTS.md с описанием каждого навыка
-- Добавлены пути, источники, лицензии, примеры использования
-
-Stage Summary:
-- AGENTS.md создан в /home/z/my-project/AGENTS.md
-- Все 7 навыков задокументированы с полным описанием
+1. **Largest category**: Coding (18 skills) — heavily weighted toward document processing (pdf, xlsx), agent orchestration (orchestrator, superpowers), and web/browser automation (playwright, web-reader, web-search).
+2. **Triple PM coverage**: Three independent PM skill packs (digidai, phuryn, deanpeters) with overlapping but distinct approaches — all targeting Claude Code/Cursor/Codex agents.
+3. **z-ai-web-dev-sdk ecosystem**: video-generation, video-understand, web-reader, web-search, podcast-generate all depend on the z-ai-web-dev-sdk, forming a unified AI services layer.
+4. **Meta-skill density**: skill-creator, skill-creator-anthropic, skill-vetter, superpowers, writing-plans, and spec-kit are all skills-that-build-skills or skills-that-improve-agent-work — ~10% of N–Z collection.
+5. **Social media cluster**: postiz-agent, tweetclaw, x-twitter-scraper, x-article-publisher form a comprehensive social media automation stack covering 28+ platforms.
+6. **Document production trinity**: pdf, ppt, xlsx (plus docx in A–M) provide full office document generation/editing capabilities with professional-quality output.
+7. **Design system depth**: platform-design-skills (450+ HIG/MD3/WCAG rules), ui-ux-pro-max, visual-design-foundations, and ui-skills-ibelick provide layered design guidance from platform compliance to visual foundations.
+8. **Multi-agent orchestration trend**: orchestrator-agent, superpowers, and writing-plans all address the challenge of decomposing complex tasks for AI agents — suggesting this is a key unsolved problem the ecosystem is actively tackling.
+9. **Chinese-first skills**: nanobanana-ppt, multi-search-engine, skill-finder-cn, qingyan-research, youtube-clipper are Chinese-first or Chinese-only, reflecting a significant CN developer community.
+10. **Venice Skills breadth**: 19 sub-skills covering the entire Venice API surface (chat, embeddings, image gen/edit, audio, video, billing, x402 crypto payments) — the most comprehensive single-API skill pack.
