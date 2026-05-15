@@ -1,0 +1,1027 @@
+{
+  "version": "2.0.0",
+  "generated": "2026-05-15",
+  "total_skills": 122,
+  "standard": "https://agentskills.io/specification",
+  "repository": "https://github.com/fyh7777-jpg/ai-skills-collection",
+  "categories": {
+    "coding": {
+      "name": "Кодирование и разработка",
+      "count": 29
+    },
+    "research": {
+      "name": "Исследование и анализ",
+      "count": 13
+    },
+    "quality": {
+      "name": "Качество и безопасность",
+      "count": 9
+    },
+    "pm": {
+      "name": "PM и стратегия",
+      "count": 8
+    },
+    "content": {
+      "name": "Контент и письмо",
+      "count": 9
+    },
+    "documents": {
+      "name": "Документы и визуализация",
+      "count": 8
+    },
+    "marketing": {
+      "name": "Маркетинг и коммуникация",
+      "count": 15
+    },
+    "media": {
+      "name": "Медиа и генерация",
+      "count": 10
+    },
+    "meta": {
+      "name": "Meta-навыки",
+      "count": 16
+    },
+    "infrastructure": {
+      "name": "Инфраструктура и интеграции",
+      "count": 5
+    }
+  },
+  "skills": [
+    {
+      "name": "ASR",
+      "description": "Speech-to-text (automatic speech recognition) for transcribing audio files",
+      "category": "media",
+      "path": "skills/ASR/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "LLM",
+      "description": "Large language model chat completions for conversational AI applications",
+      "category": "media",
+      "path": "skills/LLM/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "TTS",
+      "description": "Text-to-speech generation for converting text to spoken audio",
+      "category": "coding",
+      "path": "skills/TTS/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "VLM",
+      "description": "Vision-language model capabilities for image understanding and analysis",
+      "category": "media",
+      "path": "skills/VLM/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "advertising-skills-kimbarrett",
+      "description": "Advertising strategy and campaign management skills",
+      "category": "marketing",
+      "path": "skills/advertising-skills-kimbarrett/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "agency-agents",
+      "description": "Multi-domain agency agent framework with academic, design, engineering, and marketing modules",
+      "category": "infrastructure",
+      "path": "skills/agency-agents/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "agent-browser",
+      "description": "Fast Rust-based headless browser automation CLI for AI agent navigation",
+      "category": "meta",
+      "path": "skills/agent-browser/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "agno-framework",
+      "description": "Agno AI agent framework for building production-grade AI applications",
+      "category": "infrastructure",
+      "path": "skills/agno-framework/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "ai-marketing-skills-brian",
+      "description": "Comprehensive AI marketing toolkit including content generation, LinkedIn optimization, and social media management",
+      "category": "marketing",
+      "path": "skills/ai-marketing-skills-brian/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "ai-news-collectors",
+      "description": "Automated AI news aggregation and collection from multiple sources",
+      "category": "meta",
+      "path": "skills/ai-news-collectors/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "ai-skills-sanjay",
+      "description": "Collection of AI skills for various development and productivity tasks",
+      "category": "meta",
+      "path": "skills/ai-skills-sanjay/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "aminer-academic-search",
+      "description": "Academic paper search and scholarly research via AMiner Open Platform",
+      "category": "research",
+      "path": "skills/aminer-academic-search/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "aminer-daily-paper",
+      "description": "Personalized academic paper recommendations based on research interests",
+      "category": "research",
+      "path": "skills/aminer-daily-paper/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "aminer-free-academic",
+      "description": "Free academic paper access and research tools",
+      "category": "research",
+      "path": "skills/aminer-free-academic/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "angular-skills",
+      "description": "Angular framework development skills for building web applications",
+      "category": "coding",
+      "path": "skills/angular-skills/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "anti-pua",
+      "description": "Detect and analyze manipulative communication patterns (anti-PUA toolkit)",
+      "category": "content",
+      "path": "skills/anti-pua/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "app-store-preflight",
+      "description": "Scan iOS/macOS Xcode projects for common App Store rejection patterns",
+      "category": "quality",
+      "path": "skills/app-store-preflight/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "aso-skills",
+      "description": "App Store Optimization skills for improving mobile app discoverability",
+      "category": "marketing",
+      "path": "skills/aso-skills/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "auto-target-tracker",
+      "description": "Automated target tracking and goal monitoring system",
+      "category": "coding",
+      "path": "skills/auto-target-tracker/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "aws-skills",
+      "description": "Amazon Web Services cloud infrastructure and deployment skills",
+      "category": "coding",
+      "path": "skills/aws-skills/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "beautiful-prose",
+      "description": "Clean, forceful English prose writing without AI tics or filler",
+      "category": "content",
+      "path": "skills/beautiful-prose/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "blog-writer",
+      "description": "Blog post creation and writing with style guide enforcement",
+      "category": "content",
+      "path": "skills/blog-writer/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "browser-use",
+      "description": "Browser automation framework for AI agents with Python SDK",
+      "category": "infrastructure",
+      "path": "skills/browser-use/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "charlie-cfo",
+      "description": "AI CFO for bootstrapped startups — financial frameworks, unit economics, and capital allocation",
+      "category": "pm",
+      "path": "skills/charlie-cfo/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "charts",
+      "description": "Professional chart and diagram creation including data visualizations and structural diagrams",
+      "category": "documents",
+      "path": "skills/charts/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "claude-memory",
+      "description": "Persistent memory system for Claude Code sessions",
+      "category": "meta",
+      "path": "skills/claude-memory/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "claude-seo",
+      "description": "SEO optimization and search engine visibility tools for Claude",
+      "category": "marketing",
+      "path": "skills/claude-seo/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "claude-speed-reader",
+      "description": "Fast document reading and summarization for Claude",
+      "category": "content",
+      "path": "skills/claude-speed-reader/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "clawmoat",
+      "description": "Security-first skill vetting for AI agents — checks for red flags and suspicious patterns",
+      "category": "quality",
+      "path": "skills/clawmoat/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "coderabbit-skills",
+      "description": "CodeRabbit AI code review integration and development skills",
+      "category": "quality",
+      "path": "skills/coderabbit-skills/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "coding-agent",
+      "description": "Autonomous coding agent with planning, execution, and verification capabilities",
+      "category": "coding",
+      "path": "skills/coding-agent/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "content-strategy",
+      "description": "Content strategy planning and execution framework",
+      "category": "marketing",
+      "path": "skills/content-strategy/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "contentanalysis",
+      "description": "Extract wisdom and key insights from various content sources",
+      "category": "content",
+      "path": "skills/contentanalysis/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "context-engineering-kit",
+      "description": "Context engineering toolkit for optimizing AI agent prompts and workflows",
+      "category": "coding",
+      "path": "skills/context-engineering-kit/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "courier-skills",
+      "description": "Multi-channel notification management with Courier (email, SMS, push, Slack)",
+      "category": "marketing",
+      "path": "skills/courier-skills/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "creative-director",
+      "description": "Creative direction and visual design leadership for AI-assisted projects",
+      "category": "coding",
+      "path": "skills/creative-director/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "docx",
+      "description": "Comprehensive Word document creation, editing, and analysis with tracked changes",
+      "category": "documents",
+      "path": "skills/docx/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "dorothy",
+      "description": "Full-stack AI agent platform with MCP integrations and social media tools",
+      "category": "coding",
+      "path": "skills/dorothy/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "dream-interpreter",
+      "description": "AI-powered dream interpretation and psychological analysis",
+      "category": "research",
+      "path": "skills/dream-interpreter/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "email-marketing-bible",
+      "description": "Comprehensive email marketing knowledge base with 908 sources and benchmarks",
+      "category": "marketing",
+      "path": "skills/email-marketing-bible/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "ffuf-skill",
+      "description": "Web fuzzing and security testing with ffuf tool integration",
+      "category": "coding",
+      "path": "skills/ffuf-skill/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "finance",
+      "description": "Financial data analysis, stock prices, and market research tools",
+      "category": "research",
+      "path": "skills/finance/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "founder-skills",
+      "description": "Startup founder toolkit with essential skills for early-stage companies",
+      "category": "pm",
+      "path": "skills/founder-skills/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "frontend-slides",
+      "description": "Create stunning animation-rich HTML presentations from scratch or PowerPoint",
+      "category": "documents",
+      "path": "skills/frontend-slides/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "fullstack-dev",
+      "description": "Fullstack web development with Next.js, TypeScript, Tailwind CSS, and Prisma",
+      "category": "coding",
+      "path": "skills/fullstack-dev/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "get-fortune-analysis",
+      "description": "Fortune and astrology analysis based on lunar calendar calculations",
+      "category": "research",
+      "path": "skills/get-fortune-analysis/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "gift-evaluator",
+      "description": "AI-powered gift recommendation and evaluation assistant",
+      "category": "content",
+      "path": "skills/gift-evaluator/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "grill-me",
+      "description": "Interview and stress-test plans or designs until reaching shared understanding",
+      "category": "quality",
+      "path": "skills/grill-me/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "hand-drawn-diagrams",
+      "description": "Create hand-drawn Excalidraw diagrams, wireframes, and page mockups",
+      "category": "documents",
+      "path": "skills/hand-drawn-diagrams/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "handoff",
+      "description": "Write or update handoff documents for seamless agent context transfer",
+      "category": "meta",
+      "path": "skills/handoff/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "humanize-chinese",
+      "description": "Detect and humanize AI-generated Chinese text for AIGC detection evasion",
+      "category": "quality",
+      "path": "skills/humanize-chinese/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "humanizer",
+      "description": "Remove signs of AI-generated writing to make text sound natural and human",
+      "category": "quality",
+      "path": "skills/humanizer/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "image-edit",
+      "description": "AI-powered image editing and manipulation capabilities",
+      "category": "media",
+      "path": "skills/image-edit/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "image-generation",
+      "description": "AI image generation from text descriptions using various models",
+      "category": "media",
+      "path": "skills/image-generation/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "image-understand",
+      "description": "Image understanding and visual content analysis with AI",
+      "category": "media",
+      "path": "skills/image-understand/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "interview-designer",
+      "description": "Design and conduct structured interviews for research and hiring",
+      "category": "pm",
+      "path": "skills/interview-designer/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "ios-accessibility-audit",
+      "description": "SwiftUI WCAG accessibility auditing for iOS applications",
+      "category": "coding",
+      "path": "skills/ios-accessibility-audit/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "ios-simulator",
+      "description": "iOS simulator management and testing automation",
+      "category": "coding",
+      "path": "skills/ios-simulator/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "kreuzberg",
+      "description": "Multi-language document conversion toolkit with Rust and Python",
+      "category": "coding",
+      "path": "skills/kreuzberg/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "last30days",
+      "description": "Research what people say about any topic in the last 30 days across social platforms",
+      "category": "research",
+      "path": "skills/last30days/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "linear-skill",
+      "description": "Linear project management — issues, projects, and team workflow management",
+      "category": "pm",
+      "path": "skills/linear-skill/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "market-research-reports",
+      "description": "Automated market research report generation and analysis",
+      "category": "research",
+      "path": "skills/market-research-reports/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "marketing-mode",
+      "description": "Marketing mode activation for AI agents with specialized prompts and workflows",
+      "category": "marketing",
+      "path": "skills/marketing-mode/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "marketing-skills-coreyhaines",
+      "description": "Marketing skills collection focused on content strategy and growth",
+      "category": "marketing",
+      "path": "skills/marketing-skills-coreyhaines/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "mcp-servers",
+      "description": "Model Context Protocol server management and integration toolkit",
+      "category": "infrastructure",
+      "path": "skills/mcp-servers/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "mem0",
+      "description": "Mem0 memory layer for AI agents — persistent, personalized memory management",
+      "category": "infrastructure",
+      "path": "skills/mem0/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "mindfulness-meditation",
+      "description": "Mindfulness and meditation guidance for developer wellness",
+      "category": "meta",
+      "path": "skills/mindfulness-meditation/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "multi-search-engine",
+      "description": "Multi-engine search aggregator combining results from multiple search providers",
+      "category": "coding",
+      "path": "skills/multi-search-engine/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "nanobanana-ppt",
+      "description": "AI-powered PPT and video presentation generation with transitions",
+      "category": "documents",
+      "path": "skills/nanobanana-ppt/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "notebooklm-skill",
+      "description": "Query Google NotebookLM notebooks directly from Claude Code",
+      "category": "research",
+      "path": "skills/notebooklm-skill/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "nutrient-agent-skill",
+      "description": "Nutrient analysis and food data processing agent",
+      "category": "meta",
+      "path": "skills/nutrient-agent-skill/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "obsidian-skills",
+      "description": "Obsidian knowledge base management and note-taking integration",
+      "category": "meta",
+      "path": "skills/obsidian-skills/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "opc-skills",
+      "description": "OPC (Open Platform for Commerce) skills collection",
+      "category": "coding",
+      "path": "skills/opc-skills/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "openaccountants",
+      "description": "Open-source accounting and financial management toolkit",
+      "category": "meta",
+      "path": "skills/openaccountants/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "orchestrator-agent",
+      "description": "AI agent orchestration framework for multi-agent coordination",
+      "category": "pm",
+      "path": "skills/orchestrator-agent/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "pdf",
+      "description": "PDF document creation, editing, analysis, and typesetting",
+      "category": "documents",
+      "path": "skills/pdf/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "platform-design-skills",
+      "description": "Platform design skills following Apple HIG and design system best practices",
+      "category": "coding",
+      "path": "skills/platform-design-skills/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "playwright-skill",
+      "description": "Complete browser automation with Playwright for testing and web interaction",
+      "category": "quality",
+      "path": "skills/playwright-skill/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "pm-skills-digidai",
+      "description": "PM skills for Claude Code — SaaS metrics, PRD critique, roadmaps, and discovery",
+      "category": "pm",
+      "path": "skills/pm-skills-digidai/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "pm-skills-phuryn",
+      "description": "Product management skills covering analytics, execution, and go-to-market strategy",
+      "category": "pm",
+      "path": "skills/pm-skills-phuryn/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "podcast-generate",
+      "description": "AI-powered podcast generation from text content",
+      "category": "media",
+      "path": "skills/podcast-generate/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "postiz-agent",
+      "description": "Social media scheduling and publishing across 28+ channels",
+      "category": "marketing",
+      "path": "skills/postiz-agent/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "ppt",
+      "description": "PowerPoint presentation creation, editing, and analysis for .pptx files",
+      "category": "documents",
+      "path": "skills/ppt/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "product-manager-skills-deanpeters",
+      "description": "Product manager skills for strategy, research, and marketplace planning",
+      "category": "pm",
+      "path": "skills/product-manager-skills-deanpeters/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "qdrant-skills",
+      "description": "Qdrant vector database integration for semantic search and RAG applications",
+      "category": "coding",
+      "path": "skills/qdrant-skills/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "qingyan-research",
+      "description": "Research and analysis framework (Qingyan methodology)",
+      "category": "research",
+      "path": "skills/qingyan-research/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "rails-upgrade",
+      "description": "Ruby on Rails application upgrade path analysis and migration tool",
+      "category": "coding",
+      "path": "skills/rails-upgrade/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "redis-skills",
+      "description": "Redis integration skills for caching, queues, and data management",
+      "category": "coding",
+      "path": "skills/redis-skills/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "resend-skills",
+      "description": "Email sending and management with Resend API integration",
+      "category": "marketing",
+      "path": "skills/resend-skills/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "resume-skills",
+      "description": "Professional resume creation, review, and optimization skills",
+      "category": "content",
+      "path": "skills/resume-skills/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "seo-content-writer",
+      "description": "SEO-optimized content writing with keyword research and on-page optimization",
+      "category": "content",
+      "path": "skills/seo-content-writer/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "skill-creator",
+      "description": "Create, modify, and optimize AI agent skills with performance measurement",
+      "category": "meta",
+      "path": "skills/skill-creator/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "skill-creator-anthropic",
+      "description": "Skill creation and management tools following Anthropic patterns",
+      "category": "meta",
+      "path": "skills/skill-creator-anthropic/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "skill-finder-cn",
+      "description": "Chinese-language AI skill discovery and recommendation engine",
+      "category": "meta",
+      "path": "skills/skill-finder-cn/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "skill-vetter",
+      "description": "Security-first skill vetting for AI agents before installation",
+      "category": "quality",
+      "path": "skills/skill-vetter/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "spec-kit",
+      "description": "Specification-driven development toolkit for AI agent workflows",
+      "category": "meta",
+      "path": "skills/spec-kit/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "stock-analysis-skill",
+      "description": "Stock market analysis and investment research tools",
+      "category": "research",
+      "path": "skills/stock-analysis-skill/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "storyboard-manager",
+      "description": "Story planning and storyboard management for creative projects",
+      "category": "coding",
+      "path": "skills/storyboard-manager/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "superpowers",
+      "description": "Enhanced AI agent capabilities and supercharged workflows collection",
+      "category": "meta",
+      "path": "skills/superpowers/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "superpowers-lab",
+      "description": "Experimental AI agent capabilities and cutting-edge features",
+      "category": "meta",
+      "path": "skills/superpowers-lab/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "terraform-skill",
+      "description": "Terraform infrastructure-as-code skills for cloud provisioning",
+      "category": "coding",
+      "path": "skills/terraform-skill/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "translate-book",
+      "description": "Book translation across languages using parallel AI sub-agents",
+      "category": "content",
+      "path": "skills/translate-book/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "tutor-skills",
+      "description": "Educational tutoring and learning assistance skills",
+      "category": "coding",
+      "path": "skills/tutor-skills/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "tweetclaw",
+      "description": "Tweet drafting, review, and Twitter/X content management tools",
+      "category": "marketing",
+      "path": "skills/tweetclaw/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "ui-skills-ibelick",
+      "description": "UI development skills collection by ibelick for frontend components",
+      "category": "coding",
+      "path": "skills/ui-skills-ibelick/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "description": "Advanced UI/UX design and prototyping capabilities",
+      "category": "coding",
+      "path": "skills/ui-ux-pro-max/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "unslop",
+      "description": "AI text quality improvement — remove slop, improve clarity and precision",
+      "category": "quality",
+      "path": "skills/unslop/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "venice-skills",
+      "description": "Skills collection for Venice AI platform integration",
+      "category": "coding",
+      "path": "skills/venice-skills/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "vexor",
+      "description": "AI-powered development tools and code assistance framework",
+      "category": "coding",
+      "path": "skills/vexor/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "video-generation",
+      "description": "AI video generation from text descriptions and prompts",
+      "category": "media",
+      "path": "skills/video-generation/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "video-understand",
+      "description": "Video content understanding, scene description, and temporal analysis",
+      "category": "media",
+      "path": "skills/video-understand/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "visual-design-foundations",
+      "description": "Visual design fundamentals and design system foundations",
+      "category": "coding",
+      "path": "skills/visual-design-foundations/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "web-reader",
+      "description": "Web page content extraction and article parsing capabilities",
+      "category": "research",
+      "path": "skills/web-reader/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "web-search",
+      "description": "Real-time web search for up-to-date information retrieval",
+      "category": "research",
+      "path": "skills/web-search/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "web-shader-extractor",
+      "description": "Extract WebGL/Canvas shader visual effects from websites",
+      "category": "coding",
+      "path": "skills/web-shader-extractor/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "whatsapp-skills",
+      "description": "WhatsApp messaging integration and automation skills",
+      "category": "marketing",
+      "path": "skills/whatsapp-skills/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "wonda",
+      "description": "AI agent skills for Wonda platform with MCP support",
+      "category": "coding",
+      "path": "skills/wonda/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "writing-plans",
+      "description": "Structured plan writing and task decomposition framework",
+      "category": "meta",
+      "path": "skills/writing-plans/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "x-article-publisher",
+      "description": "Automated article publishing to X/Twitter with formatting",
+      "category": "marketing",
+      "path": "skills/x-article-publisher/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "x-twitter-scraper",
+      "description": "X/Twitter data scraping and social media intelligence gathering",
+      "category": "marketing",
+      "path": "skills/x-twitter-scraper/",
+      "has_skill_md": false,
+      "source": "community"
+    },
+    {
+      "name": "xlsx",
+      "description": "Excel spreadsheet creation, editing, analysis, and data visualization",
+      "category": "documents",
+      "path": "skills/xlsx/",
+      "has_skill_md": true,
+      "source": "community"
+    },
+    {
+      "name": "youtube-clipper",
+      "description": "YouTube video clipping, subtitle translation, and bilingual video generation",
+      "category": "media",
+      "path": "skills/youtube-clipper/",
+      "has_skill_md": true,
+      "source": "community"
+    }
+  ]
+}

@@ -1,33 +1,36 @@
 # AI Skills Collection
 
-> **122 AI agent skills** для chat.a.ai, Claude Code, Cline, Cursor и совместимых сред.
-> Единая система с мастер-логикой разработки, quality gates и готовыми сценариями.
+> **122 AI agent skills** для chat.a.ai, Claude Code, Cursor, Windsurf, Cline, Gemini CLI и совместимых платформ.
+> Единая система с мастер-логикой разработки, quality gates, мульти-агентной оркестрацией и готовыми сценариями.
 > Powered by Z.ai (Zhipu AI) GLM models + multi-provider support.
+> Следует стандарту [Agent Skills Specification](https://agentskills.io/specification).
 
 [![Skills](https://img.shields.io/badge/skills-122-blue)](skills/)
 [![Categories](https://img.shields.io/badge/categories-12-green)](DEVELOPMENT.md)
 [![Workflows](https://img.shields.io/badge/workflows-10-orange)](WORKFLOWS.md)
 [![License](https://img.shields.io/badge/license-MIT-informational)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-chat.a.ai%20%2B%20Claude%20Code%20%2B%20Cline-9cf)]()
+[![SKILL.md Standard](https://img.shields.io/badge/standard-SKILL.md%20v1.0-purple)](https://agentskills.io/specification)
+[![OWASP AST10](https://img.shields.io/badge/security-OWASP%20AST10-red)](https://owasp.org/www-project-agentic-skills-top-10)
+[![Platform](https://img.shields.io/badge/platform-chat.a.ai%20%7C%20Claude%20Code%20%7C%20Cursor%20%7C%20Windsurf-9cf)]()
 
 ---
 
 ## Что это
 
-Коллекция из **122 навыков (skills)** для AI-агентов, организованных в единую систему агентской разработки. Совместима с **chat.a.ai (Z.ai)**, Claude Code, Cline, Cursor, Roo Code, Kilo Code и другими агентскими платформами.
+Коллекция из **122 навыков (skills)** для AI-агентов, организованных в единую систему агентской разработки. Соответствует **SKILL.md стандарту** (agentskills.io) — работает на chat.a.ai (Z.ai), Claude Code, Cline, Cursor, Windsurf, Roo Code, Kilo Code, Gemini CLI, JetBrains и других SKILL.md-совместимых платформах.
 
-Включает:
-- **Мульти-агентную оркестрацию** (`orchestrator-agent`) — 9-фазный workflow с 7 ролями
-- **Методологию разработки** (`superpowers`) — 14 поднавыков (TDD, debugging, code review)
+### Ключевые возможности
+
+- **SKILL.md стандарт** — каждая директория навыка содержит `SKILL.md` с YAML frontmatter, совместимый с Claude Code, Cursor, Windsurf, Copilot и 12+ инструментами
+- **Мульти-агентная оркестрация** (`orchestrator-agent`) — 9-фазный workflow с 7 ролями, поддерживает OpenAI Agents SDK, CrewAI, LangGraph
+- **Методология разработки** (`superpowers`) — 14 поднавыков (TDD, debugging, code review, git worktrees)
 - **Spec-Driven Development** (`spec-kit`) — от GitHub, 9 slash-команд, 30+ интеграций
 - **200+ агент-специалистов** (`agency-agents`) — 14 дивизионов
 - **Research-инструменты** (`last30days`) — ресерч за 30 дней из 14+ источников
-- **Инструменты качества** (`playwright-skill`, `coderabbit-skills`, `humanizer`)
-- **Безопасность агентов** (`clawmoat`) — сканер security рисков
-- **Автономный браузер** (`browser-use`) — AI-агент управляет браузером
+- **Quality Gates** — 5-уровневая система верификации с OWASP AST10 security
+- **MCP-интеграции** (`mcp-servers`) — 140+ серверов через Model Context Protocol
 - **Persistent Memory** (`mem0`) — graph-based память между сессиями
-- **MCP-серверы** (`mcp-servers`) — 140+ интеграций (Model Context Protocol)
-- **Agent Framework** (`agno-framework`) — фреймворк для мульти-агентных систем
+- **Security** (`clawmoat`) — сканер безопасности агентов + `skill-vetter`
 
 ## Быстрый старт
 
@@ -39,7 +42,7 @@ cd ai-skills-collection
 # 2. Изучи систему
 cat DEVELOPMENT.md    # Мастер-логика: архитектура, quality gates, пайплайны
 cat WORKFLOWS.md      # 10 готовых сценариев с промптами
-cat AGENTS.md         # Каталог всех навыков
+cat AGENTS.md         # Каталог всех 122 навыков
 
 # 3. Установи Playwright (для тестирования)
 cd skills/playwright-skill && npm run setup
@@ -53,22 +56,31 @@ cd skills/playwright-skill && npm run setup
 | **Claude Code** | Full | `claude` CLI с project root |
 | **Cline** | Full | Z.ai provider: `docs.cline.bot/provider-config/zai` |
 | **Cursor** | Full | `.cursorrules` + AGENTS.md |
+| **Windsurf** | Full | `.windsurf/mcp.json` + AGENTS.md |
 | **Roo Code** | Full | AGENTS.md как context file |
 | **Kilo Code** | Full | AGENTS.md как context file |
-| **Codex** (OpenAI) | Partial | SKILL.md как system prompt |
+| **Gemini CLI** | Full | SKILL.md стандарт (Google ADK) |
+| **JetBrains** | Full | Skills Manager plugin + SKILL.md |
+| **Codex** (OpenAI) | Full | SKILL.md как system prompt |
 | **Любой LLM** | Partial | SKILL.md содержимое как system prompt |
 
 ## Структура
 
 ```
 ai-skills-collection/
-├── README.md              ← Этот файл
-├── AGENTS.md              ← Каталог навыков с описаниями
-├── DEVELOPMENT.md         ← Мастер-логика разработки
-├── WORKFLOWS.md           ← 10 готовых сценариев
-├── CLAUDE.md              ← Инструкции для агента (chat.a.ai + Claude Code)
-├── LICENSE                ← MIT
+├── SKILL.md                   ← SKILL.md стандарт (agentskills.io)
+├── README.md                  ← Этот файл
+├── AGENTS.md                  ← Каталог навыков с описаниями
+├── DEVELOPMENT.md             ← Мастер-логика разработки
+├── WORKFLOWS.md               ← 10 готовых сценариев
+├── CONTRIBUTING.md            ← Как добавить новый навык
+├── CLAUDE.md                  ← Инструкции для агента (chat.a.ai + Claude Code)
+├── catalog.json               ← Машинночитаемый индекс навыков
+├── LICENSE                    ← MIT
 ├── .gitignore
+├── .github/
+│   └── workflows/
+│       └── validate-skills.yml ← CI: валидация навыков
 ├── skills/
 │   ├── orchestrator-agent/    # Мульти-агентная оркестрация (7 ролей, 9 фаз)
 │   ├── superpowers/           # 14 поднавыков разработки
@@ -90,9 +102,14 @@ ai-skills-collection/
 │   ├── charts/                # Графики и диаграммы
 │   ├── image-generation/      # Генерация изображений
 │   ├── video-generation/      # Генерация видео
+│   ├── TTS/                   # Text-to-speech
+│   ├── ASR/                   # Speech-to-text
+│   ├── VLM/                   # Vision-Language Model
+│   ├── LLM/                   # Chat completions
 │   ├── claude-seo/            # SEO (25 поднавыков)
 │   ├── email-marketing-bible/ # Email-маркетинг (908 источников)
-│   └── postiz-agent/          # Публикация в 28+ каналов
+│   ├── postiz-agent/          # Публикация в 28+ каналов
+│   └── ... (122 навыка)
 ```
 
 ## 12 категорий навыков
@@ -106,9 +123,9 @@ ai-skills-collection/
 | Контент и письмо | 9 | `beautiful-prose`, `blog-writer`, `translate-book` |
 | Документы и визуализация | 8 | `docx`, `pdf`, `ppt`, `xlsx`, `charts` |
 | Маркетинг и коммуникация | 15 | `claude-seo`, `email-marketing-bible`, `postiz-agent` |
-| Медиа и генерация | 11 | `image-generation`, `video-generation`, `ASR` |
-| Meta-навыки и инфраструктура | 15 | `superpowers`, `spec-kit`, `handoff`, `claude-memory` |
-| Инфраструктура и интеграции | 5 | `mem0`, `mcp-servers`, `browser-use`, `agno-framework`, `clawmoat` |
+| Медиа и генерация | 10 | `image-generation`, `video-generation`, `ASR`, `TTS` |
+| Meta-навыки | 16 | `superpowers`, `spec-kit`, `handoff`, `claude-memory` |
+| Инфраструктура и интеграции | 5 | `mem0`, `mcp-servers`, `browser-use`, `agno-framework` |
 
 Полная карта — в [DEVELOPMENT.md](DEVELOPMENT.md#карта-навыков-по-категориям).
 
@@ -124,19 +141,19 @@ ai-skills-collection/
 Проверь аудиторию, загрузку, стиль, результат, оплату.
 ```
 
-### В Claude Code / Cline / Cursor
+### В Claude Code / Cursor / Windsurf
 
 ```
 Используй playwright-skill.
 Открой http://localhost:3000 и проверь десктоп и мобильную версию.
 ```
 
-### В любом AI-агенте
+### В любом AI-агенте (SKILL.md стандарт)
 
 1. Открой `skills/<skill-name>/SKILL.md`
-2. Скопируй содержимое как system prompt
-3. Или загрузите весь репозиторий в workspace агента
-4. AGENTS.md + CLAUDE.md обеспечат контекст автоматически
+2. YAML frontmatter содержит metadata (name, description, trigger, tools)
+3. Markdown body — инструкции для агента
+4. Работает как в Claude Code, так и в Cursor, Windsurf, Gemini CLI, JetBrains
 
 ### Готовые сценарии
 
@@ -173,6 +190,33 @@ GATHER → DECOMPOSE → DEBATE → DELEGATE → EXECUTE → REFLECT → SYNTHES
 
 Подробно: [DEVELOPMENT.md](DEVELOPMENT.md#quality-gates)
 
+## SKILL.md Стандарт
+
+Этот репозиторий следует [Agent Skills Specification](https://agentskills.io/specification) — открытому стандарту от Anthropic, принятому OpenAI, Google, JetBrains и другими платформами. Каждый навык содержит `SKILL.md` файл с YAML frontmatter:
+
+```yaml
+---
+name: skill-name
+description: Brief description
+version: 1.0.0
+tags: [tag1, tag2]
+trigger: keywords that activate this skill
+tools: [required tools]
+---
+# Skill instructions body
+```
+
+Это гарантирует кроссплатформенную совместимость — навык, созданный для Claude Code, работает в Cursor, Windsurf, Gemini CLI и других SKILL.md-совместимых инструментах.
+
+## OWASP AST10 Security
+
+Репозиторий ориентирован на безопасность агентов и следует рекомендациям [OWASP Agentic Skills Top 10](https://owasp.org/www-project-agentic-skills-top-10):
+
+- `clawmoat` — сканер security рисков агентов
+- `skill-vetter` — проверка навыков перед установкой
+- `ffuf-skill` — фаззинг и уязвимости
+- Quality Gate 4 (Pre-Deploy) — обязательная security проверка
+
 ## Z.ai SDK (встроен)
 
 Этот репозиторий использует `z-ai-web-dev-sdk` для доступа к AI-моделям GLM:
@@ -189,6 +233,18 @@ GATHER → DECOMPOSE → DEBATE → DELEGATE → EXECUTE → REFLECT → SYNTHES
 | Page Reader | `zai.functions.invoke('page_reader')` |
 
 CLI: `z-ai chat` / `z-ai image` / `z-ai tts` / `z-ai asr` / `z-ai video`
+
+## Экосистема и маркетплейсы
+
+Навыки из этого репозитория могут быть опубликованы на:
+
+| Маркетплейс | URL | Описание |
+|-------------|-----|----------|
+| **Agensi** | [agensi.io](https://www.agensi.io) | SKILL.md + MCP discovery |
+| **MCP Market** | [mcpmarket.com](https://mcpmarket.com) | Claude Code commands & plugins |
+| **Sundial** | [sundialhub.com](https://sundialhub.com) | Versioning + security |
+| **JetBrains Skills** | [github.com/JetBrains/skills](https://github.com/JetBrains/skills) | JetBrains-verified |
+| **ClaudeSkills.info** | [claudeskills.info](https://claudeskills.info) | Curated directory |
 
 ## Источники
 
@@ -210,11 +266,15 @@ CLI: `z-ai chat` / `z-ai image` / `z-ai tts` / `z-ai asr` / `z-ai video`
 | `mem0` | mem0ai | MIT |
 | `mcp-servers` | modelcontextprotocol | MIT |
 | `agno-framework` | agno-agi | MIT |
-| + 108 навыков из awesome-agent-skills и других источников |
+| + 110 навыков из awesome-agent-skills и других источников |
 
 ## Лицензия
 
 MIT — см. [LICENSE](LICENSE).
+
+## Участие
+
+См. [CONTRIBUTING.md](CONTRIBUTING.md) — как добавить новый навык, шаблон SKILL.md, quality checklist.
 
 ---
 

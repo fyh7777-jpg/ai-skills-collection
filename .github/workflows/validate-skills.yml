@@ -1,0 +1,153 @@
+name: Validate Skills
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'skills/**'
+      - 'catalog.json'
+      - 'AGENTS.md'
+  pull_request:
+    paths:
+      - 'skills/**'
+      - 'catalog.json'
+
+jobs:
+  validate-structure:
+    runs-on: ubuntu-latest
+    name: Validate Skill Structure
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check SKILL.md exists in all skill directories
+        run: |
+          MISSING=0
+          for dir in skills/*/; do
+            if [ ! -f "${dir}SKILL.md" ]; then
+              echo "MISSING: ${dir}SKILL.md"
+              MISSING=$((MISSING + 1))
+            fi
+          done
+          if [ $MISSING -gt 0 ]; then
+            echo "::error::$MISSING skill directories missing SKILL.md"
+            exit 1
+          fi
+          echo "All skill directories have SKILL.md"
+
+      - name: Validate YAML frontmatter in SKILL.md files
+        run: |
+          ERRORS=0
+          for skill_md in skills/*/SKILL.md; do
+            # Check file starts with ---
+            if ! head -1 "$skill_md" | grep -q '^---'; then
+              echo "ERROR: $skill_md missing YAML frontmatter (no opening ---)"
+              ERRORS=$((ERRORS + 1))
+              continue
+            fi
+
+            # Check file has closing ---
+            if ! grep -q '^---' "$skill_md" | tail -n +2; then
+              echo "ERROR: $skill_md missing YAML frontmatter (no closing ---)"
+              ERRORS=$((ERRORS + 1))
+              continue
+            fi
+
+            # Check for name field
+            if ! grep -q '^name:' "$skill_md"; then
+              echo "WARNING: $skill_md missing 'name' field"
+            fi
+
+            # Check for description field
+            if ! grep -q '^description:' "$skill_md"; then
+              echo "WARNING: $skill_md missing 'description' field"
+            fi
+          done
+          if [ $ERRORS -gt 0 ]; then
+            echo "::error::$ERRORS SKILL.md files with invalid frontmatter"
+            exit 1
+          fi
+          echo "All SKILL.md files have valid frontmatter"
+
+      - name: Check for secrets and API keys
+        run: |
+          SECRETS=0
+          # Check for common secret patterns in skill files
+          for pattern in 'API_KEY' 'api_key' 'SECRET_KEY' 'secret_key' 'PRIVATE_KEY' 'password\s*=' 'token\s*=\s*['\''"]' 'ghp_' 'gho_' 'sk-'; do
+            MATCHES=$(grep -r "$pattern" skills/ --include='*.md' --include='*.ts' --include='*.js' --include='*.py' -l 2>/dev/null || true)
+            if [ -n "$MATCHES" ]; then
+              for f in $MATCHES; do
+                # Allow placeholder references in documentation
+                if ! grep "$pattern" "$f" | grep -qE '(YOUR_|REPLACE_|<your|example|placeholder|PLACEHOLDER)'; then
+                  echo "WARNING: Possible secret in $f (pattern: $pattern)"
+                fi
+              done
+            fi
+          done
+          echo "Secret scan complete"
+
+      - name: Count skills and verify catalog
+        run: |
+          SKILL_COUNT=$(ls -d skills/*/ 2>/dev/null | wc -l)
+          echo "Total skills: $SKILL_COUNT"
+
+          # Check catalog.json exists
+          if [ -f catalog.json ]; then
+            CATALOG_COUNT=$(python3 -c "import json; data=json.load(open('catalog.json')); print(len(data.get('skills', [])))" 2>/dev/null || echo "0")
+            echo "Catalog entries: $CATALOG_COUNT"
+          fi
+
+      - name: Check for unique skill names
+        run: |
+          DUPLICATES=$(ls -d skills/*/ | xargs -I{} basename {} | sort | uniq -d)
+          if [ -n "$DUPLICATES" ]; then
+            echo "::error::Duplicate skill names found: $DUPLICATES"
+            exit 1
+          fi
+          echo "All skill names are unique"
+
+  check-consistency:
+    runs-on: ubuntu-latest
+    name: Check Documentation Consistency
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify skill count matches in docs
+        run: |
+          SKILL_COUNT=$(ls -d skills/*/ 2>/dev/null | wc -l)
+          echo "Actual skill count: $SKILL_COUNT"
+
+          # Check README.md mentions the count (allow slight variations)
+          if grep -q "skills-122" README.md; then
+            echo "::warning::README.md shows 122 skills but actual count is $SKILL_COUNT"
+          fi
+
+  security-scan:
+    runs-on: ubuntu-latest
+    name: Security Scan (OWASP AST10)
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check for XML injection in frontmatter
+        run: |
+          ISSUES=0
+          for skill_md in skills/*/SKILL.md; do
+            # Extract frontmatter (between first two --- lines)
+            FRONTMATTER=$(sed -n '1,/^---$/p' "$skill_md" | head -n -1)
+            if echo "$FRONTMATTER" | grep -qE '<[a-zA-Z]+'; then
+              echo "WARNING: XML tags found in frontmatter of $skill_md"
+              ISSUES=$((ISSUES + 1))
+            fi
+          done
+          if [ $ISSUES -gt 0 ]; then
+            echo "::warning::$ISSUES skills have XML in frontmatter (OWASP AST10 risk)"
+          fi
+
+      - name: Check for executable scripts in skill directories
+        run: |
+          EXECUTABLES=$(find skills/ -name '*.sh' -executable -o -name '*.py' -executable 2>/dev/null | head -20)
+          if [ -n "$EXECUTABLES" ]; then
+            echo "Found executable scripts in skills:"
+            echo "$EXECUTABLES"
+            echo "Review these for safety before installing skills."
+          fi
+          echo "Security scan complete"

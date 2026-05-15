@@ -45,3 +45,6 @@ coverage/
 # Duplicates
 * (1).*
 * (2).*
+
+# Work log (local only)
+worklog.md

@@ -20,6 +20,9 @@
 | `WORKFLOWS.md` | Готовые сценарии — пошаговые промпты для типовых задач |
 | `skills/` | Все 122 навыка — каждый в своей директории с SKILL.md |
 | `README.md` | Описание проекта для GitHub |
+| `SKILL.md` | SKILL.md стандарт (agentskills.io) — репозиторийный индекс |
+| `CONTRIBUTING.md` | Как добавить новый навык |
+| `catalog.json` | Машинночитаемый индекс всех навыков |
 
 ## Конвенции
 
@@ -52,6 +55,7 @@
 - `clawmoat` — сканер безопасности агентов
 - `browser-use` — автономный браузерный агент
 - `mcp-servers` — MCP-интеграции (140+ серверов)
+- `TTS` — Text-to-speech генерация
 
 ## Новые навыки (v2)
 
@@ -70,6 +74,13 @@
 2. Форматирование и линтинг пройдены
 3. Код соответствует спецификации
 4. `clawmoat` — проверка безопасности (при создании навыков)
+
+## Стандарты и безопасность
+
+- **SKILL.md стандарт** — навыки следуют https://agentskills.io/specification (Anthropic, OpenAI, Google)
+- **OWASP AST10** — ориентируемся на https://owasp.org/www-project-agentic-skills-top-10
+- **MCP** — Model Context Protocol для интеграций (140+ серверов через mcp-servers)
+- **SemVer** — версионирование навыков: MAJOR.MINOR.PATCH
 
 ## Z.ai API Quick Reference
 
@@ -106,3 +117,21 @@ const page = await zai.functions.invoke('page_reader', {
 - Не используй "think step by step"
 - Не доверяй AI-тексту без humanizer
 - Не забывай сохранять контекст через `handoff` / `mem0`
+
+## Маркетплейсы (публикация)
+
+Навыки можно публиковать на:
+- **Agensi** (agensi.io) — SKILL.md + MCP discovery
+- **MCP Market** (mcpmarket.com) — Claude Code commands & plugins
+- **Sundial** (sundialhub.com) — versioning + security
+- **ClaudeSkills.info** (claudeskills.info) — curated directory
+
+## Фреймворки (оркестрация)
+
+| Фреймворк | Навык | Статус |
+|-----------|-------|--------|
+| OpenAI Agents SDK | `orchestrator-agent/frameworks/openai_agents_sdk.py` | Ready |
+| CrewAI | `orchestrator-agent/frameworks/crewai.py` | Ready |
+| LangGraph | `orchestrator-agent/frameworks/langgraph.py` | Ready |
+| Google ADK | Native SKILL.md | Planned |
+| Mastra | — | Planned |
