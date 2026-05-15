@@ -1,0 +1,14 @@
+site/
+test/
+.github/
+*.log
+.env
+coverage/
+.DS_Store
+
+# Do not ship stale local artifacts, mutable server state, or launch/sales ops in the npm package.
+clawmoat-*.tgz
+*.patch
+server/data/api-keys.json
+docs/plans/
+docs/launch/

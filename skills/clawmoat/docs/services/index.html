@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Launch Your AI Agent in 30 Minutes — ClawMoat</title>
+<meta name="description" content="Secure OpenClaw setup on your hardware. DIY scripts or done-for-you deployment. Your data never leaves your machine. ClawMoat security built in.">
+<link rel="canonical" href="https://clawmoat.com/services/">
+<meta property="og:title" content="Launch Your AI Agent in 30 Minutes — ClawMoat">
+<meta property="og:description" content="Sovereign AI agents installed on your hardware, secured by ClawMoat. DIY or done-for-you setup.">
+<meta property="og:image" content="https://clawmoat.com/og-image.png">
+<meta property="og:url" content="https://clawmoat.com/services/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#0F172A;--navy-light:#1E293B;--navy-mid:#334155;--blue:#3B82F6;--emerald:#10B981;--white:#F8FAFC;--gray:#94A3B8;--red:#EF4444;--amber:#F59E0B}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--navy);color:var(--white);line-height:1.6;overflow-x:hidden}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:1140px;margin:0 auto;padding:0 24px}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(15,23,42,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(59,130,246,.15);padding:16px 0}
+nav .container{display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:1.25rem;font-weight:700;display:flex;align-items:center;gap:8px;color:var(--white);margin-right:40px;flex-shrink:0}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{color:var(--gray);font-size:.9rem;transition:color .2s}
+.nav-links a:hover{color:var(--white);text-decoration:none}
+.nav-links .btn-sm{color:var(--navy);background:var(--emerald);padding:6px 28px;border-radius:20px;font-weight:600;font-size:.85rem;white-space:nowrap}
+.menu-toggle{display:none;background:none;border:none;color:var(--white);font-size:1.5rem;cursor:pointer}
+
+.hero{padding:160px 0 80px;text-align:center;position:relative}
+.hero::before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:800px;height:800px;background:radial-gradient(circle,rgba(59,130,246,.12) 0%,transparent 70%);pointer-events:none}
+.hero .container{position:relative;z-index:1}
+.hero h1{font-size:clamp(2.2rem,5.5vw,3.2rem);font-weight:800;line-height:1.15;margin-bottom:24px;letter-spacing:-.03em}
+.hero h1 .highlight{background:linear-gradient(135deg,var(--blue),var(--emerald));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero p{font-size:1.15rem;color:var(--gray);max-width:660px;margin:0 auto 40px}
+.hero-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+
+section{padding:80px 0}
+.section-label{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--emerald);margin-bottom:12px}
+.section-title{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:700;margin-bottom:16px;letter-spacing:-.02em}
+.section-sub{color:var(--gray);font-size:1.05rem;max-width:620px;margin-bottom:48px}
+
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:10px;font-weight:600;font-size:1rem;transition:all .2s;border:none;cursor:pointer}
+.btn-primary{background:var(--blue);color:#fff}
+.btn-primary:hover{background:#2563EB;text-decoration:none}
+.btn-outline{background:transparent;color:var(--white);border:1.5px solid var(--navy-mid)}
+.btn-outline:hover{border-color:var(--blue);text-decoration:none}
+.btn-green{background:var(--emerald);color:#fff;font-size:1.1rem;padding:16px 36px}
+.btn-green:hover{background:#059669;text-decoration:none}
+
+.pain-section{background:var(--navy-light);border-top:1px solid rgba(239,68,68,.2);border-bottom:1px solid rgba(239,68,68,.2)}
+.pain-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:32px}
+.pain-card{background:var(--navy);border:1px solid rgba(239,68,68,.15);border-radius:14px;padding:28px}
+.pain-card .icon{font-size:2rem;margin-bottom:12px}
+.pain-card h3{font-size:1.1rem;margin-bottom:8px;color:var(--red)}
+.pain-card p{color:var(--gray);font-size:.95rem}
+
+.stats-bar{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;padding:60px 0;text-align:center}
+.stat-item .num{font-size:clamp(2rem,5vw,3rem);font-weight:800;background:linear-gradient(135deg,var(--blue),var(--emerald));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.stat-item .label{color:var(--gray);font-size:.9rem;margin-top:4px}
+
+.solution-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.card{background:var(--navy-light);border:1px solid rgba(255,255,255,.06);border-radius:14px;padding:28px;transition:border-color .2s}
+.card:hover{border-color:var(--emerald)}
+.card .icon{font-size:2rem;margin-bottom:12px}
+.card h3{font-size:1.1rem;margin-bottom:8px}
+.card p{color:var(--gray);font-size:.9rem}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px;margin-top:48px}
+.step{text-align:center;padding:32px}
+.step .num{width:48px;height:48px;background:var(--blue);color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:1.2rem;margin-bottom:16px}
+
+.pricing-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin-top:48px}
+.price-features{list-style:none;padding:0;margin:20px 0}
+.price-features li{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:.9rem;color:var(--gray)}
+.price-features li::before{content:'✓ ';color:var(--emerald);font-weight:700}
+
+.security-section{background:var(--navy-light)}
+.security-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.sec-item{display:flex;gap:12px;align-items:start}
+.sec-item .check{color:var(--emerald);font-weight:700;font-size:1.2rem;flex-shrink:0}
+.sec-item p{color:var(--gray);font-size:.9rem}
+.sec-item strong{color:var(--white)}
+
+.cta-section{text-align:center;padding:100px 0;background:linear-gradient(180deg,var(--navy) 0%,var(--navy-light) 100%)}
+.cta-section h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:16px}
+.cta-section p{color:var(--gray);max-width:600px;margin:0 auto 32px;font-size:1.05rem}
+.resources{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+.resources a{color:var(--gray);font-size:.9rem}
+
+.compare-table{width:100%;border-collapse:collapse;margin-top:32px}
+.compare-table th,.compare-table td{padding:14px 16px;text-align:left;border-bottom:1px solid rgba(255,255,255,.06);font-size:.9rem}
+.compare-table th{color:var(--emerald);font-weight:600;font-size:.8rem;text-transform:uppercase;letter-spacing:.08em}
+.compare-table td{color:var(--gray)}
+.compare-table tr:hover td{color:var(--white)}
+.compare-table .us{color:var(--emerald);font-weight:600}
+
+footer{padding:40px 0;border-top:1px solid rgba(255,255,255,.06)}
+
+/* Lucy Chat Widget */
+.dao-widget{position:fixed;bottom:24px;right:24px;z-index:1000}
+.dao-btn{width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,#1a5276,#2e86c1);border:none;cursor:pointer;box-shadow:0 4px 20px rgba(46,134,193,.4);display:flex;align-items:center;justify-content:center;font-size:1.8rem;transition:transform .2s,box-shadow .2s}
+.dao-btn:hover{transform:scale(1.1);box-shadow:0 6px 28px rgba(46,134,193,.6)}
+.dao-panel{display:none;position:absolute;bottom:72px;right:0;width:380px;max-height:500px;background:var(--navy-light);border:1px solid rgba(46,134,193,.3);border-radius:16px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+.dao-panel.open{display:flex;flex-direction:column}
+.dao-header{padding:16px 20px;background:linear-gradient(135deg,#1a5276,#2e86c1);display:flex;align-items:center;justify-content:space-between}
+.dao-header h4{font-size:.95rem;font-weight:600}
+.dao-header span{font-size:.75rem;color:rgba(255,255,255,.7)}
+.dao-close{background:none;border:none;color:#fff;font-size:1.2rem;cursor:pointer}
+.dao-messages{flex:1;padding:16px;overflow-y:auto;max-height:340px}
+.dao-msg{margin-bottom:12px;padding:10px 14px;border-radius:12px;font-size:.9rem;line-height:1.5;max-width:85%}
+.dao-msg.bot{background:rgba(46,134,193,.15);border:1px solid rgba(46,134,193,.2);color:var(--white)}
+.dao-msg.user{background:var(--navy);border:1px solid rgba(255,255,255,.1);color:var(--white);margin-left:auto}
+.dao-input-area{padding:12px;border-top:1px solid rgba(255,255,255,.06);display:flex;gap:8px}
+.dao-input{flex:1;background:var(--navy);border:1px solid var(--navy-mid);border-radius:8px;padding:10px 14px;color:var(--white);font-size:.9rem;outline:none}
+.dao-input:focus{border-color:var(--blue)}
+.dao-send{background:var(--blue);border:none;color:#fff;border-radius:8px;padding:10px 16px;cursor:pointer;font-weight:600;font-size:.85rem}
+.dao-send:hover{background:#2563EB}
+
+@media(max-width:768px){
+  .nav-links{display:none}
+  .menu-toggle{display:block}
+  .hero h1{font-size:1.8rem}
+  .pricing-grid{grid-template-columns:1fr}
+  .dao-panel{width:calc(100vw - 48px);right:-12px}
+}
+</style>
+</head>
+<body>
+
+<!-- Nav -->
+<nav>
+<div class="container">
+  <a href="/" class="logo">🛡️ ClawMoat</a>
+  <div class="nav-links">
+    <a href="/">Security</a>
+    <a href="/services/">Setup &amp; Deploy</a>
+    <a href="/blog/">Blog</a>
+    <a href="https://github.com/darfaz/clawmoat">GitHub</a>
+    <a href="#pricing" class="btn-sm">Get Started</a>
+  </div>
+  <button class="menu-toggle" onclick="document.querySelector('.nav-links').style.display=document.querySelector('.nav-links').style.display==='flex'?'none':'flex'">☰</button>
+</div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+<div class="container">
+  <h1>Your AI Agent. <span class="highlight">Your Machine.</span><br>Live in 30 Minutes.</h1>
+  <p>Stop renting your AI from cloud platforms. We install OpenClaw on your hardware, lock it down with ClawMoat security, and hand you the keys. Your data never leaves.</p>
+  <div class="hero-btns">
+    <a href="#pricing" class="btn btn-green">See Plans →</a>
+    <a href="#how" class="btn btn-outline">How It Works</a>
+  </div>
+</div>
+</section>
+
+<!-- Pain Section -->
+<section class="pain-section">
+<div class="container">
+  <p class="section-label">The Problem</p>
+  <h2 class="section-title">Setting Up OpenClaw Shouldn't Take a Weekend</h2>
+  <div class="pain-grid">
+    <div class="pain-card">
+      <div class="icon">😤</div>
+      <h3>DIY Setup Is a Rabbit Hole</h3>
+      <p>Node versions, SSL certificates, config files, systemd services. What should take 10 minutes takes 4 hours and 12 Stack Overflow tabs.</p>
+    </div>
+    <div class="pain-card">
+      <div class="icon">🔓</div>
+      <h3>Cloud Hosting = Someone Else's Machine</h3>
+      <p>Managed hosting is easy but your data, API keys, and conversations live on servers you don't control. Fine for hobby projects. Not for business.</p>
+    </div>
+    <div class="pain-card">
+      <div class="icon">🤷</div>
+      <h3>No Security by Default</h3>
+      <p>OpenClaw ships open. No permission tiers, no secret scanning, no audit trails. Your agent has the same access as you — and that's terrifying.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Stats -->
+<section>
+<div class="container">
+  <div class="stats-bar">
+    <div class="stat-item">
+      <div class="num">30 min</div>
+      <div class="label">average setup time</div>
+    </div>
+    <div class="stat-item">
+      <div class="num">3</div>
+      <div class="label">platforms supported<br>(macOS, Linux, Windows)</div>
+    </div>
+    <div class="stat-item">
+      <div class="num">0</div>
+      <div class="label">data sent to the cloud</div>
+    </div>
+    <div class="stat-item">
+      <div class="num">24/7</div>
+      <div class="label">your agent runs<br>even while you sleep</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- What You Get -->
+<section>
+<div class="container">
+  <p class="section-label">What's Included</p>
+  <h2 class="section-title">Everything Your Agent Needs to Run</h2>
+  <p class="section-sub">Every setup includes ClawMoat security — the only open-source runtime protection for AI agents.</p>
+  <div class="solution-grid">
+    <div class="card">
+      <div class="icon">🤖</div>
+      <h3>OpenClaw Installation</h3>
+      <p>Node.js, OpenClaw, Claude Code CLI, configured and running as a system service that auto-starts on boot.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🛡️</div>
+      <h3>ClawMoat Security</h3>
+      <p>Permission tiers, forbidden zones, secret scanning, audit trails. Your agent is locked down from minute one.</p>
+    </div>
+    <div class="card">
+      <div class="icon">💬</div>
+      <h3>Messaging Integration</h3>
+      <p>Slack, Telegram, or Discord — connected and tested. DM your agent like a teammate.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🧠</div>
+      <h3>Custom Personality</h3>
+      <p>SOUL.md, USER.md, and IDENTITY.md configured for your use case. Your agent knows who it is and who it's helping.</p>
+    </div>
+    <div class="card">
+      <div class="icon">⚡</div>
+      <h3>Model Tiers</h3>
+      <p>Smart routing: Sonnet for conversations, Haiku for heartbeats, Opus when you need deep reasoning. Saves cost without sacrificing quality.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🌊</div>
+      <h3>Lucy AI Support</h3>
+      <p>Questions after setup? Talk to Lucy — our AI support agent who actually understands OpenClaw. Not a chatbot reading docs.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- How It Works -->
+<section id="how" style="background:var(--navy-light)">
+<div class="container">
+  <p class="section-label">How It Works</p>
+  <h2 class="section-title">Three Steps to a Running Agent</h2>
+  <div class="steps">
+    <div class="step">
+      <div class="num">1</div>
+      <h3>Choose Your Plan</h3>
+      <p style="color:var(--gray)">Pick DIY (you run the script) or Done-For-You (we SSH in and handle everything). Pay via Stripe — takes 30 seconds.</p>
+    </div>
+    <div class="step">
+      <div class="num">2</div>
+      <h3>We Set It Up</h3>
+      <p style="color:var(--gray)">Our scripts install OpenClaw, ClawMoat, configure your messaging platform, set up model tiers, and harden security. Automated or hands-on.</p>
+    </div>
+    <div class="step">
+      <div class="num">3</div>
+      <h3>Message Your Agent</h3>
+      <p style="color:var(--gray)">Open Slack, Telegram, or Discord and say hello. Your agent is running on your machine, secured, and ready to work.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Pricing -->
+<section id="pricing">
+<div class="container">
+  <p class="section-label">Investment</p>
+  <h2 class="section-title">Simple Pricing. Own Your Agent.</h2>
+  <p class="section-sub">No monthly rent on your own hardware. One-time setup, you own it forever.</p>
+
+  <div class="pricing-grid">
+
+    <!-- DIY Kit -->
+    <div style="background:var(--navy-light);border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:36px;display:flex;flex-direction:column">
+      <h3 style="font-size:1.15rem;margin-bottom:4px">DIY Install Kit</h3>
+      <div style="font-size:2.5rem;font-weight:800;margin:12px 0 4px">$149</div>
+      <p style="color:var(--gray);font-size:.9rem;margin-bottom:20px">Run the script yourself. We back you up.</p>
+      <ul class="price-features" style="flex:1">
+        <li>Automated setup scripts (macOS, Linux, Windows)</li>
+        <li>Pre-setup checklist &amp; guide</li>
+        <li>ClawMoat security included</li>
+        <li>7-day Lucy AI support</li>
+        <li>Community Discord access</li>
+      </ul>
+      <a href="https://buy.stripe.com/fZu6oG3OBaU21gOe0r5wI03" class="btn btn-outline" style="width:100%;justify-content:center">Get Install Kit →</a>
+    </div>
+
+    <!-- Done-For-You -->
+    <div style="background:var(--navy-light);border:2px solid var(--emerald);border-radius:16px;padding:36px;display:flex;flex-direction:column;position:relative">
+      <div style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--emerald);color:#fff;padding:4px 16px;border-radius:20px;font-size:.75rem;font-weight:700">Most Popular</div>
+      <h3 style="font-size:1.15rem;margin-bottom:4px">Done-For-You Setup</h3>
+      <div style="font-size:2.5rem;font-weight:800;margin:12px 0 4px">$499</div>
+      <p style="color:var(--gray);font-size:.9rem;margin-bottom:20px">We SSH in and handle everything. You watch.</p>
+      <ul class="price-features" style="flex:1">
+        <li>Everything in DIY Kit</li>
+        <li>We install &amp; configure remotely (30 min)</li>
+        <li>Custom SOUL.md personality</li>
+        <li>Slack/Telegram/Discord integration</li>
+        <li>Model tier optimization</li>
+        <li>30-day Lucy AI support</li>
+        <li>Post-setup verification call</li>
+      </ul>
+      <a href="https://buy.stripe.com/14A4gyacZ6DM6B81dF5wI04" class="btn btn-green" style="width:100%;justify-content:center">Get Started →</a>
+    </div>
+
+    <!-- Managed -->
+    <div style="background:var(--navy-light);border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:36px;display:flex;flex-direction:column">
+      <h3 style="font-size:1.15rem;margin-bottom:4px">Managed Service</h3>
+      <div style="font-size:2.5rem;font-weight:800;margin:12px 0 4px">$59<span style="font-size:1rem;font-weight:400;color:var(--gray)">/month</span></div>
+      <p style="color:var(--gray);font-size:.9rem;margin-bottom:20px">We keep it running. You focus on work.</p>
+      <ul class="price-features" style="flex:1">
+        <li>24/7 uptime monitoring</li>
+        <li>Automatic OpenClaw updates</li>
+        <li>ClawMoat security patches</li>
+        <li>Monthly tuning &amp; optimization</li>
+        <li>Unlimited Lucy AI support</li>
+        <li>Priority human escalation</li>
+      </ul>
+      <a href="https://buy.stripe.com/cNi14mdpbd2a1gO5tV5wI05" class="btn btn-outline" style="width:100%;justify-content:center">Subscribe →</a>
+      <p style="color:var(--gray);font-size:.8rem;text-align:center;margin-top:12px">Add to any setup plan. Cancel anytime.</p>
+    </div>
+
+  </div>
+
+  <p style="color:var(--gray);font-size:.9rem;text-align:center;margin-top:32px">Need team deployment (5+ agents)? <a href="mailto:hello@clawmoat.com">Contact us</a> for enterprise pricing.</p>
+</div>
+</section>
+
+<!-- Comparison -->
+<section style="background:var(--navy-light)">
+<div class="container">
+  <p class="section-label">Why ClawMoat</p>
+  <h2 class="section-title">Your Machine vs. Someone Else's</h2>
+  <p class="section-sub">Every managed host runs OpenClaw on their servers. We put it on yours.</p>
+  <table class="compare-table">
+    <thead>
+      <tr>
+        <th>Feature</th>
+        <th class="us">ClawMoat Setup</th>
+        <th>RunMyClaw</th>
+        <th>xCloud</th>
+        <th>DIY</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Runs on your hardware</td>
+        <td class="us">✓</td>
+        <td>✗ (their VPS)</td>
+        <td>✗ (shared)</td>
+        <td>✓</td>
+      </tr>
+      <tr>
+        <td>Your data stays local</td>
+        <td class="us">✓</td>
+        <td>✗</td>
+        <td>✗</td>
+        <td>✓</td>
+      </tr>
+      <tr>
+        <td>Security hardening</td>
+        <td class="us">ClawMoat</td>
+        <td>Basic</td>
+        <td>None</td>
+        <td>You configure</td>
+      </tr>
+      <tr>
+        <td>Setup time</td>
+        <td class="us">30 minutes</td>
+        <td>5 minutes</td>
+        <td>10 minutes</td>
+        <td>2-4 hours</td>
+      </tr>
+      <tr>
+        <td>AI support agent</td>
+        <td class="us">Lucy (included)</td>
+        <td>Docs only</td>
+        <td>Docs only</td>
+        <td>Stack Overflow</td>
+      </tr>
+      <tr>
+        <td>Custom personality</td>
+        <td class="us">✓ (SOUL.md)</td>
+        <td>✗</td>
+        <td>✗</td>
+        <td>You write it</td>
+      </tr>
+      <tr>
+        <td>Monthly cost after setup</td>
+        <td class="us">$0 (or $59 managed)</td>
+        <td>$30/mo forever</td>
+        <td>$24/mo forever</td>
+        <td>$0 + your time</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+</section>
+
+<!-- Security -->
+<section class="security-section">
+<div class="container">
+  <p class="section-label">Security You Can Trust</p>
+  <h2 class="section-title">Your Data Never Leaves Your Control</h2>
+  <p class="section-sub">Unlike cloud AI tools, ClawMoat agents run on your infrastructure. Your sensitive data stays exactly where it belongs.</p>
+  <div class="security-grid">
+    <div class="sec-item">
+      <div class="check">✓</div>
+      <p><strong>On-Premise Deployment</strong><br>Agents run on your hardware. Nothing leaves your network.</p>
+    </div>
+    <div class="sec-item">
+      <div class="check">✓</div>
+      <p><strong>Permission Tiers</strong><br>Observer, worker, standard, or full — your agent only accesses what you allow.</p>
+    </div>
+    <div class="sec-item">
+      <div class="check">✓</div>
+      <p><strong>Full Audit Trails</strong><br>Every agent action is logged. Complete accountability for compliance.</p>
+    </div>
+    <div class="sec-item">
+      <div class="check">✓</div>
+      <p><strong>Secret Scanning</strong><br>Catches API keys, passwords, and credentials before they leak. Built into every setup.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section>
+<div class="container">
+  <p class="section-label">Questions</p>
+  <h2 class="section-title">Frequently Asked</h2>
+  <div style="max-width:720px;margin-top:32px">
+    <details style="border-bottom:1px solid rgba(255,255,255,.06);padding:20px 0">
+      <summary style="cursor:pointer;font-weight:600;font-size:1.05rem">What hardware do I need?</summary>
+      <p style="color:var(--gray);margin-top:12px;font-size:.95rem">Any Mac (Intel or Apple Silicon), Windows PC, or Linux machine with at least 8GB RAM. Many customers use an old laptop, a Mac Mini, or a $200 Beelink mini PC. It needs to stay on and connected to the internet.</p>
+    </details>
+    <details style="border-bottom:1px solid rgba(255,255,255,.06);padding:20px 0">
+      <summary style="cursor:pointer;font-weight:600;font-size:1.05rem">Do I need a Claude subscription?</summary>
+      <p style="color:var(--gray);margin-top:12px;font-size:.95rem">Yes — Claude Max ($100/month from Anthropic) or an Anthropic API key. Your agent talks to Claude directly; we never see your credentials or conversations.</p>
+    </details>
+    <details style="border-bottom:1px solid rgba(255,255,255,.06);padding:20px 0">
+      <summary style="cursor:pointer;font-weight:600;font-size:1.05rem">Can I use Slack, Telegram, or Discord?</summary>
+      <p style="color:var(--gray);margin-top:12px;font-size:.95rem">Yes to all three. We help you set up the bot during installation and connect it to your workspace. You can add more channels later.</p>
+    </details>
+    <details style="border-bottom:1px solid rgba(255,255,255,.06);padding:20px 0">
+      <summary style="cursor:pointer;font-weight:600;font-size:1.05rem">What's Lucy?</summary>
+      <p style="color:var(--gray);margin-top:12px;font-size:.95rem">Lucy is our AI support agent. Instead of reading docs or waiting for email replies, you chat with Lucy — it understands OpenClaw deeply and can troubleshoot issues, suggest configurations, and guide you through customization.</p>
+    </details>
+    <details style="border-bottom:1px solid rgba(255,255,255,.06);padding:20px 0">
+      <summary style="cursor:pointer;font-weight:600;font-size:1.05rem">How is this different from RunMyClaw or xCloud?</summary>
+      <p style="color:var(--gray);margin-top:12px;font-size:.95rem">They host your agent on their servers. We install it on yours. Your data, conversations, and API keys stay on hardware you control. Plus every setup includes ClawMoat security — permission tiers, secret scanning, and audit trails that no managed host offers.</p>
+    </details>
+    <details style="border-bottom:1px solid rgba(255,255,255,.06);padding:20px 0">
+      <summary style="cursor:pointer;font-weight:600;font-size:1.05rem">What if something breaks?</summary>
+      <p style="color:var(--gray);margin-top:12px;font-size:.95rem">DIY Kit includes 7 days of Lucy support. Done-For-You includes 30 days. Or subscribe to Managed ($59/mo) for ongoing monitoring, updates, and unlimited support. We'll know if your agent goes down before you do.</p>
+    </details>
+  </div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+<div class="container">
+  <h2>Own Your AI Agent. Don't Rent It.</h2>
+  <p>Your data. Your hardware. Your rules. Set up in 30 minutes, secured by ClawMoat, running 24/7.</p>
+  <a href="#pricing" class="btn btn-green">Choose Your Plan →</a>
+  <div class="resources">
+    <a href="https://github.com/darfaz/openclaw-deploy">📦 Deploy Scripts (GitHub)</a>
+    <a href="/services/roi-calculator.html">🧮 ROI Calculator</a>
+    <a href="https://github.com/darfaz/clawmoat">🛡️ ClawMoat on GitHub</a>
+  </div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+  <div style="display:flex;gap:24px;justify-content:center;flex-wrap:wrap;margin-bottom:16px">
+    <a href="https://github.com/darfaz/clawmoat" style="color:var(--gray)">GitHub</a>
+    <a href="https://www.npmjs.com/package/clawmoat" style="color:var(--gray)">npm</a>
+    <a href="/blog/" style="color:var(--gray)">Blog</a>
+    <a href="mailto:hello@clawmoat.com" style="color:var(--gray)">hello@clawmoat.com</a>
+  </div>
+  <p style="text-align:center;color:var(--gray);font-size:.85rem">© 2026 ClawMoat · A product of <a href="https://execture.com" style="color:var(--gray)">Execture</a></p>
+</div>
+</footer>
+
+<!-- Lucy Chat Widget -->
+<div class="dao-widget">
+  <div class="dao-panel" id="daoPanel">
+    <div class="dao-header">
+      <div>
+        <h4>💡 Lucy — AI Support</h4>
+        <span>Ask about setup, pricing, or features</span>
+      </div>
+      <button class="dao-close" onclick="toggleChat()">✕</button>
+    </div>
+    <div class="dao-messages" id="chatMessages">
+      <div class="dao-msg bot">Hey! I'm Lucy, your setup guide for ClawMoat. Ask me anything — pricing, what hardware you need, how it compares to other options, or how to get started. What's on your mind?</div>
+    </div>
+    <div class="dao-input-area">
+      <input class="dao-input" id="chatInput" placeholder="Ask Lucy anything..." onkeydown="if(event.key==='Enter')sendChat()">
+      <button class="dao-send" onclick="sendChat()">Send</button>
+    </div>
+  </div>
+  <button class="dao-btn" onclick="toggleChat()" title="Chat with Lucy — AI Support" style="background:linear-gradient(135deg,#7c3aed,#3b82f6)">💡</button>
+</div>
+
+<script>
+function toggleChat(){
+  document.getElementById('daoPanel').classList.toggle('open');
+  if(document.getElementById('daoPanel').classList.contains('open')){
+    document.getElementById('chatInput').focus();
+  }
+}
+
+const KB = [
+  {k:['price','cost','how much','pricing','pay','money','dollar','expensive','cheap','afford','budget'],
+   a:"Here's the breakdown:\n\n• DIY Install Kit — $149 (run the script yourself, 7-day support)\n• Done-For-You Setup — $499 (we handle everything remotely, 30-day support) ← most popular\n• Managed Service — $59/mo (ongoing monitoring, updates, unlimited support)\n\nNo hidden fees. You also need Claude Max ($100/mo from Anthropic) for the AI model itself."},
+  {k:['hardware','computer','mac','windows','linux','laptop','server','machine','minimum','ram','specs','device','beelink'],
+   a:"Any Mac (Intel or Apple Silicon), Windows PC, or Linux machine with 8GB+ RAM works. Many people use an old laptop, a Mac Mini, or a $200 Beelink mini PC. It needs to stay on and connected to the internet 24/7 — we configure that during setup."},
+  {k:['setup','install','deploy','how long','time','get started','start','begin','quick','fast'],
+   a:"About 30 minutes from start to finish. If you pick Done-For-You ($499), we connect remotely via Tailscale and handle everything — Node.js, OpenClaw, ClawMoat security, messaging integration, custom personality. You just watch.\n\nDIY Kit ($149) is self-service with our automated scripts. Most people finish in under an hour."},
+  {k:['slack','telegram','discord','message','chat','communicate','channel'],
+   a:"We support Slack, Telegram, and Discord. You pick one during setup (you can add more later). Your agent shows up as a bot in your workspace — DM it like a teammate. Most businesses use Slack, personal users prefer Telegram."},
+  {k:['claude','subscription','api','anthropic','model','ai model','llm'],
+   a:"You need Claude Max ($100/month) from Anthropic — that's the AI brain. We set up smart model tiers: Sonnet for regular conversations, Haiku for background tasks (saves cost), and Opus when you need deep reasoning. Your API keys stay on your machine. We never see them."},
+  {k:['security','safe','data','privacy','protect','clawmoat','secure','hack','breach','leak'],
+   a:"This is our main differentiator. Every setup includes ClawMoat security:\n\n• Permission tiers (observer → worker → standard → full)\n• Secret scanning (catches API keys before they leak)\n• Forbidden zones (blocks access to SSH keys, wallets, browser creds)\n• Full audit trails\n\nYour data stays on YOUR hardware. Unlike RunMyClaw or xCloud, nothing goes to our servers."},
+  {k:['runmyclaw','xcloud','openclaw cloud','competitor','compare','different','vs','versus','alternative','other','hosted'],
+   a:"Key difference: they host your agent on THEIR servers ($24-40/mo forever). We install it on YOUR machine.\n\nRunMyClaw ($30/mo) — easy but your data lives on their VPS\nxCloud ($24/mo) — shared infrastructure, basic\nClawMoat ($499 one-time) — your hardware, your data, ClawMoat security included, $0/mo after\n\nIf you care about data sovereignty and security, we're the only option."},
+  {k:['managed','monitor','support','help','break','fix','maintenance','update','down','offline'],
+   a:"Our Managed Service ($59/mo) includes:\n\n• 24/7 uptime monitoring (we know before you do if it goes down)\n• Automatic OpenClaw & ClawMoat updates\n• Monthly tuning & optimization\n• Unlimited Lucy AI support\n• Priority human escalation\n\nCancel anytime. Add it to any setup plan."},
+  {k:['what can','do','agent do','use case','example','automate','task','work'],
+   a:"OpenClaw agents can handle almost anything you do on a computer:\n\n• Email triage and drafting responses\n• Calendar management and scheduling\n• Research and summarization\n• Financial reporting and analysis\n• Customer follow-ups via Slack/email\n• Operations coordination\n• Content creation and social media\n\nThe personality and capabilities are customized to your specific needs during setup."},
+  {k:['lucy','who are you','what are you','bot','ai','artificial'],
+   a:"I'm Lucy — the AI support agent for ClawMoat. I can answer questions about our setup service, pricing, how it works, and help you figure out which plan fits. For complex technical questions or to get started, email hello@clawmoat.com or just pick a plan above!"},
+  {k:['enterprise','team','multiple','fleet','company','business','scale','bulk','many agent'],
+   a:"For team deployments (5+ agents), we do custom pricing. This includes multi-agent orchestration, centralized management, and dedicated support. Email hello@clawmoat.com and we'll scope it out — usually takes a quick 15-minute call."},
+  {k:['hello','hi','hey','sup','yo','greet'],
+   a:"Hey! 👋 What would you like to know? I can help with pricing, setup process, hardware requirements, or how we compare to other options."}
+];
+
+function findAnswer(msg){
+  const lower = msg.toLowerCase();
+  let best = null, bestScore = 0;
+  for(const entry of KB){
+    let score = 0;
+    for(const keyword of entry.k){
+      if(lower.includes(keyword)) score += keyword.length;
+    }
+    if(score > bestScore){ bestScore = score; best = entry; }
+  }
+  if(bestScore >= 3) return best.a;
+  return "Good question! I'm not sure I have the perfect answer for that one. For anything specific, email hello@clawmoat.com — you'll get a real human response within a few hours. Or scroll up to check our FAQ section!";
+}
+
+function sendChat(){
+  const input = document.getElementById('chatInput');
+  const msg = input.value.trim();
+  if(!msg) return;
+  
+  const messages = document.getElementById('chatMessages');
+  
+  const userDiv = document.createElement('div');
+  userDiv.className = 'dao-msg user';
+  userDiv.textContent = msg;
+  messages.appendChild(userDiv);
+  input.value = '';
+  
+  setTimeout(() => {
+    const botDiv = document.createElement('div');
+    botDiv.className = 'dao-msg bot';
+    botDiv.style.whiteSpace = 'pre-line';
+    botDiv.textContent = findAnswer(msg);
+    messages.appendChild(botDiv);
+    messages.scrollTop = messages.scrollHeight;
+  }, 400 + Math.random() * 600);
+  
+  messages.scrollTop = messages.scrollHeight;
+}
+</script>
+
+</body>
+</html>

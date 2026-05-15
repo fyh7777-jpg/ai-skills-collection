@@ -1,0 +1,36 @@
+{
+  "name": "clawmoat",
+  "version": "1.0.0",
+  "description": "The open-source agent firewall. Prevent AI agents from leaking data, using dangerous tools, and importing poisoned dependencies.",
+  "main": "src/index.js",
+  "bin": {
+    "clawmoat": "bin/clawmoat.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node scripts/run-tests.js",
+    "lint": "eslint src/"
+  },
+  "keywords": [
+    "ai-security",
+    "agent-security",
+    "prompt-injection",
+    "guardrails",
+    "openclaw",
+    "llm-security",
+    "agentic-ai"
+  ],
+  "author": "Dar Fazulyanov",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/darfaz/clawmoat.git"
+  },
+  "homepage": "https://clawmoat.com",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "eslint": "^10.3.0"
+  }
+}
