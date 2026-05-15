@@ -5,7 +5,7 @@
 
 ---
 
-## Установленные навыки (9 шт.)
+## Установленные навыки (10 шт.)
 
 ### 1. grill-me
 
@@ -294,6 +294,67 @@
 
 ---
 
+### 10. orchestrator-agent
+
+**Путь:** `skills/orchestrator-agent/`
+**Источник:** Авторская разработка (синтез лучших практик 2025–2026)
+**Лицензия:** MIT
+**Файлов:** 8
+**Версия:** FINAL (v2026.04.29 + enhancements)
+
+**Назначение:** Production-ready мульти-агентная система оркестрации. ORCHESTRATOR не выполняет задачи сам — он декомпозирует, назначает специализированных агентов, верифицирует результаты и гарантирует качество. Реализует 9-фазный workflow с 7 ролями, quality gates, системой памяти и адаптивным роутингом моделей.
+
+**Ключевые компоненты:**
+
+| Компонент | Описание |
+|-----------|----------|
+| `prompts/SYSTEM_PROMPT_FINAL.md` | Полный системный промпт (1550+ строк, 16 секций) |
+| `prompts/SYSTEM_PROMPT_v2026.04.29.md` | Исходная версия промпта (базовая) |
+| `python/agent_architecture_skeleton.py` | Framework-agnostic Python-скелет (783 строки) |
+| `frameworks/openai_agents_sdk.py` | Адаптация для OpenAI Agents SDK |
+| `frameworks/crewai.py` | Адаптация для CrewAI |
+| `frameworks/langgraph.py` | Адаптация для LangGraph |
+| `docs/diff_v2026.04.29_to_FINAL.txt` | Changelog изменений между версиями |
+| `SKILL.md` | Описание навыка, архитектура, команды |
+
+**7 ролей агентов:**
+
+| Роль | Задача | Модель |
+|------|--------|--------|
+| ORCHESTRATOR | Декомпозиция, планирование, синтез, контроль | Max (Opus 4.7 / o3 / Gemini 2.5 Pro) |
+| PLANNER | Декомпозиция на атомарные шаги, граф зависимостей | Max |
+| SPECIALIST | Выполнение атомарных задач в изоляции | По routing |
+| RESEARCHER | Поиск фактов, сбор данных, provenance | Mid (Sonnet / o4-mini) |
+| CRITIC/VERIFIER | Аудит по 5 измерениям: factual, logical, complete, format, consistency | Max |
+| META_CRITIC | Reverse Prompting: reconstruct → gap analysis → optimize | Max |
+| OPTIMIZER | Self-play: генерация альтернативы, сравнение, синтез | Max |
+
+**9 фаз workflow:**
+```
+GATHER → DECOMPOSE → DEBATE → DELEGATE → EXECUTE → REFLECT → SYNTHESIZE → VERIFY → DELIVER
+```
+
+**Протоколы качества:**
+- **SELF_REFINE**: Generate → Critique → Refine (max 3 итерации)
+- **REVERSE_PROMPTING**: META_CRITIC реконструирует промпт из output, оптимизирует, перегенерирует
+- **QUALITY_GATES**: PRE/POST чеклисты. PASS(≥90)/PARTIAL(75-89)/FAIL(<75)
+- **Система памяти**: TASK_MEMORY, STRATEGY_MEMORY, USER_MEMORY, ERROR_MEMORY
+
+**Пример использования (как системный промпт):**
+```
+Загрузи skills/orchestrator-agent/prompts/SYSTEM_PROMPT_FINAL.md как system prompt.
+/start — начни с GATHER, задай уточняющие вопросы.
+```
+
+**Пример использования (как Python-фреймворк):**
+```
+Используй orchestrator-agent/python/agent_architecture_skeleton.py.
+Инициализируй Orchestrator с RoutingEngine, BudgetManager, SecurityGuard.
+Запусти полный workflow через /start → /plan → /execute → /reflect → /verify → /deliver.
+```
+
+---
+
 ## Как использовать
 
 1. **Обратитесь к навыку по имени** в запросе агенту — например, "Используй grill-me" или "Используй last30days".
@@ -301,3 +362,4 @@
 3. Для superpowers — загрузится автоматически при старте сессии (если сконфигурировано).
 4. Для playwright-skill — потребуется предварительная установка: `cd skills/playwright-skill && npm run setup`.
 5. Для last30days — для расширенных источников требуются API-ключи (базовые Reddit, HN, Polymarket работают без ключей).
+6. Для orchestrator-agent — загрузите `SYSTEM_PROMPT_FINAL.md` как system prompt или используйте Python-скелет. Адаптации для OpenAI Agents SDK, CrewAI и LangGraph — в `frameworks/`.
