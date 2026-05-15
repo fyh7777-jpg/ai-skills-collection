@@ -5,7 +5,7 @@
 
 ---
 
-## Установленные навыки (7 шт.)
+## Установленные навыки (9 шт.)
 
 ### 1. grill-me
 
@@ -210,6 +210,86 @@
 ```
 Используй obsidian-skills.
 Создай заметку в vault: бриф, ссылки, решения, статус, шаги. Свяжи её с темой AI-фотосессий.
+```
+
+---
+
+### 8. spec-kit
+
+**Путь:** `skills/spec-kit/`
+**Источник:** [github/spec-kit](https://github.com/github/spec-kit)
+**Лицензия:** MIT
+**Файлов:** ~190
+
+**Назначение:** Официальный инструмент GitHub для Spec-Driven Development (SDD). Делает спецификации исполняемыми — из спецификаций напрямую генерируются рабочие реализации, а не просто руководство. Переворачивает традиционный подход: спецификации — король, код выводится из них.
+
+**Ключевые компоненты:**
+- **Specify CLI** (`specify`) — Python CLI для управления spec-driven проектами
+- **9 slash-команд:** `/speckit.constitution`, `/speckit.specify`, `/speckit.clarify`, `/speckit.plan`, `/speckit.tasks`, `/speckit.implement`, `/speckit.analyze`, `/speckit.checklist`, `/speckit.taskstoissues`
+- **30+ интеграций** с AI-агентами: Claude, Copilot, Gemini, Cursor, Codex, Windsurf, Devin и др.
+- **Система расширений** — добавление новых команд/воркфлоу (например, git-интеграция)
+- **Система пресетов** — кастомизация шаблонов/терминологии
+- **Workflow-движок** — YAML-автоматизация с fan-out/fan-in, gates, loops
+
+**Структура:**
+| Каталог | Содержимое |
+|---------|------------|
+| `src/specify_cli/` | Python-код CLI (35 файлов), интеграции (30+), воркфлоу |
+| `templates/` | Шаблоны SDD (конституция, спецификация, план, задачи, чеклист) |
+| `extensions/` | Система расширений + git-расширение |
+| `presets/` | Система пресетов |
+| `workflows/` | Workflow-движок |
+| `tests/` | Тест-сьют (45 файлов) |
+| `docs/` | Документация |
+
+**Пример использования:**
+```
+Используй spec-kit.
+/specify — загрузи конституцию проекта, напиши спецификацию для модуля AI-фотосессий.
+```
+
+---
+
+### 9. agency-agents
+
+**Путь:** `skills/agency-agents/`
+**Источник:** [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)
+**Лицензия:** MIT
+**Файлов:** ~238
+
+**Назначение:** Коллекция из **200+ AI-агентов-специалистов** с уникальными персоналиями, организованных по дивизионам. Каждый агент — это markdown-файл (системный промпт), задающий AI специализированную «персону» с идентичностью, миссией, воркфлоу и метриками успеха.
+
+**Дивизионы (14 шт.):**
+
+| Дивизион | Агентов | Примеры |
+|----------|---------|--------|
+| `academic/` | 5 | Anthropologist, Historian, Psychologist |
+| `design/` | 8 | UI Designer, UX Researcher, Brand Guardian |
+| `engineering/` | 28 | Frontend Dev, Backend Architect, AI Engineer, Security |
+| `finance/` | 5 | Bookkeeper, Financial Analyst, FP&A, Investment Researcher |
+| `game-development/` | 20 | Unity, Unreal, Godot, Roblox, Blender специалисты |
+| `marketing/` | 31 | SEO, TikTok, WeChat, Reddit, Growth Hacker |
+| `paid-media/` | 7 | PPC, Ad Creative, Programmatic |
+| `product/` | 5 | PM, Sprint Prioritizer, Feedback Synthesizer |
+| `project-management/` | 6 | Studio Producer, Project Shepherd |
+| `sales/` | 8 | Outbound Strategist, Deal Strategist, Sales Coach |
+| `spatial-computing/` | 6 | XR, visionOS, Metal |
+| `specialized/` | 38 | Blockchain, Healthcare, Legal, Salesforce |
+| `strategy/` | — | Playbooks (6 фаз: Discovery → Operate), Runbooks |
+| `support/` | 6 | Analytics, Finance, Legal |
+| `testing/` | 8 | Accessibility, API, Performance |
+
+**Дополнительно:**
+- `integrations/` — 13 готовых интеграций с инструментами (Claude Code, Cursor, Copilot, Gemini и др.)
+- `strategy/playbooks/` — 6 фаз стратегического playbook'а (Discovery, Define, Design, Develop, Deploy, Operate)
+- `strategy/runbooks/` — 4 сценарных ранбука
+- `scripts/` — установка, конвертация, линтинг, i18n
+
+**Пример использования:**
+```
+Используй agency-agents.
+Загрузи агентов: Frontend Dev, UX Researcher, PM.
+Создай команду для разработки AI-фотосессий.
 ```
 
 ---
