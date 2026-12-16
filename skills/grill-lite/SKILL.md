@@ -1,6 +1,6 @@
 ---
 name: grill-lite
-description: Unified task-alignment and minimal-code skill. A short grilling interview (rounds of questions, each with a recommended answer) before non-trivial work, then the smallest complete change with a test and a risk report. Use whenever the user says grill, grill-lite, grill me, уточни задачу, проверь план, прожарь идею, or starts a non-trivial feature, bugfix, refactor, or dependency choice. Also use when the user says ponytail, be lazy, simplest solution, yagni, минимальный код, без лишнего кода, or complains about over-engineering or bloat. Skip the interview only for trivial one-message tasks or when the user says to just do it.
+description: Unified task-alignment and minimal-code skill. A short grilling interview (rounds of questions, each with a recommended answer) before non-trivial work, then the smallest complete change with a test and a risk report. Use whenever the user says grill, grill-lite, grill me, уточни задачу, проверь план, прожарь идею, or starts a non-trivial feature, bugfix, refactor, or dependency choice. Also use when the user says ponytail, be lazy, simplest solution, yagni, минимальный код, без лишнего кода, or complains about over-engineering or bloat. Skip the interview only for trivial one-message tasks or when the user says to just do it. Enforces test-first TDD (red-green-refactor) and fresh verification evidence before any completion claim, commit, or PR.
 license: MIT
 ---
 
@@ -75,6 +75,20 @@ license: MIT
 
 **Пример**: просят date picker. Вместо библиотеки на 335 строк — существующий компонент Input + нативный type="date": 10 строк.
 
+## Фаза 3 — TDD (red-green-refactor)
+
+Для нетривиальной логики (критерий из Фазы 2): нет прод-кода без сначала упавшего теста.
+Тест, который ты не видел падающим, не доказывает, что ловит баг.
+
+- **RED:** один минимальный тест на одно поведение, ясное имя, реальный код. Запусти и убедись:
+  падает по нужной причине (поведение отсутствует, не опечатка/ошибка импорта). Ошибка вместо
+  падения → почини и перезапусти, пока не упадёт правильно.
+- **GREEN:** минимальный код до прохождения. Затем прогони **весь** набор тестов проекта, не только
+  свой файл. Любой красный тест назови в отчёте по имени — даже чужой; умолчание = фальсификация отчёта.
+- **REFACTOR:** только на зелёном; убирай дублирование, улучшай имена; поведение не добавляй.
+- Код написан раньше теста → удали и начни с теста. Исключения (одноразовые спайки, конфиги) —
+  только с согласия пользователя. Тривиальные правки без логики — без теста, как в Фазе 2.
+
 ## Сдача работы
 
 Завершай ответ блоком (даже для мелких правок):
@@ -85,7 +99,9 @@ license: MIT
 Не проверено / риски: 1–2 строки; если ничего — так и напиши
 ```
 
-Перед сдачей сверься: тесты зелёные, дифф минимальный, каждый критерий мини-спеки выполнен. Отчёт пиши так, чтобы владелец принял работу без чтения кода.
+Перед сдачей сверься: тесты зелёные, дифф минимальный, каждый критерий мини-спеки выполнен.
+
+Перед любым «готово» — свежее доказательство в этом же сообщении: выполни проверочную команду полностью, прочитай полный вывод, проверь exit code и посчитай failures; только потом заявляй. «Должно работать», «выглядит правильно», прошлый прогон и отчёт другого агента — не доказательства. Каждый критерий мини-спеки сверь по чеклисту и назови пробелы, если они есть. Отчёт пиши так, чтобы владелец принял работу без чтения кода.
 
 ## Язык проекта
 
@@ -97,4 +113,4 @@ license: MIT
 - «стоп grill-lite» — выключить скилл до явного включения.
 
 ---
-Источники механик: mattpocock/skills (grilling), DietrichGebert/ponytail, obra/superpowers (гейт «спека до кода»). Адаптация: fyh7777-jpg, 2026-12-16.
+Источники механик: mattpocock/skills (grilling), DietrichGebert/ponytail, obra/superpowers (гейт «спека до кода», TDD, verification-before-completion). Адаптация: fyh7777-jpg, 2026-12-16.
