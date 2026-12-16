@@ -1,35 +1,122 @@
 {
   "version": "2.1.0",
-  "generated": "2026-12-13",
-  "total_skills": 135,
+  "generated": "2026-12-16",
+  "total_skills": 136,
   "standard": "https://agentskills.io/specification",
   "repository": "https://github.com/fyh7777-jpg/ai-skills-collection",
   "categories": {
-    "coding": {"name": "Кодирование и разработка", "count": 30},
-    "research": {"name": "Исследование и анализ", "count": 14},
-    "quality": {"name": "Качество и безопасность", "count": 9},
-    "pm": {"name": "PM и стратегия", "count": 8},
-    "content": {"name": "Контент и письмо", "count": 9},
-    "documents": {"name": "Документы и визуализация", "count": 10},
-    "marketing": {"name": "Маркетинг и коммуникация", "count": 15},
-    "media": {"name": "Медиа и генерация", "count": 13},
-    "meta": {"name": "Meta-навыки", "count": 20},
-    "infrastructure": {"name": "Инфраструктура и интеграции", "count": 7}
+    "coding": {
+      "name": "Кодирование и разработка",
+      "count": 30
+    },
+    "research": {
+      "name": "Исследование и анализ",
+      "count": 14
+    },
+    "quality": {
+      "name": "Качество и безопасность",
+      "count": 9
+    },
+    "pm": {
+      "name": "PM и стратегия",
+      "count": 8
+    },
+    "content": {
+      "name": "Контент и письмо",
+      "count": 9
+    },
+    "documents": {
+      "name": "Документы и визуализация",
+      "count": 10
+    },
+    "marketing": {
+      "name": "Маркетинг и коммуникация",
+      "count": 15
+    },
+    "media": {
+      "name": "Медиа и генерация",
+      "count": 13
+    },
+    "meta": {
+      "name": "Meta-навыки",
+      "count": 21
+    },
+    "infrastructure": {
+      "name": "Инфраструктура и интеграции",
+      "count": 7
+    }
   },
   "new_skills_2026_12": [
-    {"name": "ffmpeg", "category": "media", "source": "grok-bundled"},
-    {"name": "imagemagick", "category": "media", "source": "grok-bundled"},
-    {"name": "image-gen-edit", "category": "media", "source": "grok-bundled"},
-    {"name": "color", "category": "documents", "source": "grok-bundled"},
-    {"name": "memory-edit", "category": "meta", "source": "grok-bundled"},
-    {"name": "mcp", "category": "infrastructure", "source": "grok-bundled"},
-    {"name": "tasks", "category": "meta", "source": "grok-bundled"},
-    {"name": "skill-installer", "category": "meta", "source": "grok-bundled"},
-    {"name": "pptx", "category": "documents", "source": "grok-bundled"},
-    {"name": "onelife-gamedev", "category": "coding", "source": "project"},
-    {"name": "ekos-rvos", "category": "research", "source": "project"},
-    {"name": "hermes-local-agent", "category": "infrastructure", "source": "project"},
-    {"name": "ai-ecosystem", "category": "meta", "source": "project"}
+    {
+      "name": "ffmpeg",
+      "category": "media",
+      "source": "grok-bundled"
+    },
+    {
+      "name": "imagemagick",
+      "category": "media",
+      "source": "grok-bundled"
+    },
+    {
+      "name": "image-gen-edit",
+      "category": "media",
+      "source": "grok-bundled"
+    },
+    {
+      "name": "color",
+      "category": "documents",
+      "source": "grok-bundled"
+    },
+    {
+      "name": "memory-edit",
+      "category": "meta",
+      "source": "grok-bundled"
+    },
+    {
+      "name": "mcp",
+      "category": "infrastructure",
+      "source": "grok-bundled"
+    },
+    {
+      "name": "tasks",
+      "category": "meta",
+      "source": "grok-bundled"
+    },
+    {
+      "name": "skill-installer",
+      "category": "meta",
+      "source": "grok-bundled"
+    },
+    {
+      "name": "pptx",
+      "category": "documents",
+      "source": "grok-bundled"
+    },
+    {
+      "name": "onelife-gamedev",
+      "category": "coding",
+      "source": "project"
+    },
+    {
+      "name": "ekos-rvos",
+      "category": "research",
+      "source": "project"
+    },
+    {
+      "name": "hermes-local-agent",
+      "category": "infrastructure",
+      "source": "project"
+    },
+    {
+      "name": "ai-ecosystem",
+      "category": "meta",
+      "source": "project"
+    },
+    {
+      "name": "grill-lite",
+      "category": "meta",
+      "source": "custom: grilling-lite + ponytail"
+    }
   ],
   "notes": "Catalog updated 2026-12-13. Full skills list lives in skills/ directory. Prefer specialized project skills for OneLife, EKOS, Hermes."
 }

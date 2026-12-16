@@ -195,3 +195,18 @@ Total skills audited: **58**
 8. **Multi-agent orchestration trend**: orchestrator-agent, superpowers, and writing-plans all address the challenge of decomposing complex tasks for AI agents — suggesting this is a key unsolved problem the ecosystem is actively tackling.
 9. **Chinese-first skills**: nanobanana-ppt, multi-search-engine, skill-finder-cn, qingyan-research, youtube-clipper are Chinese-first or Chinese-only, reflecting a significant CN developer community.
 10. **Venice Skills breadth**: 19 sub-skills covering the entire Venice API surface (chat, embeddings, image gen/edit, audio, video, billing, x402 crypto payments) — the most comprehensive single-API skill pack.
+
+---
+Task ID: grill-lite-creation
+Agent: Claude (чат-ассистент, GitHub API)
+Task: Создать объединённый скилл grill-lite (grilling-lite + ponytail)
+Date: 2026-12-16
+
+# grill-lite: объединённый скилл
+
+- Файл: skills/grill-lite/SKILL.md (1 файл, без зависимостей).
+- Механики: grilling (mattpocock/skills) — раунды фронтира с рекомендуемыми ответами, факты ищет агент; ponytail (DietrichGebert) — лестница переиспользования, минимальный полный дифф, never-cut список, shortcut-комментарии; гейт «спека до кода» (superpowers).
+- Отличия от grill-me: раунды вместо вопросов по одному, бюджет 2 раунда, мини-спека с критериями приёмки, встроенная фаза минимального кода и формат сдачи.
+- Валидация: правила skill-creator/quick_validate пройдены (kebab-case, description без угловых скобок и короче 1024, тело короче 500 строк).
+- Тест-промпты (прогнать в Claude Code): (1) «grill-lite: хочу отчёт по загрузке мастеров за месяц» — ожидаем раунд вопросов с рекомендациями и мини-спеку без кода; (2) «Экспортируй записи в CSV, без лишнего кода» — минимальный дифф, тест, блок сдачи; (3) «Поправь опечатку в заголовке» — без интервью, без теста, блок сдачи.
+- Установка в проект: копия в protebya-business-system/.claude/skills/grill-lite/SKILL.md (источник истины — эта библиотека).
