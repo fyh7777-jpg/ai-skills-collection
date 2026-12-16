@@ -7,7 +7,7 @@
 3. **Создай директорию**: `skills/my-new-skill/`
 4. **Создай `SKILL.md`** по шаблону ниже
 5. **Обнови `AGENTS.md`** и `catalog.json`
-6. **Протестируй**: `npx tsx scripts/validate-skill.ts skills/my-new-skill/`
+6. **Протестируй**: `python3 scripts/validate_skill.py skills/my-new-skill/`
 7. **Открой PR**
 
 ---

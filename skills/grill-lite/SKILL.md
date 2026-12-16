@@ -1,7 +1,15 @@
 ---
 name: grill-lite
-description: Unified task-alignment and minimal-code skill. A short grilling interview (rounds of questions, each with a recommended answer) before non-trivial work, then the smallest complete change with a test and a risk report. Use whenever the user says grill, grill-lite, grill me, уточни задачу, проверь план, прожарь идею, or starts a non-trivial feature, bugfix, refactor, or dependency choice. Also use when the user says ponytail, be lazy, simplest solution, yagni, минимальный код, без лишнего кода, or complains about over-engineering or bloat. Skip the interview only for trivial one-message tasks or when the user says to just do it. Enforces test-first TDD (red-green-refactor) and fresh verification evidence before any completion claim, commit, or PR.
+description: Unified task alignment and minimal code skill. A short grilling interview (rounds of questions, each with a recommended answer) before non-trivial work, then the smallest complete change with a test and a risk report. Use whenever the user says grill, grill-lite, grill me, уточни задачу, проверь план, прожарь идею, or starts a non-trivial feature, bugfix, refactor, or dependency choice. Also use when the user says ponytail, be lazy, simplest solution, yagni, минимальный код, без лишнего кода, or complains about over-engineering or bloat. Skip the interview only for trivial one-message tasks or when the user says to just do it. Enforces test-first TDD (red-green-refactor) and fresh verification evidence before any completion claim, commit, or PR.
+version: 1.1.0
+author: fyh7777-jpg
 license: MIT
+tags: [meta, requirements, tdd, yagni, verification]
+trigger: >
+  grill, grill-lite, grill me, уточни задачу, проверь план, прожарь идею, ponytail, be lazy,
+  simplest solution, yagni, минимальный код, без лишнего кода, over-engineering, TDD,
+  red-green-refactor, готово, done
+tools: []
 ---
 
 # Grill-Lite
@@ -111,6 +119,27 @@ license: MIT
 
 - «ультра» / «оспорь задачу» — до реализации оспорь части запроса, которые не оправданы потребностью.
 - «стоп grill-lite» — выключить скилл до явного включения.
+
+## Как использовать
+
+```
+Используй grill-lite.
+[задача: что сделать и в каком проекте]
+```
+
+## Ограничения
+
+- Не заменяет полный конвейер superpowers (writing-plans, worktrees, subagent-driven-development) для крупных проектов — это лёгкий режим на одну сессию.
+- Не проводит многочасовые интервью: бюджет 2 раунда, ≤5 вопросов; дальше — дефолты под одно «да».
+- Не отменяет явные инструкции пользователя и правила безопасности среды; «стоп grill-lite» выключает навык.
+- Не требует тестов для тривиальных правок без логики.
+- Known limit: без доступа к коду/докам интервью идёт по существу задачи, а не по кодовой базе; поведение на конкретной платформе требует прогона (skill-creator evals).
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
 
 ---
 Источники механик: mattpocock/skills (grilling), DietrichGebert/ponytail, obra/superpowers (гейт «спека до кода», TDD, verification-before-completion). Адаптация: fyh7777-jpg, 2026-12-16.
