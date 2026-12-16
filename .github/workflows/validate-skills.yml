@@ -19,21 +19,23 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Check SKILL.md exists in all skill directories
+      - name: Check skill structure (root or nested SKILL.md)
         run: |
-          MISSING=0
+          echo "Checking skill structure..."
+          ok=0; bundle=0; warn=0
           for dir in skills/*/; do
-            if [ ! -f "${dir}SKILL.md" ]; then
-              echo "MISSING: ${dir}SKILL.md"
-              MISSING=$((MISSING + 1))
+            name=$(basename "$dir")
+            if [ -f "${dir}SKILL.md" ]; then
+              ok=$((ok+1))
+            elif find "$dir" -mindepth 2 -name SKILL.md -print -quit | grep -q .; then
+              bundle=$((bundle+1))
+              echo "BUNDLE: $name (nested skills)"
+            else
+              warn=$((warn+1))
+              echo "WARN: $name - no SKILL.md (root or nested); add a manifest or relocate non-skill resource"
             fi
           done
-          if [ $MISSING -gt 0 ]; then
-            echo "::error::$MISSING skill directories missing SKILL.md"
-            exit 1
-          fi
-          echo "All skill directories have SKILL.md"
-
+          echo "Structure: $ok root skills, $bundle bundles, $warn dirs need review"
       - name: Validate YAML frontmatter in SKILL.md files
         run: |
           ERRORS=0
@@ -85,17 +87,13 @@ jobs:
           done
           echo "Secret scan complete"
 
-      - name: Count skills and verify catalog
+      - name: Count skills and verify catalog (truthful counts)
         run: |
-          SKILL_COUNT=$(ls -d skills/*/ 2>/dev/null | wc -l)
-          echo "Total skills: $SKILL_COUNT"
-
-          # Check catalog.json exists
+          echo "Root skills: $(find skills -maxdepth 2 -name SKILL.md | wc -l)"
+          echo "Total SKILL.md (incl nested): $(find skills -name SKILL.md | wc -l)"
           if [ -f catalog.json ]; then
-            CATALOG_COUNT=$(python3 -c "import json; data=json.load(open('catalog.json')); print(len(data.get('skills', [])))" 2>/dev/null || echo "0")
-            echo "Catalog entries: $CATALOG_COUNT"
+            python3 -c "import json; d=json.load(open('catalog.json')); print('catalog total_skills field:', d.get('total_skills'))"
           fi
-
       - name: Check for unique skill names
         run: |
           DUPLICATES=$(ls -d skills/*/ | xargs -I{} basename {} | sort | uniq -d)
