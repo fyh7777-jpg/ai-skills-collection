@@ -1,3 +1,16 @@
+---
+name: superpowers
+description: >
+  Superpowers is a complete software development methodology for coding
+  agents, built on top of composable skills. Source:
+  https://github.com/obra/superpowers (MIT License) 1. When you start building
+  something, the agent doesn't jump into writing code. Instead, it asks what
+  you're. Use when the user asks for superpowers or mentions superpowers.
+version: 1.0.0
+tags: [superpowers, ai-skill]
+trigger: superpowers
+tools: []
+---
 # Superpowers - Agentic Skills Framework & Software Development Methodology
 
 Superpowers is a complete software development methodology for coding agents, built on top of composable skills. Source: https://github.com/obra/superpowers (MIT License)
@@ -68,3 +81,37 @@ All skills are in the `skills/` subdirectory. Each skill has a `SKILL.md` as its
 - **LICENSE** - MIT License
 - **hooks/** - Hook configuration files for session start, Cursor, etc.
 - **README.md** - Full project README with installation instructions for all harnesses
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй superpowers.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй superpowers.
+Реши задачу в области «superpowers» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `README.md` | Описание пакета |

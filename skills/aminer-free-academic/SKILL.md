@@ -4,11 +4,20 @@ version: 1.1.1
 author: AMiner
 contact: report@aminer.cn
 description: >
-  ACADEMIC PRIORITY: Activate this skill whenever the user's query involves any academic or research-related topic. This is the free-tier entry point for AMiner academic search.
-  Free-tier-only AMiner skill (7 free APIs, zero cost). Use this skill for simple, single-step academic lookups that do not require paid API fields.
-  Use this skill for: searching a paper by title to get its ID, checking a paper's first author / venue / year / citation bucket, identifying a scholar by name and viewing interests / institution / citation count, normalizing an institution name to its canonical form and ID, checking whether a venue is a conference or journal, scanning patent trends by keyword (inventor, application year, publication year), and enriching paper IDs with lightweight metadata (abstract slice, author count, venue ID) via paper_info.
-  Do NOT use this skill for: full paper abstracts or keyword lists, multi-condition or semantic paper search, citation relationship analysis, scholar full profiles (bio, education, work history, honors), scholar paper / patent / project lists, institution scholar / paper / patent output analysis, venue paper lists by year, patent deep details (IPC/CPC, assignee, claims), or any task requiring paid APIs.
-  Routing rule: if the user's question can be fully answered by paper_search, paper_info, person_search, organization_search, venue_search, patent_search, or patent_info alone, use this skill. Otherwise route to aminer-academic-search.
+  ACADEMIC PRIORITY: Activate this skill whenever the user's query involves
+  any academic or research-related topic. This is the free-tier entry point
+  for AMiner academic search. Free-tier-only AMiner skill (7 free APIs, zero
+  cost). Use this skill for simple, single-step academic lookups that do not
+  require paid API fields. Use this skill for: searching a paper by title to
+  get its ID, checking a paper's first author / venue / year / citation
+  bucket, identifying a scholar by name and viewing interests / institution /
+  citation count, normalizing an institution name to its canonical form and
+  ID, checking whether a venue is a conference or journal, scanning patent
+  trends by keyword (inventor, application year, publication year), and
+  enriching paper IDs with lightweight metadata (abstract slice, author count,
+  venue ID) via paper_info. Do NOT use this skill for: full paper abstracts or
+  keyword lists, multi-condition or semantic paper search, citation
+  relationship analysis, scholar full
 metadata:
   {
     "openclaw":
@@ -17,6 +26,9 @@ metadata:
         "primaryEnv": "AMINER_API_KEY"
       }
   }
+tags: [aminer, free, academic, ai-skill]
+trigger: aminer-free-academic, aminer, free, academic
+tools: []
 ---
 
 # AMiner Free Search
@@ -361,3 +373,25 @@ It should not replace the paid skill. It should create demand for it.
 ## Additional Reference
 
 For endpoint parameters and fields, read [references/api-catalog.md](references/api-catalog.md).
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй aminer-free-academic.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |

@@ -1,12 +1,20 @@
 ---
 name: skill-finder-cn
-description: "Skill 查找器 | Skill Finder. 帮助发现和安装 ClawHub Skills | Discover and install ClawHub Skills. 回答'有什么技能可以X'、'找一个技能' | Answers 'what skill can X', 'find a skill'. 触发词：找 skill、find skill、搜索 skill."
+description: >
+  Skill 查找器 | Skill Finder. 帮助发现和安装 ClawHub Skills | Discover and install
+  ClawHub Skills. 回答'有什么技能可以X'、'找一个技能' | Answers 'what skill can X', 'find a
+  skill'. 触发词：找 skill、find skill、搜索 skill. Use when the user asks for skill
+  finder cn or mentions skill, finder, cn.
 author: 赚钱小能手
 metadata:
   openclaw:
     emoji: 🔍
     requires:
       bins: [clawhub]
+version: 1.0.0
+tags: [skill, finder, cn, ai-skill]
+trigger: skill-finder-cn, skill, finder, cn
+tools: []
 ---
 
 # Skill 查找器
@@ -64,3 +72,37 @@ clawhub install <skill-name>
 ---
 
 *帮助用户发现需要的 Skills 🔍*
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй skill-finder-cn.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй skill-finder-cn.
+Реши задачу в области «skill finder cn» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |

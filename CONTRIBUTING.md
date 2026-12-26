@@ -7,7 +7,7 @@
 3. **Создай директорию**: `skills/my-new-skill/`
 4. **Создай `SKILL.md`** по шаблону ниже
 5. **Обнови `AGENTS.md`** и `catalog.json`
-6. **Протестируй**: `python3 scripts/validate_skill.py skills/my-new-skill/`
+6. **Проверь**: `python3 scripts/validate_skill.py skills/my-new-skill/` затем `python3 scripts/generate_catalog.py` и тесты (см. `scripts/README.md`)
 7. **Открой PR**
 
 ---
@@ -158,7 +158,7 @@ INPUT (сигнал активации) → PROCESSING (шаги) → OUTPUT (р
 - [ ] Присутствует секция "Как использовать"
 - [ ] Примеры cover edge cases
 - [ ] Навык работает на 2+ платформах
-- [ ] Добавлен в `catalog.json`
+- [ ] `catalog.json`/`CATALOG.md` перегенерированы (`generate_catalog.py`)
 - [ ] Добавлен в соответствующую категорию в `AGENTS.md`
 - [ ] Пройдена проверка `skill-vetter`
 
@@ -215,25 +215,20 @@ skills/my-new-skill/
 
 После создания навыка обнови:
 
-1. **`AGENTS.md`** — добавь навык в соответствующую категорию
-2. **`catalog.json`** — добавь JSON-запись
-3. **`DEVELOPMENT.md`** — обнови карту навыков если нужно
+1. **`catalog.json`/`CATALOG.md`** — не правь руками: запусти `python3 scripts/generate_catalog.py`
+2. **Категория** — в карте `DEVELOPMENT.md` или `FALLBACK_CATEGORIES` в `scripts/generate_catalog.py`
+3. **`START_HERE.md`/`AGENTS.md`** — добавь только если навык попадает в ядро (Tier 1)
 
 ### catalog.json формат
 
-```json
-{
-  "name": "my-new-skill",
-  "description": "Brief description",
-  "version": "1.0.0",
-  "category": "coding",
-  "tags": ["framework", "tool"],
-  "trigger": "keywords for activation",
-  "path": "skills/my-new-skill/",
-  "author": "your-name",
-  "license": "MIT"
-}
-```
+`catalog.json` **генерируется** из файловой системы (`scripts/generate_catalog.py`) — руками не редактируется.
+Схема: `{version, generated_by, total_top_level, skill_md_files_total, counts{leaf,bundle,submodule}, classified, categories{slug:{name,count}}, skills[{name, path, skill_md, kind, category, description, trigger, tags, nested_count}]}`.
+
+### Бандлы, сабмодули, имена
+
+- Имя папки — только lowercase kebab-case (`a-z0-9-`), `name` в frontmatter равен имени папки.
+- Пакет из нескольких навыков — бандл: топ-левел `SKILL.md` генерирует `scripts/fix_skills.py` (индекс вложенных), вручную его не правят.
+- Внешний репозиторий — сабмодуль: добавь запись в `.gitmodules` с зафиксированным коммитом; контент опционален (`git submodule update --init skills/<name>` по необходимости).
 
 ---
 

@@ -5,6 +5,10 @@ metadata:
   version: "1.0"
 description: "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .csv, or .tsv file; create a new spreadsheet from scratch or from other data sources; analyze data and output results as an Excel file with charts; convert between tabular file formats (CSV/JSON/PDF → XLSX or vice versa); clean, merge, pivot, or transform tabular data. Trigger especially when the user references a spreadsheet file by name or path, says 'make a table/report/model', mentions Excel/CSV/数据分析/报表/汇总, or wants data visualization inside a spreadsheet."
 license: Proprietary. LICENSE.txt has complete terms
+version: 1.0.0
+tags: [xlsx, ai-skill]
+trigger: xlsx
+tools: []
 ---
 
 # XLSX — Scene-Driven Spreadsheet Workbench
@@ -228,3 +232,24 @@ Blueprint → Build & Self-check (per-sheet) → Inspect → Pivot (if needed) �
 | Data provenance tracking | ✅ | scenes/analyze |
 | Large file handling | ✅ | scenes/advanced |
 | Data protection & locking | ✅ | scenes/advanced |
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй xlsx.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

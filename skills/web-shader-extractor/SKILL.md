@@ -1,9 +1,13 @@
 ---
 name: web-shader-extractor
-description: |
-  从网页中提取 WebGL/Canvas/Shader 视觉特效代码，反混淆后移植为独立原生 JS 项目。
-  触发条件：用户提供网址并要求提取 shader、提取特效、提取动画效果、提取 canvas 效果、
-  复刻某网站的视觉效果、"把这个网站的背景效果扒下来" 等。
+description: >
+  从网页中提取 WebGL/Canvas/Shader 视觉特效代码，反混淆后移植为独立原生 JS 项目。 触发条件：用户提供网址并要求提取
+  shader、提取特效、提取动画效果、提取 canvas 效果、 复刻某网站的视觉效果、"把这个网站的背景效果扒下来" 等。. Use when the
+  user asks for web shader extractor or mentions web, shader, extractor.
+version: 1.0.0
+tags: [web, shader, extractor, ai-skill]
+trigger: web-shader-extractor, web, shader, extractor
+tools: []
 ---
 
 # Web Shader Extractor
@@ -143,3 +147,38 @@ URL 或 HTML 特征匹配已知平台 → 直接跳转专用工作流（跳过�
 | 移植框架选择 + 项目结构 | `references/porting-strategy.md` |
 | **Unicorn Studio** 专用流程（curtains.js + Firestore） | `references/unicorn-studio.md` |
 | **shaders.com** 专用流程（TSL + XOR 编码 + Y-flip 陷阱） | `references/shaders-com.md` |
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй web-shader-extractor.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй web-shader-extractor.
+Реши задачу в области «web shader extractor» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |
+| `references/` | Справочные материалы (по требованию) |

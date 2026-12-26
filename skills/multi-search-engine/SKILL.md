@@ -1,6 +1,14 @@
 ---
 name: "multi-search-engine"
-description: "Multi search engine integration with 8 domestic (CN) search engines. Supports advanced search operators, time filters, site search, and WeChat article search. No API keys required."
+description: >
+  Multi search engine integration with 8 domestic (CN) search engines.
+  Supports advanced search operators, time filters, site search, and WeChat
+  article search. No API keys required. Use when the user asks for multi
+  search engine or mentions multi, search, engine.
+version: 1.0.0
+tags: [multi, search, engine, ai-skill]
+trigger: multi-search-engine, multi, search, engine
+tools: []
 ---
 
 # Multi Search Engine v2.0.1
@@ -76,3 +84,25 @@ web_fetch({"url": "https://www.jisilu.cn/explore/?keyword=REITs"})
 ## License
 
 MIT
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй multi-search-engine.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |

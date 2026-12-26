@@ -1,3 +1,16 @@
+---
+name: orchestrator-agent
+description: >
+  Production-ready multi-agent orchestration framework for AI coding agents.
+  Implements a 9-phase workflow with 7 specialized roles, quality gates,
+  memory system, and adaptive model routing. **Version:** FINAL (v2026.04.29 +
+  enhancements). Use when the user asks for orchestrator agent or mentions
+  orchestrator, agent.
+version: 1.0.0
+tags: [orchestrator, agent, ai-skill]
+trigger: orchestrator-agent, orchestrator, agent
+tools: []
+---
 # ORCHESTRATOR — Multi-Agent Orchestration System
 
 ## Overview
@@ -175,3 +188,36 @@ Escalation: 2 retries FAIL → upgrade model tier, pass context + failed attempt
 - **Hard stop**: 95% consumed
 - **Alert**: 80% consumed
 - **Emergency reserve**: 10%
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй orchestrator-agent.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй orchestrator-agent.
+Реши задачу в области «orchestrator agent» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

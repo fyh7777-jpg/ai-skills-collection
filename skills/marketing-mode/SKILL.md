@@ -20,6 +20,10 @@ metadata:
         source: "clawdhub"
         slug: "marketing-mode"
         label: "Activate Marketing Mode"
+version: 1.0.0
+tags: [marketing, mode, ai-skill]
+trigger: marketing-mode, marketing, mode
+tools: []
 ---
 
 # Marketing Mode - Complete Marketing Knowledge Base
@@ -691,3 +695,37 @@ Customer as hero on a journey with your product as guide
 - **analytics-tracking**: Measurement infrastructure
 - **referral-program**: Viral loop design
 - **free-tool-strategy**: Lead generation through tools
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй marketing-mode.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй marketing-mode.
+Реши задачу в области «marketing mode» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `README.md` | Описание пакета |

@@ -1,6 +1,10 @@
 ---
-name: Agent Browser
-description: A fast Rust-based headless browser automation CLI with Node.js fallback that enables AI agents to navigate, click, type, and snapshot pages via structured commands.
+name: agent-browser
+description: >
+  A fast Rust-based headless browser automation CLI with Node.js fallback that
+  enables AI agents to navigate, click, type, and snapshot pages via
+  structured commands. Use when the user asks for agent browser or mentions
+  agent, browser.
 read_when:
   - Automating web interactions
   - Extracting structured data from pages
@@ -8,6 +12,10 @@ read_when:
   - Testing web UIs
 metadata: {"clawdbot":{"emoji":"🌐","requires":{"bins":["node","npm"]}}}
 allowed-tools: Bash(agent-browser:*)
+version: 1.0.0
+tags: [agent, browser, ai-skill]
+trigger: agent-browser, agent, browser
+tools: []
 ---
 
 # Browser Automation with agent-browser
@@ -326,3 +334,24 @@ agent-browser --cdp 9222 snapshot                    # Connect via CDP
 
 - Skill issues: Open an issue at https://github.com/TheSethRose/Agent-Browser-CLI
 - agent-browser CLI issues: Open an issue at https://github.com/vercel-labs/agent-browser
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй agent-browser.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

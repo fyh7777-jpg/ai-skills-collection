@@ -10,6 +10,10 @@ license: MIT
 metadata:
   author: george-hartley
   version: "2.0"
+version: 1.0.0
+tags: [email, marketing, bible, ai-skill]
+trigger: email-marketing-bible, email, marketing, bible
+tools: []
 ---
 
 # Email Marketing Bible, Skill Reference
@@ -685,3 +689,25 @@ A recurring pattern in the collection: Australian brands consistently produce di
 > Frequency guide: https://emailmarketingskill.com/appendix-b-frequency-guide/
 > Marketing calendar: https://emailmarketingskill.com/appendix-c-calendar/
 > Methodology: https://emailmarketingskill.com/appendix-d-methodology/
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй email-marketing-bible.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `README.md` | Описание пакета |

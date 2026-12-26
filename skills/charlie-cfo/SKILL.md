@@ -1,6 +1,10 @@
 ---
-name: charlie
+name: charlie-cfo
 description: Your AI CFO for bootstrapped startups, named after Charlie Munger who embodied the principle that capital discipline is a competitive advantage. Provides financial frameworks for cash management, runway calculations, unit economics (LTV:CAC), capital allocation, hiring ROI, burn rate analysis, working capital optimization, and forecasting. Use for questions like "should we make this hire?", "how much runway do we need?", "what metrics should I track?", "how do I forecast revenue?", or any strategic financial decision at a self-funded company.
+version: 1.0.0
+tags: [charlie, cfo, ai-skill]
+trigger: charlie-cfo, charlie, cfo
+tools: []
 ---
 
 # Charlie CFO: Bootstrapped Financial Management
@@ -159,3 +163,38 @@ For each: Calculate runway, define action thresholds (hiring freeze, cost cuts).
 
 - See [references/metrics-benchmarks.md](references/metrics-benchmarks.md) for detailed metric calculations and industry benchmarks
 - See [references/case-studies.md](references/case-studies.md) for examples from Mailchimp, Zapier, Basecamp, ConvertKit, and Zoho
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй charlie-cfo.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй charlie-cfo.
+Реши задачу в области «charlie cfo» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |
+| `README.md` | Описание пакета |

@@ -2,6 +2,10 @@
 name: fullstack-dev
 description: "Fullstack web development with Next.js 16, TypeScript, Tailwind CSS 4, shadcn/ui, Prisma ORM. Use when: building web apps, creating UI components, setting up database schemas, implementing API routes, adding websocket/socket.io support, fullstack project scaffolding, frontend development, backend development, web dev, Next.js app."
 argument-hint: "Describe the fullstack feature or app you want to build"
+version: 1.0.0
+tags: [fullstack, dev, ai-skill]
+trigger: fullstack-dev, fullstack, dev
+tools: []
 ---
 
 # Fullstack Web Development Skill
@@ -203,3 +207,24 @@ This project runs in a restricted cloud sandbox environment.
 - **ALWAYS** inform the user about how to view the application externally based on their platform:
   - If they are using the web interface, tell them they can click the **"Open in New Tab"** button above the Preview Panel to view it in a separate browser tab.
   - If they are communicating through an IM (Instant Messaging) platform, provide them directly with the generated preview link.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй fullstack-dev.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

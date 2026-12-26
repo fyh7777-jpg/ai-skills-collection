@@ -26,6 +26,10 @@ metadata:
     - "create a blog post about"
     - "help me write SEO content"
     - "draft content for"
+version: 1.0.0
+tags: [seo, content, writer, ai-skill]
+trigger: seo-content-writer, seo, content, writer
+tools: []
 ---
 
 # SEO Content Writer
@@ -659,3 +663,24 @@ Write an ultimate guide about [topic] (3,000+ words) targeting [keyword]
 - [content-gap-analysis](../../research/content-gap-analysis/) — Identify content opportunities to write about
 - [schema-markup-generator](../schema-markup-generator/) — Add structured data to published content
 
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй seo-content-writer.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |

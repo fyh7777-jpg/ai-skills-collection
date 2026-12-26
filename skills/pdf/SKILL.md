@@ -3,8 +3,22 @@ name: pdf
 metadata:
   author: Z.AI
   version: "1.0"
-description: "Professional PDF toolkit with four production lines: (1) Report - structured documents via ReportLab (reports, proposals, contracts, white papers) (2) Creative - visual design via JSON Blueprint → design_engine.py → Playwright snapshot (posters, infographics, invitations, dashboards). The LLM acts as Art Director outputting ONLY JSON spatial blueprints; convert.blueprint compiles to pixel-perfect PDF. (3) Academic - scholarly work via LaTeX/Tectonic (papers, theses, math-heavy documents) (4) Process - manipulate existing PDFs (extract, merge, split, fill forms, convert) Auto-routes based on document type. Includes ATS/creative/academic resume sub-paths.
+description: >
+  "Professional PDF toolkit with four production lines: (1) Report -
+  structured documents via ReportLab (reports, proposals, contracts, white
+  papers) (2) Creative - visual design via JSON Blueprint → design_engine.py →
+  Playwright snapshot (posters, infographics, invitations, dashboards). The
+  LLM acts as Art Director outputting ONLY JSON spatial blueprints;
+  convert.blueprint compiles to pixel-perfect PDF. (3) Academic - scholarly
+  work via LaTeX/Tectonic (papers, theses, math-heavy documents) (4) Process -
+  manipulate existing PDFs (extract, merge, split, fill forms, convert)
+  Auto-routes based on document type. Includes ATS/creative/academic resume
+  sub-paths. Use when the user asks for pdf or mentions pdf.
 license: Proprietary. LICENSE.txt has complete terms
+version: 1.0.0
+tags: [pdf, ai-skill]
+trigger: pdf
+tools: []
 ---
 
 # PDF - Document Production Workbench
@@ -913,3 +927,26 @@ Run `pdf_qa.py` after generating a PDF. It auto-detects: metadata completeness, 
 - [ ] **No auto-generated boilerplate labels**: Do not add ANY watermarks, generation notices, version numbers, timestamps, or tool names that the user didn't ask for
 - [ ] **No debug output in content**: Console logs, file paths, generation timestamps, tool names, or error messages must never appear in the PDF body
 - [ ] **Clean metadata only**: PDF metadata (author, title, subject) should reflect the document content, not the generation process
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй pdf.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |
+| `references/` | Справочные материалы (по требованию) |

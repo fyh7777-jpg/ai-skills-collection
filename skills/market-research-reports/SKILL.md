@@ -1,7 +1,18 @@
 ---
 name: market-research-reports
-description: "Generate comprehensive market research reports (50+ pages) in the style of top consulting firms (McKinsey, BCG, Gartner). Features professional LaTeX formatting, extensive visual generation with scientific-schematics and generate-image, deep integration with research-lookup for data gathering, and multi-framework strategic analysis including Porter's Five Forces, PESTLE, SWOT, TAM/SAM/SOM, and BCG Matrix."
+description: >
+  Generate comprehensive market research reports (50+ pages) in the style of
+  top consulting firms (McKinsey, BCG, Gartner). Features professional LaTeX
+  formatting, extensive visual generation with scientific-schematics and
+  generate-image, deep integration with research-lookup for data gathering,
+  and multi-framework strategic analysis including Porter's Five Forces,
+  PESTLE, SWOT, TAM/SAM/SOM, and BCG Matrix. Use when the user asks for market
+  research reports or mentions market, research, reports.
 allowed-tools: [Read, Write, Edit, Bash]
+version: 1.0.0
+tags: [market, research, reports, ai-skill]
+trigger: market-research-reports, market, research, reports
+tools: []
 ---
 
 # Market Research Reports
@@ -899,3 +910,27 @@ Load these files for detailed guidance:
 ---
 
 Use this skill to create comprehensive, visually-rich market research reports that rival top consulting firm deliverables. The combination of deep research, structured frameworks, and extensive visualization produces documents that inform strategic decisions and demonstrate analytical rigor.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй market-research-reports.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |
+| `references/` | Справочные материалы (по требованию) |
+| `assets/` | Ресурсы и шаблоны |
