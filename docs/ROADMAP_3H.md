@@ -27,3 +27,16 @@
 - T6: nested-report по 687 SKILL.md: **135/687 PASS**; коды: E_TRIGGER×550, E_BOUNDS×536, E_EXAMPLE×300, E_NAME×61, E_XML×17, E_SECRET×0 (ложный срабатывал на PASSWORD="password" — исправлен).
 - T7/T10: catalog v3.1 — поля `upstream`/`init_command`/`lines`, `counts.long_body=24`.
 - T8: CI-гейты route-evals/links/token-audit/nested-report добавлены; workflow YAML валиден.
+
+## Раунд 3 (продолжение, 2026-12-26)
+
+| Блок | Итог |
+|---|---|
+| R1 Route-eval v2 | 36→60 жёстких запросов, **60/60 (100%)**; оригинальные токены весомее синонимов; бандлам скидка на чужие trigger-имена |
+| R2 Tier-2 enrichment | +16 leaf-навыков (asr/tts/vlm/llm/web-search/web-reader/image-generation/video-generation/docx/pdf/ppt/xlsx/charts/finance/humanizer/postiz-agent); auto-stub осталось 60/87 |
+| R3 Nested grouping | `--nested-report` группирует худшие бандлы (≥5 файлов): pm-skills-phuryn 1/66, context-engineering-kit 1/64, … (проходит только обёртка — апстримы по spec-минимуму) |
+| R4 Submodules docs | `docs/submodules.md` по факту апстримов на зафиксированных коммитах; ссылка из START_HERE |
+| R5 Long-body split | skill-creator 515→473, skill-creator-anthropic 504→462 (платформенные разделы → references/); в CATALOG.md секция оставшихся 22 длинных тел |
+| R6 Fresh-clone sim | Клон в /tmp + `python3 -S` (без site-packages): route/validate/evals/catalog/token-audit — OK; сабмодули неинициализированы ожидаемо |
+
+Следующая очередь: оставшиеся 60 auto-stub (Tier-3), сплит ещё длинных тел по образцу R5 (postiz-agent, llm/zai-группа — платформенные/advanced разделы), nested-конформность курируемых бандлов по мере их обновления.

@@ -241,3 +241,12 @@ Date: 2026-12-16
 - catalog.json v3.1: поля upstream/init_command (сабмодули), lines, counts.long_body=24 (тела ≥500 строк — кандидаты на вынос в references/).
 - CI: добавлены шаги test_route_evals, check_links, token_audit, nested-report (informational).
 - PR #3 смержен до старта раунда; изменения раунда 2 — новым PR в ту же базу.
+
+## 2026-12-26 (раунд 3)
+
+- Route-evals v2: 60 запросов, 100% топ-N. Фиксы скоринга: оригинальные токены ×2 против синонимов (pptx>ppt), бандлам trigger×0.5/desc понижен (venice-bundles больше не обгоняют профильные leaf).
+- Tier-2 enrichment ещё 16 leaf-навыков; auto-stub в топ-левеле: 76→60.
+- Nested-report: группировка по бандлам (худшие ≥5 файлов).
+- docs/submodules.md: структуры spec-kit/agency-agents сверены по GitHub API на пинах 6322a4d/783f6a7.
+- Long-body: skill-creator(-anthropic) — платформенные разделы в references/platform-instructions.md (473/462 строк); CATALOG.md получил секцию 22 оставшихся длинных тел. Ошибка первого прохода (уехал Description Optimization) найдена аудитом и возвращена в тела.
+- Fresh-clone симуляция: клон в /tmp, python3 -S без зависимостей — все скрипты зелёные.
