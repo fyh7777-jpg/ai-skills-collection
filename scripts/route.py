@@ -41,13 +41,30 @@ SYNONYM_GROUPS = [
     {"skill", "skills", "навык", "скилл"},
     {"music", "музык", "song"},
     {"docx", "word", "ворд"},
+    {"research", "ресёрч", "тренд", "trends", "trend", "исследован"},
+    {"chart", "charts", "diagram", "диаграмм", "график", "визуализ", "visual"},
+    {"blog", "article", "стать", "блог", "контент", "writing", "write"},
+    {"finance", "stock", "финанс", "акци", "инвестиц", "бирж", "market"},
+    {"social", "postiz", "соцсет", "опублик", "publish", "posting", "канал"},
+    {"tutor", "репетитор", "обучен", "объясн", "teach", "lesson", "урок"},
+    {"reader", "read", "reading", "страниц", "url", "извлеч", "extract"},
+    {"methodology", "методолог", "superpower", "tdd"},
+    {"debug", "debugging", "отладк", "багфикс"},
+    {"vlm", "vision", "зрени", "ocr", "multimodal", "картинк"},
+    {"create", "creator", "созда", "новый", "new", "build"},
+    {"orchestrator", "orchestration", "мультиагент", "декомпозиц", "координац", "агентный"},
 ]
 TOKEN_RE = re.compile(r"[a-zа-яё0-9]+(?:-[a-z0-9]+)*")
 
 
 def tokenize(text):
-    return [t for t in TOKEN_RE.findall(str(text).lower())
-            if len(t) >= 3 and t not in STOP]
+    out = []
+    for t in TOKEN_RE.findall(str(text).lower()):
+        if "-" in t:  # части дефисных токенов важны сами по себе (веб-страниц → страниц)
+            out.extend(p for p in t.split("-") if len(p) >= 3 and p not in STOP)
+        if (len(t) >= 3 or t.isdigit()) and t not in STOP:
+            out.append(t)
+    return out
 
 
 def _field_tokens(text):
@@ -55,6 +72,7 @@ def _field_tokens(text):
     for t in tokenize(text):
         toks.add(t)
         toks.update(p for p in t.split("-") if len(p) >= 3)
+        toks.update(re.findall(r"[a-zа-яё]+|\d+", t))  # last30days → last/30/days
     return toks
 
 

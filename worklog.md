@@ -230,3 +230,14 @@ Date: 2026-12-16
 - **CI**: переписан на тесты + `validate --all` + `generate --check` + `git submodule status` (старая shell-логика была с багами и не запускала валидатор).
 - **Тесты**: `test_validate_skill.py` 10/10, `test_route_catalog.py` 10/10.
 - Known limitations: keyword-роутер эвристичен (audit→SEO/security двусмыслен); auto-stub разделы в навыках — заготовки, не содержательные примеры; вложенные SKILL.md бандлов валидируются только обёрткой, не поштучно.
+
+## 2026-12-26 (раунд 2, программа на 3 часа — docs/ROADMAP_3H.md)
+
+- Route-eval корпус (36 запросов RU/EN, scripts/evals_route.json): baseline 69% → **100%**; порог в CI 90%. Тюнинг: синоним-группы (ресёрч/графики/блог/финансы/соцсети/репетитор/vision/…), разбиение дефисных токенов, числовые токены в именах (last30days), фикс коллизии transcription↔translate.
+- `scripts/check_links.py`: относительные ссылки и пути skills/<name>/ в 11 корневых доках — 0 проблем; uppercase-имена ASR/TTS/LLM/VLM в DEVELOPMENT.md заменены на lowercase.
+- `scripts/token_audit.py`: бюджеты входа — AGENTS+CLAUDE ~934 tok (≤1500), START_HERE ~1233 (≤2000), симуляция первой задачи ~4285 (≤6500).
+- Tier-1 (grill-me, superpowers, orchestrator-agent, handoff, writing-plans, playwright-skill, last30days, fullstack-dev, skill-creator, skill-creator-anthropic): auto-stub разделы заменены содержательными, взятыми из тел навыков; описание superpowers починено.
+- `validate_skill.py --nested-report`: по всем 687 SKILL.md — 135 PASS (20%); E_TRIGGER×550/E_BOUNDS×536/E_EXAMPLE×300/E_NAME×61/E_XML×17, E_SECRET×0 после фикса placeholder-списка (PASSWORD="password" в примере windows-vm). Режим отчётный, не гейт.
+- catalog.json v3.1: поля upstream/init_command (сабмодули), lines, counts.long_body=24 (тела ≥500 строк — кандидаты на вынос в references/).
+- CI: добавлены шаги test_route_evals, check_links, token_audit, nested-report (informational).
+- PR #3 смержен до старта раунда; изменения раунда 2 — новым PR в ту же базу.

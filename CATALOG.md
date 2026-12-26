@@ -140,7 +140,7 @@
 
 ## Meta-навыки (22)
 
-- `agency-agents` (submodule) — Submodule: требуется git submodule update --init -- skills/agency-agents → `skills/agency-agents` (инициализировать сабмодуль)
+- `agency-agents` (submodule) — Submodule: требуется git submodule update --init -- skills/agency-agents → `skills/agency-agents` (init: `git submodule update --init skills/agency-agents`)
 - `agent-browser` (leaf) — A fast Rust-based headless browser automation CLI with Node.js fallback that enables AI agents to navigate, click, type, and… → `skills/agent-browser/SKILL.md`
 - `ai-ecosystem` (leaf) — Overview and orchestration of the personal AI ecosystem (skills collection, agents, local Hermes, EKOS, project-specific… → `skills/ai-ecosystem/SKILL.md`
 - `ai-news-collectors` (leaf) — AI 新闻聚合与热度排序工具。当用户询问 AI 领域最新动态时触发，如："今天有什么 AI 新闻？""总结一下这周的 AI 动态""最近有什么火的 AI 产品？""AI… → `skills/ai-news-collectors/SKILL.md`
@@ -157,8 +157,8 @@
 - `skill-creator-anthropic` (leaf) — Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill… → `skills/skill-creator-anthropic/SKILL.md`
 - `skill-finder-cn` (leaf) — Skill 查找器 | Skill Finder. 帮助发现和安装 ClawHub Skills | Discover and install ClawHub Skills. 回答'有什么技能可以X'、'找一个技能' | Answers 'what… → `skills/skill-finder-cn/SKILL.md`
 - `skill-installer` (leaf) — Install skills from GitHub repositories into the local skills directory. Use when a user asks to install a skill, add a skill… → `skills/skill-installer/SKILL.md`
-- `spec-kit` (submodule) — Submodule: требуется git submodule update --init -- skills/spec-kit → `skills/spec-kit` (инициализировать сабмодуль)
-- `superpowers` (leaf, вложенных: 14) — Superpowers is a complete software development methodology for coding agents, built on top of composable skills. Source:… → `skills/superpowers/SKILL.md`
+- `spec-kit` (submodule) — Submodule: требуется git submodule update --init -- skills/spec-kit → `skills/spec-kit` (init: `git submodule update --init skills/spec-kit`)
+- `superpowers` (leaf, вложенных: 14) — Complete software development methodology for coding agents, built on composable skills (obra/superpowers): spec via Socratic… → `skills/superpowers/SKILL.md`
 - `superpowers-lab` (bundle, вложенных: 5) — Bundle index: 5 nested skills (finding-duplicate-functions, mcp-cli, slack-messaging, using-tmux-for-interactive-commands,… → `skills/superpowers-lab/SKILL.md`
 - `tasks` (leaf) — Use this skill when the user asks to create, modify, update, view, delete, pause, or resume scheduled tasks or reminders. Also… → `skills/tasks/SKILL.md`
 - `writing-plans` (leaf) — Use when you have a spec or requirements for a multi-step task, before touching code → `skills/writing-plans/SKILL.md`

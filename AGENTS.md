@@ -28,6 +28,7 @@
 
 ```bash
 python3 scripts/validate_skill.py skills/<изменённый-навык>/
-python3 scripts/test_validate_skill.py && python3 scripts/test_route_catalog.py
+python3 scripts/test_validate_skill.py && python3 scripts/test_route_catalog.py && python3 scripts/test_route_evals.py
+python3 scripts/check_links.py && python3 scripts/token_audit.py
 python3 scripts/generate_catalog.py --check   # каталог не отстал от skills/
 ```

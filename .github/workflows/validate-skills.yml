@@ -42,6 +42,18 @@ jobs:
       - name: Catalog must be generated and fresh
         run: python3 scripts/generate_catalog.py --check
 
+      - name: Route quality evals (top-3 hit rate >= 90%)
+        run: python3 scripts/test_route_evals.py
+
+      - name: Documentation links and skill paths
+        run: python3 scripts/check_links.py
+
+      - name: Token budgets for agent entry
+        run: python3 scripts/token_audit.py
+
+      - name: Nested skills report (informational, non-blocking)
+        run: python3 scripts/validate_skill.py --nested-report skills
+
       - name: Submodule mappings must resolve
         run: |
           git submodule status

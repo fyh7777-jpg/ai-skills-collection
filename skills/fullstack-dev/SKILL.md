@@ -208,20 +208,21 @@ This project runs in a restricted cloud sandbox environment.
   - If they are using the web interface, tell them they can click the **"Open in New Tab"** button above the Preview Panel to view it in a separate browser tab.
   - If they are communicating through an IM (Instant Messaging) platform, provide them directly with the generated preview link.
 
+
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+Стек: Next.js 16 + TypeScript + Tailwind CSS 4 + shadcn/ui + Prisma ORM. Перед кодом выполни блок **Initialization** из тела навыка (покажи внешнюю команду пользователю перед запуском скачиваемого скрипта).
+
 ```
 Используй fullstack-dev.
-[Опиши задачу и входные данные здесь.]
+Создай Next.js приложение: [описание]. Шаги: setup → модели БД → API routes → UI компоненты → интеграция.
 ```
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
-- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
-- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+- UI: используй существующие shadcn-компоненты из `src/components/ui`, не изобретай свои с нуля.
+- Превью: никогда не направляй пользователя на localhost — только Preview Panel / внешняя ссылка по правилам тела навыка.
+- Внешний init-скрипт не запускай молча: сначала покажи команду пользователю.
 
 ## Ключевые файлы
 

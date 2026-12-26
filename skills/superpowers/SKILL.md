@@ -1,11 +1,10 @@
 ---
 name: superpowers
 description: >
-  Superpowers is a complete software development methodology for coding
-  agents, built on top of composable skills. Source:
-  https://github.com/obra/superpowers (MIT License) 1. When you start building
-  something, the agent doesn't jump into writing code. Instead, it asks what
-  you're. Use when the user asks for superpowers or mentions superpowers.
+  Complete software development methodology for coding agents, built on composable skills
+  (obra/superpowers): spec via Socratic questioning, bite-sized implementation plans, subagent-driven
+  development with two-stage review, strict RED-GREEN-REFACTOR TDD. Use when starting to build something,
+  planning a feature, or debugging systematically.
 version: 1.0.0
 tags: [superpowers, ai-skill]
 trigger: superpowers
@@ -82,36 +81,39 @@ All skills are in the `skills/` subdirectory. Each skill has a `SKILL.md` as its
 - **hooks/** - Hook configuration files for session start, Cursor, etc.
 - **README.md** - Full project README with installation instructions for all harnesses
 
+
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+Это библиотека поднавыков в `skills/` (внутри этого пакета). Выбери поднавык под фазу: спека через расспрос → план мелкими задачами 2–5 мин → исполнение сабагентами со свежими агентами на задачу → двухстадийное ревью (spec compliance, затем code quality) → строгий RED-GREEN-REFACTOR TDD.
+
 ```
 Используй superpowers.
-[Опиши задачу и входные данные здесь.]
+[Задача; фаза: спека / план / реализация / отладка]
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
 Используй superpowers.
-Реши задачу в области «superpowers» по запросу ниже.
+Нужна фича X: сначала спека, потом план и реализация с тестами.
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Согласованная спека → план задачами по 2–5 мин → реализация подагентами с двухстадийным ревью и TDD.
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
-- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
-- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+- Не пытайся исполнить всю методологию одним заходом: выбирай поднавык под текущую фазу.
+- Без подтверждения спеки пользователем реализация не начинается (sign-off обязателен).
+- TDD строгий: сначала падающий тест (RED), потом код (GREEN), потом рефакторинг.
 
 ## Ключевые файлы
 
 | Файл | Назначение |
 |------|-----------|
 | `SKILL.md` | Основная инструкция (этот файл) |
-| `README.md` | Описание пакета |
+| `README.md` | Полное описание пакета |
+| `skills/` | Библиотека поднавыков (каждый с SKILL.md) |
+| `CLAUDE.md` | Гайдлайны контрибьюторов пакета |
+| `AGENTS.md` | Конфигурация агентов пакета |

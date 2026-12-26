@@ -257,10 +257,10 @@
 | `video-understand` | Анализ видео | Video |
 | `youtube-clipper` | Клипы из YouTube видео | Video |
 | `podcast-generate` | Генерация подкастов | Audio |
-| `ASR` | Speech-to-text | Audio |
-| `TTS` | Text-to-speech | Audio |
-| `VLM` | Vision-Language Model | Vision |
-| `LLM` | Chat completions | Text |
+| `asr` | Speech-to-text | Audio |
+| `tts` | Text-to-speech | Audio |
+| `vlm` | Vision-Language Model | Vision |
+| `llm` | Chat completions | Text |
 
 #### 🔧 META-НАВЫКИ И ИНФРАСТРУКТУРА (16)
 
