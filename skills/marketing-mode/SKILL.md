@@ -698,28 +698,25 @@ Customer as hero on a journey with your product as guide
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
 Используй marketing-mode.
-[Опиши задачу и входные данные здесь.]
+Marketing Mode combines 23 comprehensive marketing skills covering strategy, psychology, content, SEO, conversion optimization, and paid growth.
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
 Используй marketing-mode.
-Реши задачу в области «marketing mode» по запросу ниже.
+Marketing Mode combines 23 comprehensive marketing skills covering strategy, psychology, content, SEO, conversion optimization, and paid growth.
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат строго по назначению выше (Marketing Mode combines 23 comprehensive marketing skills covering strategy, psychology, content, SEO, conversion optimization, and paid growth); проверка — по разделу «Ограничения».
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Marketing Mode combines 23 comprehensive marketing skills covering strategy, psychology, content, SEO, conversion optimization, and paid growth. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

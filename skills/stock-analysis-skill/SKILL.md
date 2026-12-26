@@ -161,28 +161,37 @@ stock-analysis-skill/
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
-Используй stock-analysis-skill.
-[Опиши задачу и входные данные здесь.]
+{
+  stocks: (string | { code: string; position?: { status: "empty"|"holding"; cost?: number; shares?: number } })[],
+  outputFormat?: "markdown" | "pdf" | "word",  // 默认 markdown
+  mode?: "full" | "quote",                      // 默认 full
+  includeMarketReview?: boolean,                // 默认 false
+  includeGlobalMacro?: boolean,                 // 默认 true
+  includeDividend?: boolean,                    // 美股附加股息分析，默认 false
+}
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
-Используй stock-analysis-skill.
-Реши задачу в области «stock analysis skill» по запросу ниже.
+{
+  stocks: (string | { code: string; position?: { status: "empty"|"holding"; cost?: number; shares?: number } })[],
+  outputFormat?: "markdown" | "pdf" | "word",  // 默认 markdown
+  mode?: "full" | "quote",                      // 默认 full
+  includeMarketReview?: boolean,                // 默认 false
+  includeGlobalMacro?: boolean,                 // 默认 true
+  includeDividend?: boolean,                    // 美股附加股息分析，默认 false
+}
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат по назначению навыка (Comprehensive stock market analysis skill covering A-share (China), Hong Kong, and US equities). Ключевые разделы тела: 依赖平台 Skills; Commands & Triggers; Input Schemas; Report Structure; 🌍 全球宏观速览（默认开启）.
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Comprehensive stock market analysis skill covering A-share (China), Hong Kong, and US equities. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

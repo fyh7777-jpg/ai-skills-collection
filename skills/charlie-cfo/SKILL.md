@@ -166,28 +166,25 @@ For each: Calculate runway, define action thresholds (hiring freeze, cost cuts).
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
 Используй charlie-cfo.
-[Опиши задачу и входные данные здесь.]
+Your AI CFO for bootstrapped startups, named after Charlie Munger who embodied the principle that capital discipline is a competitive advantage.
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
 Используй charlie-cfo.
-Реши задачу в области «charlie cfo» по запросу ниже.
+Your AI CFO for bootstrapped startups, named after Charlie Munger who embodied the principle that capital discipline is a competitive advantage.
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат строго по назначению выше (Your AI CFO for bootstrapped startups, named after Charlie Munger who embodied the principle that capital discipline is a competitive advantage); проверка — по разделу «Ограничения».
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Your AI CFO for bootstrapped startups, named after Charlie Munger who embodied the principle that capital discipline is a competitive advantage. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

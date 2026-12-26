@@ -1,6 +1,10 @@
 ---
-name: qdrant-sliding-time-window
+name: sliding-time-window
 description: "Guides sliding time window scaling in Qdrant. Use when someone asks 'only recent data matters', 'how to expire old vectors', 'time-based data rotation', 'delete old data efficiently', 'social media feed search', 'news search', 'log search with retention', or 'how to keep only last N months of data'."
+version: 1.0.0
+tags: [sliding, time, window, ai-skill]
+trigger: sliding-time-window, sliding, time, window
+tools: []
 ---
 
 # Scaling with a Sliding Time Window
@@ -66,3 +70,36 @@ Use when: recent data needs fast in-RAM search, older data should remain searcha
 - Do not use collection rotation when shard rotation would suffice (unnecessary fan-out complexity)
 - Do not drop a shard key or collection before verifying its period is fully outside the retention window
 - Do not skip pre-creating the next period's shard key or collection (write failures during rotation are hard to recover)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй sliding-time-window.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй sliding-time-window.
+Реши задачу в области «sliding time window» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

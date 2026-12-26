@@ -88,28 +88,39 @@ Purpose: Utilizing VLM  skills to conduct a multi-dimensional visual decompositi
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
-Используй gift-evaluator.
-[Опиши задачу и входные данные здесь.]
+python3 html_tools.py generate_gift_card \
+        --product_name "EXTRACTED_NAME" \
+        --price "ESTIMATED_PRICE" \
+        --evaluation "YOUR_LONG_AND_SPICY_CRITIQUE" \
+        --thank_you_json '[{"style":"...","content":"..."}]' \
+        --return_gift_json '[{"target":"...","item":"...","reason":"..."}]' \
+        --vibe_code "luxury|standard|budget" \
+        --image_url "IMAGE_FILE_PATH" \
+        --output_path "TARGET_FILE_PATH"
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
-Используй gift-evaluator.
-Реши задачу в области «gift evaluator» по запросу ниже.
+python3 html_tools.py generate_gift_card \
+        --product_name "EXTRACTED_NAME" \
+        --price "ESTIMATED_PRICE" \
+        --evaluation "YOUR_LONG_AND_SPICY_CRITIQUE" \
+        --thank_you_json '[{"style":"...","content":"..."}]' \
+        --return_gift_json '[{"target":"...","item":"...","reason":"..."}]' \
+        --vibe_code "luxury|standard|budget" \
+        --image_url "IMAGE_FILE_PATH" \
+        --output_path "TARGET_FILE_PATH"
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат по назначению навыка (The PRIMARY tool for Spring Festival gift analysis and social interaction generation). Ключевые разделы тела: Agent Thinking Strategy; Tool Usage Guidelines; Operational Rules.
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: The PRIMARY tool for Spring Festival gift analysis and social interaction generation. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

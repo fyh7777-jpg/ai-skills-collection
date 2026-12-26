@@ -25,28 +25,25 @@ Central skill for the personal AI system.
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
 Используй ai-ecosystem.
-[Опиши задачу и входные данные здесь.]
+Overview and orchestration of the personal AI ecosystem (skills collection, agents, local Hermes, EKOS, project-specific skills).
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
 Используй ai-ecosystem.
-Реши задачу в области «ai ecosystem» по запросу ниже.
+Overview and orchestration of the personal AI ecosystem (skills collection, agents, local Hermes, EKOS, project-specific skills).
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат строго по назначению выше (Overview and orchestration of the personal AI ecosystem (skills collection, agents, local Hermes, EKOS, project-specific skills)); проверка — по разделу «Ограничения».
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Overview and orchestration of the personal AI ecosystem (skills collection, agents, local Hermes, EKOS, project-specific skills). Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

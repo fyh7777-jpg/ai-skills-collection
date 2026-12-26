@@ -1,10 +1,14 @@
 ---
-name: qdrant-search-strategies
+name: search-strategies
 description: "Guides Qdrant search strategy selection. Use when someone asks 'should I use hybrid search?', 'how to rerank?', 'results are not relevant', 'I don't get needed results from my dataset but they're there', 'retrieval quality is not good enough', 'results too similar', 'need diversity', 'MMR', 'relevance feedback', 'recommendation API', 'discovery API', or 'missing keyword matches'"
 allowed-tools:
   - Read
   - Grep
   - Glob
+version: 1.0.0
+tags: [search, strategies, ai-skill]
+trigger: search-strategies, search, strategies
+tools: []
 ---
 
 # How to Improve Search Results with Advanced Strategies
@@ -66,3 +70,36 @@ Check how to set up in [Score Boosting docs](https://search.qdrant.tech/md/docum
 
 - Use hybrid search before verifying pure vector search quality (adds complexity, may mask model issues)
 - Skip evaluation when adding relevance feedback — score the end-to-end pipeline to confirm it actually helps [Pipeline Output Quality](https://search.qdrant.tech/md/documentation/improve-search/pipeline-output-quality/)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй search-strategies.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй search-strategies.
+Реши задачу в области «search strategies» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

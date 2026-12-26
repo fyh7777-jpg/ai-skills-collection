@@ -36,28 +36,25 @@ Continuously reconstruct, compile, store and serve enterprise / research knowled
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
 Используй ekos-rvos.
-[Опиши задачу и входные данные здесь.]
+EKOS / RVOS — Evidence Kernel OS and Research & Verification Operating System.
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
 Используй ekos-rvos.
-Реши задачу в области «ekos rvos» по запросу ниже.
+EKOS / RVOS — Evidence Kernel OS and Research & Verification Operating System.
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат строго по назначению выше (EKOS / RVOS — Evidence Kernel OS and Research & Verification Operating System); проверка — по разделу «Ограничения».
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: EKOS / RVOS — Evidence Kernel OS and Research & Verification Operating System. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

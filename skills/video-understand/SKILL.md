@@ -921,16 +921,17 @@ export default async function handler(req, res) {
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
-Используй video-understand.
-[Опиши задачу и входные данные здесь.]
+# Analyze a video from URL
+z-ai vision --prompt "Summarize what happens in this video" --image "https://example.com/video.mp4"
+
+# Note: Use --image flag for video URLs as well
+z-ai vision -p "Describe the key events" -i "https://example.com/presentation.mp4"
 ```
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Implement specialized video understanding capabilities using the z-ai-web-dev-sdk. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

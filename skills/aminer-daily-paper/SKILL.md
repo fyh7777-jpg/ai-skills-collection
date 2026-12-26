@@ -80,28 +80,31 @@ Markdown.
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
 Используй aminer-daily-paper.
-[Опиши задачу и входные данные здесь.]
+Get personalized academic paper recommendations.
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
-Используй aminer-daily-paper.
-Реши задачу в области «aminer daily paper» по запросу ниже.
+python3 "{baseDir}/scripts/recommend.py" \
+  [--topic "multimodal agents"] \
+  [--topic "tool-use"] \
+  [--author-name "Jie Tang"] \
+  [--author-org "Tsinghua University"] \
+  [--aminer-author-id "696259801cb939bc391d3a37"] \
+  [--size 5] \
+  [--language-sort zh]
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат по назначению навыка (Get personalized academic paper recommendations). Ключевые разделы тела: When to activate; Input parsing (done by the model); Call strategy; Execution; Output handling.
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Get personalized academic paper recommendations. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

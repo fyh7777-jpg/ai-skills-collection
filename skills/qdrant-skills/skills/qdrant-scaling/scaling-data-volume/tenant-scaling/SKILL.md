@@ -1,6 +1,10 @@
 ---
-name: qdrant-tenant-scaling
+name: tenant-scaling
 description: "Guides Qdrant multi-tenant scaling. Use when someone asks 'how to scale tenants', 'one collection per tenant?', 'tenant isolation', 'dedicated shards', or reports tenant performance issues. Also use when multi-tenant workloads outgrow shared infrastructure."
+version: 1.0.0
+tags: [tenant, scaling, ai-skill]
+trigger: tenant-scaling, tenant, scaling
+tools: []
 ---
 
 # What to Do When Scaling Multi-Tenant Qdrant
@@ -42,3 +46,36 @@ Use when: legal/compliance requirements demand per-tenant encryption or strict i
 - Do not create one collection per tenant without compliance justification (does not scale past hundreds)
 - Do not skip `is_tenant=true` on the tenant index (kills sequential read performance)
 - Do not build global HNSW for multi-tenant collections (wasteful, use `payload_m` instead)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй tenant-scaling.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй tenant-scaling.
+Реши задачу в области «tenant scaling» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

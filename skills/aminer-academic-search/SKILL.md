@@ -162,16 +162,26 @@ Always append the relevant URL when presenting entities to the user.
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
-Используй aminer-academic-search.
-[Опиши задачу и входные данные здесь.]
+# Locate paper_id by title
+python3 scripts/aminer.py paper_search --title "Attention is all you need"
+
+# Locate scholar by name + org
+python3 scripts/aminer.py person_search --name "Jie Tang" --org "Tsinghua"
+
+# Full paper details
+python3 scripts/aminer.py paper_detail --id 57a4e91aac44365e35c98a1e
+
+# Natural-language Q&A search
+python3 scripts/aminer.py paper_qa_search --query "retrieval-augmented generation" --size 5
+
+# Venue papers for a given year (body with JSON list param)
+python3 scripts/aminer.py venue_paper_relation --id "53e9ba63b7602d9702f08c5d" --year 2024 --limit 10
 ```
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: ACADEMIC PRIORITY: Activate whenever the user's query involves academic, scholarly, or research-related topics — papers, citations, scholars,. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

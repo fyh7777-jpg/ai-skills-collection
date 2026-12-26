@@ -29,28 +29,25 @@ tools: []
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
 Используй hermes-local-agent.
-[Опиши задачу и входные данные здесь.]
+Local AI agent setup (Hermes), maximum amnesia / privacy modes, PC configuration for isolated neural net and site access.
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
 Используй hermes-local-agent.
-Реши задачу в области «hermes local agent» по запросу ниже.
+Local AI agent setup (Hermes), maximum amnesia / privacy modes, PC configuration for isolated neural net and site access.
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат строго по назначению выше (Local AI agent setup (Hermes), maximum amnesia / privacy modes, PC configuration for isolated neural net and site access); проверка — по разделу «Ограничения».
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Local AI agent setup (Hermes), maximum amnesia / privacy modes, PC configuration for isolated neural net and site access. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

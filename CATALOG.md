@@ -172,7 +172,7 @@
 - `mcp-servers` (bundle) — Bundle index: 0 nested skills (). Use when the user needs one of these skills or mentions mcp servers: open exactly one nested… → `skills/mcp-servers/SKILL.md`
 - `mem0` (bundle, вложенных: 9) — Bundle index: 9 nested skills (mem0-mcp, mem0, memory-dream, memory-triage, mem0-cli, mem0-integrate…). Use when the user… → `skills/mem0/SKILL.md`
 
-## Длинные тела (≥500 строк, 22)
+## Длинные тела (≥500 строк, 17)
 
 Спека agentskills.io рекомендует <500 строк: кандидаты на вынос справочных разделов в `references/`.
 
@@ -180,24 +180,19 @@
 - `web-reader` — 1168 строк → `skills/web-reader/SKILL.md`
 - `video-generation` — 1110 строк → `skills/video-generation/SKILL.md`
 - `pdf` — 953 строк → `skills/pdf/SKILL.md`
-- `video-understand` — 942 строк → `skills/video-understand/SKILL.md`
+- `video-understand` — 943 строк → `skills/video-understand/SKILL.md`
 - `web-search` — 940 строк → `skills/web-search/SKILL.md`
-- `market-research-reports` — 936 строк → `skills/market-research-reports/SKILL.md`
-- `image-edit` — 922 строк → `skills/image-edit/SKILL.md`
+- `market-research-reports` — 934 строк → `skills/market-research-reports/SKILL.md`
+- `image-edit` — 929 строк → `skills/image-edit/SKILL.md`
 - `llm` — 884 строк → `skills/llm/SKILL.md`
-- `image-understand` — 881 строк → `skills/image-understand/SKILL.md`
-- `postiz-agent` — 823 строк → `skills/postiz-agent/SKILL.md`
-- `tts` — 762 строк → `skills/tts/SKILL.md`
-- `marketing-mode` — 731 строк → `skills/marketing-mode/SKILL.md`
-- `nanobanana-ppt` — 720 строк → `skills/nanobanana-ppt/SKILL.md`
-- `email-marketing-bible` — 713 строк → `skills/email-marketing-bible/SKILL.md`
-- `linear-skill` — 703 строк → `skills/linear-skill/SKILL.md`
-- `seo-content-writer` — 686 строк → `skills/seo-content-writer/SKILL.md`
-- `vlm` — 616 строк → `skills/vlm/SKILL.md`
-- `image-generation` — 611 строк → `skills/image-generation/SKILL.md`
-- `asr` — 608 строк → `skills/asr/SKILL.md`
+- `image-understand` — 882 строк → `skills/image-understand/SKILL.md`
+- `marketing-mode` — 728 строк → `skills/marketing-mode/SKILL.md`
+- `nanobanana-ppt` — 719 строк → `skills/nanobanana-ppt/SKILL.md`
+- `email-marketing-bible` — 711 строк → `skills/email-marketing-bible/SKILL.md`
+- `linear-skill` — 706 строк → `skills/linear-skill/SKILL.md`
+- `seo-content-writer` — 684 строк → `skills/seo-content-writer/SKILL.md`
 - `humanizer` — 584 строк → `skills/humanizer/SKILL.md`
-- `storyboard-manager` — 559 строк → `skills/storyboard-manager/SKILL.md`
+- `postiz-agent` — 524 строк → `skills/postiz-agent/SKILL.md`
 
 ## Перегенерация
 

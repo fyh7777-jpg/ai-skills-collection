@@ -23,28 +23,25 @@ See references/recipes.md for detailed recipes.
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
 Используй imagemagick.
-[Опиши задачу и входные данные здесь.]
+ImageMagick CLI for image conversion, resize, crop, composite, color adjustment, batch processing, and format conversion.
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
 Используй imagemagick.
-Реши задачу в области «imagemagick» по запросу ниже.
+ImageMagick CLI for image conversion, resize, crop, composite, color adjustment, batch processing, and format conversion.
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат строго по назначению выше (ImageMagick CLI for image conversion, resize, crop, composite, color adjustment, batch processing, and format conversion); проверка — по разделу «Ограничения».
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: ImageMagick CLI for image conversion, resize, crop, composite, color adjustment, batch processing, and format conversion. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

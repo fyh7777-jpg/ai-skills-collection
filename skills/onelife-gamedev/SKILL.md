@@ -43,28 +43,25 @@ tools: []
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
 Используй onelife-gamedev.
-[Опиши задачу и входные данные здесь.]
+Development skill for OneLife — tactical card/cube board game + HTML5 digital client (hexagonal map, 2v2/team/FFA modes).
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
 Используй onelife-gamedev.
-Реши задачу в области «onelife gamedev» по запросу ниже.
+Development skill for OneLife — tactical card/cube board game + HTML5 digital client (hexagonal map, 2v2/team/FFA modes).
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат строго по назначению выше (Development skill for OneLife — tactical card/cube board game + HTML5 digital client (hexagonal map, 2v2/team/FFA modes)); проверка — по разделу «Ограничения».
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Development skill for OneLife — tactical card/cube board game + HTML5 digital client (hexagonal map, 2v2/team/FFA modes). Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

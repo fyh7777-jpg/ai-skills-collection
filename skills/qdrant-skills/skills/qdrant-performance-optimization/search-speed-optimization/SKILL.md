@@ -1,6 +1,10 @@
 ---
-name: qdrant-search-speed-optimization
+name: search-speed-optimization
 description: "Diagnoses and fixes slow Qdrant search. Use when someone reports 'search is slow', 'high latency', 'queries take too long', 'low QPS', 'throughput too low', 'filtered search is slow', or 'search was fast but now it's slow'. Also use when search performance degrades after config changes or data growth."
+version: 1.0.0
+tags: [search, speed, optimization, ai-skill]
+trigger: search-speed-optimization, search, speed, optimization
+tools: []
 ---
 
 # Diagnose a problem
@@ -75,3 +79,36 @@ Learn more [here](https://search.qdrant.tech/md/documentation/search/low-latency
 - Increase segment count for throughput (opposite: fewer = better)
 - Create payload indexes on every field (wastes memory)
 - Blame Qdrant before checking optimizer status
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй search-speed-optimization.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй search-speed-optimization.
+Реши задачу в области «search speed optimization» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

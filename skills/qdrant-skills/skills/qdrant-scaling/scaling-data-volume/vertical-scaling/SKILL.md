@@ -1,6 +1,10 @@
 ---
-name: qdrant-vertical-scaling
+name: vertical-scaling
 description: "Guides Qdrant vertical scaling decisions. Use when someone asks 'how to scale up a node', 'need more RAM', 'upgrade node size', 'vertical scaling', 'resize cluster', 'scale up vs scale out', or when memory/CPU is insufficient on current nodes. Also use when someone wants to avoid the complexity of horizontal scaling."
+version: 1.0.0
+tags: [vertical, scaling, ai-skill]
+trigger: vertical-scaling, vertical, scaling
+tools: []
 ---
 
 # What to Do When Qdrant Needs to Scale Vertically
@@ -67,3 +71,36 @@ When you hit these limits, see [Horizontal Scaling](../horizontal-scaling/SKILL.
 - Do not skip replication before resizing in Cloud (rolling restart without replicas = downtime)
 - Do not jump to horizontal scaling before exhausting vertical options (adds permanent operational complexity)
 - Do not assume more CPU always helps (IOPS-bound workloads won't improve with more cores)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй vertical-scaling.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй vertical-scaling.
+Реши задачу в области «vertical scaling» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

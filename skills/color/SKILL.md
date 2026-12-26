@@ -20,28 +20,25 @@ Use for WCAG contrast, accessible color systems, and brand palette work.
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
 Используй color.
-[Опиши задачу и входные данные здесь.]
+Color science, palette generation, contrast checking (WCAG), color vision deficiency simulation, and image color audit.
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
 Используй color.
-Реши задачу в области «color» по запросу ниже.
+Color science, palette generation, contrast checking (WCAG), color vision deficiency simulation, and image color audit.
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат строго по назначению выше (Color science, palette generation, contrast checking (WCAG), color vision deficiency simulation, and image color audit); проверка — по разделу «Ограничения».
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Color science, palette generation, contrast checking (WCAG), color vision deficiency simulation, and image color audit. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

@@ -337,6 +337,23 @@ def make_wrapper(name, dir_path):
 
 def main(argv):
     dry = "--dry-run" in argv
+    if "--nested" in argv:  # пилот: доработка вложенных навыков одного бандла
+        bundle = argv[argv.index("--nested") + 1]
+        changed = []
+        for root, dirs, files in os.walk(bundle):
+            dirs.sort()
+            if "SKILL.md" not in files or os.path.abspath(root) == os.path.abspath(bundle):
+                continue
+            md_path = os.path.join(root, "SKILL.md")
+            text = open(md_path, encoding="utf-8", errors="replace").read()
+            new_text, changes = fix_leaf(os.path.basename(root), text, root)
+            if new_text != text:
+                print(f"FIX-NESTED {md_path}: {'; '.join(changes) if changes else 'обновлён'}")
+                changed.append(md_path)
+                if not dry:
+                    open(md_path, "w", encoding="utf-8").write(new_text)
+        print(f"{'dry-run: ' if dry else ''}nested в {bundle}: изменено {len(changed)}")
+        return 0
     args = [a for a in argv[1:] if not a.startswith("--")]
     skills_dir = args[0] if args else "skills"
     root = os.path.dirname(os.path.abspath(skills_dir))

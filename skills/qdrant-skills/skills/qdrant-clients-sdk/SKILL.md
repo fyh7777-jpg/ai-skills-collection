@@ -1,11 +1,18 @@
 ---
 name: qdrant-clients-sdk
-description: "Qdrant provides client SDKs for various programming languages, allowing easy integration with Qdrant deployments."
+description: >
+  Qdrant provides client SDKs for various programming languages, allowing easy
+  integration with Qdrant deployments. Use when the user asks for qdrant
+  clients sdk or mentions qdrant, clients, sdk.
 allowed-tools:
   - Read
   - Grep
   - Glob
   - Bash
+version: 1.0.0
+tags: [qdrant, clients, sdk, ai-skill]
+trigger: qdrant-clients-sdk, qdrant, clients, sdk
+tools: []
 ---
 
 # Qdrant Clients SDK
@@ -72,3 +79,36 @@ client.upload_points(
 ```
 
 Default response format is markdown, if snippet output is required in JSON format, you can add `&format=json` to the query string.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй qdrant-clients-sdk.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй qdrant-clients-sdk.
+Реши задачу в области «qdrant clients sdk» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

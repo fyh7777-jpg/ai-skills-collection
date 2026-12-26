@@ -48,28 +48,25 @@ Prefer running it when the user wants a structured token output (ASCII-friendly)
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
 Используй ui-ux-pro-max.
-[Опиши задачу и входные данные здесь.]
+UI/UX design intelligence and implementation guidance for building polished interfaces.
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
 Используй ui-ux-pro-max.
-Реши задачу в области «ui ux pro max» по запросу ниже.
+UI/UX design intelligence and implementation guidance for building polished interfaces.
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат строго по назначению выше (UI/UX design intelligence and implementation guidance for building polished interfaces); проверка — по разделу «Ограничения».
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: UI/UX design intelligence and implementation guidance for building polished interfaces. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

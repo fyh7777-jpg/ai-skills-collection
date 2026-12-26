@@ -681,16 +681,19 @@ npm run ops -- project-status "My Project" completed
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
-Используй linear-skill.
-[Опиши задачу и входные данные здесь.]
+# Option A: Add to shell profile (~/.zshrc or ~/.bashrc)
+export LINEAR_API_KEY="lin_api_your_key_here"
+
+# Option B: Add to Claude Code environment
+echo 'LINEAR_API_KEY=lin_api_your_key_here' >> ~/.claude/.env
+
+# Then reload your shell or restart Claude Code
 ```
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Managing Linear issues, projects, and teams. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

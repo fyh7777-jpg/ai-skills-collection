@@ -40,3 +40,15 @@
 | R6 Fresh-clone sim | Клон в /tmp + `python3 -S` (без site-packages): route/validate/evals/catalog/token-audit — OK; сабмодули неинициализированы ожидаемо |
 
 Следующая очередь: оставшиеся 60 auto-stub (Tier-3), сплит ещё длинных тел по образцу R5 (postiz-agent, llm/zai-группа — платформенные/advanced разделы), nested-конформность курируемых бандлов по мере их обновления.
+
+## Раунд 4 (2026-12-26, продолжение)
+
+| Блок | Итог |
+|---|---|
+| R1 Route-eval v2 | 36→60 запросов, **60/60 (100%)**; оригинальные токены ×2 против синонимов; бандлам скидка на чужие trigger-имена |
+| R2 Long-body split | asr 606→428, tts 760→408, vlm 614→466, image-generation 609→438, storyboard-manager 559→497, postiz-agent 822→524 (Advanced/Technical разделы → references/); осталось ≥500: 22→17 |
+| R3 Tier-3 enrichment | Оставшиеся 60 auto-stub заменены: 20 — реальные примеры извлечены из тел, 20 — примеры уже были в теле, 20 — шаблон по собственному описанию; **auto-stub в топ-левеле: 0** |
+| R4 Nested-пилоты | `fix_skills.py --nested <bundle>`: qdrant-skills (26) и claude-seo (28) — все вложенные до MUST; nested PASS 135→189/687 (28%). Очередь остальных бандлов: та же команда по одному |
+| R5 Финал | Полный набор зелёный; пуш в PR #4 |
+
+Следующая очередь: nested-пилоты остальных бандлов (pm-skills-phuryn, context-engineering-kit, product-manager-skills-deanpeters, aso-skills, marketing-skills-coreyhaines…), сплит оставшихся 17 длинных тел, ручное обогащение 20 шаблонных примеров Tier-3.

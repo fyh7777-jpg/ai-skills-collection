@@ -250,3 +250,10 @@ Date: 2026-12-16
 - docs/submodules.md: структуры spec-kit/agency-agents сверены по GitHub API на пинах 6322a4d/783f6a7.
 - Long-body: skill-creator(-anthropic) — платформенные разделы в references/platform-instructions.md (473/462 строк); CATALOG.md получил секцию 22 оставшихся длинных тел. Ошибка первого прохода (уехал Description Optimization) найдена аудитом и возвращена в тела.
 - Fresh-clone симуляция: клон в /tmp, python3 -S без зависимостей — все скрипты зелёные.
+
+## 2026-12-26 (раунд 4)
+
+- Route-evals 36→60: 100%. Скоринг: оригинальные токены ×2 vs синонимы; бандлам снижены веса trigger/desc (чужие вложенные имена).
+- Long-body сплиты: asr/tts/vlm/image-generation (Advanced Use Cases → references/), tts также Integration Examples и хвост; storyboard-manager (Common Requests + Resources → references/); postiz-agent (Technical Concepts и весь справочный хвост → references/technical-reference.md, 822→524; пример восстановлен в теле). Длинных тел ≥500: 24→17.
+- Tier-3: последние 60 auto-stub в топ-левеле заменены извлечением из собственных тел (20 реальных code-block примеров, 20 примеров уже были в теле, 20 шаблонных по описанию навыка). Auto-stub в skills/*/SKILL.md: 0.
+- Nested-пилоты: новый режим fix_skills --nested; применён к qdrant-skills (26) и claude-seo (28) — вложенные до MUST, идемпотентно. Nested PASS: 135→189/687 (28%). Остальные бандлы — той же командой по одному (очередь в ROADMAP).

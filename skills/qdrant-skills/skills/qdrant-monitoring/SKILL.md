@@ -5,6 +5,10 @@ allowed-tools:
   - Read
   - Grep
   - Glob
+version: 1.0.0
+tags: [qdrant, monitoring, ai-skill]
+trigger: qdrant-monitoring, qdrant, monitoring
+tools: []
 ---
 
 # Qdrant Monitoring
@@ -22,3 +26,36 @@ Prometheus scraping, health probes, Hybrid Cloud specifics, alerting, and log ce
 ## Debugging with Metrics
 
 Optimizer stuck, memory growth, slow requests. Using metrics to diagnose active production issues. [Debugging with Metrics](debugging/SKILL.md)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй qdrant-monitoring.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй qdrant-monitoring.
+Реши задачу в области «qdrant monitoring» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

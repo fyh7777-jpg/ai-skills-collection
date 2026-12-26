@@ -665,16 +665,14 @@ Write an ultimate guide about [topic] (3,000+ words) targeting [keyword]
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
 Используй seo-content-writer.
-[Опиши задачу и входные данные здесь.]
+Use when the user asks to "write SEO content", "create a blog post", "write an article", "content writing", "draft optimized content", "write me an.
 ```
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Use when the user asks to "write SEO content", "create a blog post", "write an article", "content writing", "draft optimized content", "write me an. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

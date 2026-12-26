@@ -1,10 +1,14 @@
 ---
-name: qdrant-scaling-data-volume
+name: scaling-data-volume
 description: "Guides Qdrant data volume scaling decisions. Use when someone asks 'data doesn't fit on one node', 'too much data', 'need more storage', 'vertical or horizontal scaling', 'tenant scaling', 'time window rotation', or 'data growth exceeds capacity'."
 allowed-tools:
   - Read
   - Grep
   - Glob
+version: 1.0.0
+tags: [scaling, data, volume, ai-skill]
+trigger: scaling-data-volume, scaling, data, volume
+tools: []
 ---
 
 # Scaling Data Volume
@@ -47,3 +51,36 @@ Learn more [Vertical Scaling](vertical-scaling/SKILL.md)
 When a single node can't hold the data even with quantization and mmap, distribute data across multiple nodes via sharding.
 
 Learn more [Horizontal Scaling](horizontal-scaling/SKILL.md)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй scaling-data-volume.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй scaling-data-volume.
+Реши задачу в области «scaling data volume» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

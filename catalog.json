@@ -9,7 +9,7 @@
     "leaf": 87,
     "bundle": 47,
     "submodule": 2,
-    "long_body": 22
+    "long_body": 17
   },
   "classified": 136,
   "categories": {
@@ -103,7 +103,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 357,
+      "lines": 358,
       "upstream": null,
       "init_command": null
     },
@@ -139,7 +139,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 57,
+      "lines": 54,
       "upstream": null,
       "init_command": null
     },
@@ -176,7 +176,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 199,
+      "lines": 202,
       "upstream": null,
       "init_command": null
     },
@@ -213,7 +213,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 183,
+      "lines": 193,
       "upstream": null,
       "init_command": null
     },
@@ -232,7 +232,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 114,
+      "lines": 117,
       "upstream": null,
       "init_command": null
     },
@@ -251,7 +251,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 397,
+      "lines": 398,
       "upstream": null,
       "init_command": null
     },
@@ -287,7 +287,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 285,
+      "lines": 282,
       "upstream": null,
       "init_command": null
     },
@@ -306,7 +306,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 154,
+      "lines": 152,
       "upstream": null,
       "init_command": null
     },
@@ -341,7 +341,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 608,
+      "lines": 428,
       "upstream": null,
       "init_command": null
     },
@@ -360,7 +360,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 357,
+      "lines": 364,
       "upstream": null,
       "init_command": null
     },
@@ -396,7 +396,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 215,
+      "lines": 213,
       "upstream": null,
       "init_command": null
     },
@@ -414,7 +414,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 184,
+      "lines": 185,
       "upstream": null,
       "init_command": null
     },
@@ -450,7 +450,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 200,
+      "lines": 197,
       "upstream": null,
       "init_command": null
     },
@@ -574,7 +574,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 159,
+      "lines": 156,
       "upstream": null,
       "init_command": null
     },
@@ -591,7 +591,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 52,
+      "lines": 49,
       "upstream": null,
       "init_command": null
     },
@@ -609,7 +609,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 206,
+      "lines": 204,
       "upstream": null,
       "init_command": null
     },
@@ -626,7 +626,7 @@
         "ai-skill"
       ],
       "nested_count": 1,
-      "lines": 51,
+      "lines": 49,
       "upstream": null,
       "init_command": null
     },
@@ -662,7 +662,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 412,
+      "lines": 435,
       "upstream": null,
       "init_command": null
     },
@@ -732,7 +732,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 130,
+      "lines": 151,
       "upstream": null,
       "init_command": null
     },
@@ -750,7 +750,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 68,
+      "lines": 65,
       "upstream": null,
       "init_command": null
     },
@@ -769,7 +769,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 713,
+      "lines": 711,
       "upstream": null,
       "init_command": null
     },
@@ -786,7 +786,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 56,
+      "lines": 53,
       "upstream": null,
       "init_command": null
     },
@@ -857,7 +857,7 @@
         "ai-skill"
       ],
       "nested_count": 1,
-      "lines": 361,
+      "lines": 358,
       "upstream": null,
       "init_command": null
     },
@@ -894,7 +894,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 409,
+      "lines": 406,
       "upstream": null,
       "init_command": null
     },
@@ -912,7 +912,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 120,
+      "lines": 131,
       "upstream": null,
       "init_command": null
     },
@@ -969,7 +969,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 75,
+      "lines": 78,
       "upstream": null,
       "init_command": null
     },
@@ -1005,7 +1005,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 61,
+      "lines": 58,
       "upstream": null,
       "init_command": null
     },
@@ -1023,7 +1023,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 336,
+      "lines": 349,
       "upstream": null,
       "init_command": null
     },
@@ -1058,7 +1058,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 922,
+      "lines": 929,
       "upstream": null,
       "init_command": null
     },
@@ -1077,7 +1077,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 52,
+      "lines": 49,
       "upstream": null,
       "init_command": null
     },
@@ -1095,7 +1095,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 611,
+      "lines": 438,
       "upstream": null,
       "init_command": null
     },
@@ -1113,7 +1113,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 881,
+      "lines": 882,
       "upstream": null,
       "init_command": null
     },
@@ -1130,7 +1130,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 55,
+      "lines": 52,
       "upstream": null,
       "init_command": null
     },
@@ -1148,7 +1148,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 80,
+      "lines": 78,
       "upstream": null,
       "init_command": null
     },
@@ -1239,7 +1239,7 @@
         "workflow"
       ],
       "nested_count": 0,
-      "lines": 703,
+      "lines": 706,
       "upstream": null,
       "init_command": null
     },
@@ -1275,7 +1275,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 936,
+      "lines": 934,
       "upstream": null,
       "init_command": null
     },
@@ -1293,7 +1293,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 731,
+      "lines": 728,
       "upstream": null,
       "init_command": null
     },
@@ -1381,7 +1381,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 56,
+      "lines": 53,
       "upstream": null,
       "init_command": null
     },
@@ -1399,7 +1399,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 104,
+      "lines": 101,
       "upstream": null,
       "init_command": null
     },
@@ -1418,7 +1418,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 108,
+      "lines": 106,
       "upstream": null,
       "init_command": null
     },
@@ -1436,7 +1436,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 720,
+      "lines": 719,
       "upstream": null,
       "init_command": null
     },
@@ -1454,7 +1454,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 309,
+      "lines": 332,
       "upstream": null,
       "init_command": null
     },
@@ -1508,7 +1508,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 75,
+      "lines": 72,
       "upstream": null,
       "init_command": null
     },
@@ -1633,7 +1633,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 369,
+      "lines": 366,
       "upstream": null,
       "init_command": null
     },
@@ -1669,7 +1669,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 244,
+      "lines": 247,
       "upstream": null,
       "init_command": null
     },
@@ -1687,7 +1687,7 @@
         "ai-skill"
       ],
       "nested_count": 1,
-      "lines": 823,
+      "lines": 524,
       "upstream": null,
       "init_command": null
     },
@@ -1721,7 +1721,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 49,
+      "lines": 46,
       "upstream": null,
       "init_command": null
     },
@@ -1775,7 +1775,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 341,
+      "lines": 347,
       "upstream": null,
       "init_command": null
     },
@@ -1793,7 +1793,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 419,
+      "lines": 420,
       "upstream": null,
       "init_command": null
     },
@@ -1866,7 +1866,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 686,
+      "lines": 684,
       "upstream": null,
       "init_command": null
     },
@@ -1922,7 +1922,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 108,
+      "lines": 111,
       "upstream": null,
       "init_command": null
     },
@@ -1940,7 +1940,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 90,
+      "lines": 91,
       "upstream": null,
       "init_command": null
     },
@@ -1958,7 +1958,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 166,
+      "lines": 168,
       "upstream": null,
       "init_command": null
     },
@@ -1993,7 +1993,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 193,
+      "lines": 202,
       "upstream": null,
       "init_command": null
     },
@@ -2011,7 +2011,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 559,
+      "lines": 494,
       "upstream": null,
       "init_command": null
     },
@@ -2063,7 +2063,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 48,
+      "lines": 45,
       "upstream": null,
       "init_command": null
     },
@@ -2099,7 +2099,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 372,
+      "lines": 369,
       "upstream": null,
       "init_command": null
     },
@@ -2116,7 +2116,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 762,
+      "lines": 408,
       "upstream": null,
       "init_command": null
     },
@@ -2188,7 +2188,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 83,
+      "lines": 80,
       "upstream": null,
       "init_command": null
     },
@@ -2276,7 +2276,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 942,
+      "lines": 943,
       "upstream": null,
       "init_command": null
     },
@@ -2295,7 +2295,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 356,
+      "lines": 362,
       "upstream": null,
       "init_command": null
     },
@@ -2312,7 +2312,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 616,
+      "lines": 466,
       "upstream": null,
       "init_command": null
     },
@@ -2367,7 +2367,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 184,
+      "lines": 193,
       "upstream": null,
       "init_command": null
     },
@@ -2491,7 +2491,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 413,
+      "lines": 410,
       "upstream": null,
       "init_command": null
     }

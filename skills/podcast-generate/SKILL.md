@@ -212,28 +212,31 @@ MIT
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
 Используй podcast-generate.
-[Опиши задачу и входные данные здесь.]
+Generate podcast episodes from user-provided content or by searching the web for specified topics.
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
-Используй podcast-generate.
-Реши задачу в области «podcast generate» по запросу ниже.
+# 根据主题搜索并生成播客
+npm run generate -- --topic="最新AI技术突破" --out_dir=out
+
+# 指定搜索主题和时长
+npm run generate -- --topic="量子计算应用场景" --out_dir=out --duration=8
+
+# 搜索并生成单人播客
+npm run generate -- --topic="气候变化影响" --out_dir=out --mode=single-male
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат по назначению навыка (Generate podcast episodes from user-provided content or by searching the web for specified topics). Ключевые разделы тела: 能力说明; 文件与职责说明; 输入与输出约定; 运行方式; 使用示例.
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Generate podcast episodes from user-provided content or by searching the web for specified topics. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

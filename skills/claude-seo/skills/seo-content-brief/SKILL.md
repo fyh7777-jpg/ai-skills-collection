@@ -15,6 +15,10 @@ metadata:
   original_author: puneetindersingh
   version: "1.0.0"
   category: seo
+version: 1.0.0
+tags: [seo, content, brief, ai-skill]
+trigger: seo-content-brief, seo, content, brief
+tools: []
 ---
 
 # SEO Content Brief Generator
@@ -245,3 +249,25 @@ If Ahrefs MCP tools are available, use `keywords-explorer-overview` for keyword 
 | Sitemap not found | Proceed without site structure context. Note that internal linking suggestions may be incomplete. |
 | Page type not specified | Auto-detect from the keyword intent and SERP format. State the detected type in the brief. |
 | Target word count not specified | Use competitor average as the baseline. Note this in the outline. |
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй seo-content-brief.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |

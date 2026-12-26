@@ -901,16 +901,23 @@ echo "Variations created successfully!"
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
-Используй image-edit.
-[Опиши задачу и входные данные здесь.]
+# Edit image with full options
+z-ai image-edit --prompt "Change the background to sunset colors" --image "./photo.png" --output "./edited.png"
+
+# Short form
+z-ai image-edit -p "Make it darker and moodier" -i "./original.jpg" -o "./moody.png"
+
+# Specify output size
+z-ai image-edit -p "Redesign in modern style" -i "./design.png" -o "./modern.png" -s 1344x768
+
+# Using remote image URL
+z-ai image-edit -p "Convert to landscape orientation" -i "https://example.com/photo.png" -o "./landscape.png" -s 1344x768
 ```
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Implement AI image editing and modification capabilities using the z-ai-web-dev-sdk. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

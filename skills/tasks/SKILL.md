@@ -16,28 +16,25 @@ Default time 09:00, user's timezone.
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
 Используй tasks.
-[Опиши задачу и входные данные здесь.]
+Use this skill when the user asks to create, modify, update, view, delete, pause, or resume scheduled tasks or reminders.
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
 Используй tasks.
-Реши задачу в области «tasks» по запросу ниже.
+Use this skill when the user asks to create, modify, update, view, delete, pause, or resume scheduled tasks or reminders.
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат строго по назначению выше (Use this skill when the user asks to create, modify, update, view, delete, pause, or resume scheduled tasks or reminders); проверка — по разделу «Ограничения».
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Use this skill when the user asks to create, modify, update, view, delete, pause, or resume scheduled tasks or reminders. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

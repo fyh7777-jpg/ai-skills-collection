@@ -1,6 +1,10 @@
 ---
-name: qdrant-horizontal-scaling
+name: horizontal-scaling
 description: "Diagnoses and guides Qdrant horizontal scaling decisions. Use when someone asks 'vertical or horizontal?', 'how many nodes?', 'how many shards?', 'how to add nodes', 'resharding', 'data doesn't fit', or 'need more capacity'. Also use when data growth outpaces current deployment."
+version: 1.0.0
+tags: [horizontal, scaling, ai-skill]
+trigger: horizontal-scaling, horizontal, scaling
+tools: []
 ---
 
 # What to Do When Qdrant Needs More Capacity
@@ -45,3 +49,36 @@ Better alternatives: over-provision shards initially, or spin up new cluster wit
 - Do not add nodes without rebalancing shards (use shard move API to redistribute)
 - Do not scale down RAM without load testing (cache eviction causes days-long latency incidents)
 - Do not hit the collection limit by using one collection per tenant (use payload partitioning)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй horizontal-scaling.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй horizontal-scaling.
+Реши задачу в области «horizontal scaling» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

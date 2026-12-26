@@ -8,13 +8,17 @@ description: >
   "SXO", "search experience", "page type mismatch", "SERP analysis", "user story",
   "persona scoring", "why isn't my page ranking", "intent mismatch", or "wireframe".
 user-invokable: true
-argument-hint: "<url> [keyword]"
+argument-hint: " [keyword]"
 license: MIT
 metadata:
   author: AgriciDaniel
   original_author: "Florian Schmitz (Pro Hub Challenge)"
   version: "1.9.9"
   category: seo
+version: 1.0.0
+tags: [seo, sxo, ai-skill]
+trigger: seo-sxo, seo, sxo
+tools: []
 ---
 
 # Search Experience Optimization (SXO)
@@ -252,3 +256,37 @@ Before delivering results, verify:
 - [ ] SXO score is clearly labeled as separate from SEO Health Score
 - [ ] Limitations section is present and honest
 - [ ] Cross-skill recommendations are included where relevant
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй seo-sxo.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй seo-sxo.
+Реши задачу в области «seo sxo» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |
