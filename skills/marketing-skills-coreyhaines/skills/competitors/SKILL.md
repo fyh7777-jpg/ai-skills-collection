@@ -3,6 +3,10 @@ name: competitors
 description: "When the user wants to create competitor comparison or alternative pages for SEO and sales enablement. Also use when the user mentions 'alternative page,' 'vs page,' 'competitor comparison,' 'comparison page,' '[Product] vs [Product],' '[Product] alternative,' 'competitive landing pages,' 'how do we compare to X,' 'battle card,' or 'competitor teardown.' Use this for any content that positions your product against competitors. Covers four formats: singular alternative, plural alternatives, you vs competitor, and competitor vs competitor. For sales-specific competitor docs, see sales-enablement."
 metadata:
   version: 2.0.0
+version: 1.0.0
+tags: [competitors, ai-skill]
+trigger: competitors
+tools: []
 ---
 
 # Competitor & Alternative Pages
@@ -254,3 +258,37 @@ Recommended pages to create with priority order based on search volume.
 - **seo-audit**: For optimizing competitor pages
 - **schema**: For FAQ and comparison schema
 - **sales-enablement**: For internal sales collateral, decks, and objection docs
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй competitors.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй competitors.
+Реши задачу в области «competitors» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |

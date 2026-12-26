@@ -1,6 +1,10 @@
 ---
 name: dummy-dataset
 description: "Generate realistic dummy datasets for testing with customizable columns, constraints, and output formats (CSV, JSON, SQL, Python script). Use when creating test data, building mock datasets, or generating sample data for development and demos."
+version: 1.0.0
+tags: [dummy, dataset, ai-skill]
+trigger: dummy-dataset, dummy, dataset
+tools: []
 ---
 # Dummy Dataset Generation
 
@@ -112,3 +116,24 @@ if __name__ == "__main__":
 **SQL:** INSERT statements, directly executable on relational databases
 
 **Python Script:** Executable generator for custom or large datasets
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй dummy-dataset.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

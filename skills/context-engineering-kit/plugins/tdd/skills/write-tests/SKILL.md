@@ -1,7 +1,16 @@
 ---
 name: write-tests
-description: Systematically add test coverage for all local code changes using specialized review and development agents. Add tests for uncommitted changes (including untracked files), or if everything is commited, then will cover latest commit.
+description: >
+  Systematically add test coverage for all local code changes using
+  specialized review and development agents. Add tests for uncommitted changes
+  (including untracked files), or if everything is commited, then will cover
+  latest commit. Use when the user asks for write tests or mentions write,
+  tests.
 argument-hint: what tests or modules to focus on
+version: 1.0.0
+tags: [write, tests, ai-skill]
+trigger: write-tests, write, tests
+tools: []
 ---
 
 # Cover Local Changes with Tests
@@ -212,3 +221,36 @@ Output:
 - PASS: All critical business logic is covered ✅
 - GAPS: List specific missing test cases that need to be added
 ```
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй write-tests.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй write-tests.
+Реши задачу в области «write tests» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

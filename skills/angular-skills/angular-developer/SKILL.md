@@ -1,10 +1,20 @@
 ---
 name: angular-developer
-description: Generates Angular code and provides architectural guidance. Trigger when creating projects, components, or services, or for best practices on reactivity (signals, linkedSignal, resource), forms, dependency injection, routing, SSR, accessibility (ARIA), animations, styling (component styles, Tailwind CSS), testing, or CLI tooling.
+description: >
+  Generates Angular code and provides architectural guidance. Trigger when
+  creating projects, components, or services, or for best practices on
+  reactivity (signals, linkedSignal, resource), forms, dependency injection,
+  routing, SSR, accessibility (ARIA), animations, styling (component styles,
+  Tailwind CSS), testing, or CLI tooling. Use when the user asks for angular
+  developer or mentions angular, developer.
 license: MIT
 metadata:
   author: Copyright 2026 Google LLC
   version: '1.0'
+version: 1.0.0
+tags: [angular, developer, ai-skill]
+trigger: angular-developer, angular, developer
+tools: []
 ---
 
 # Angular Developer Guidelines
@@ -128,3 +138,37 @@ When working with Angular tooling, consult the following references:
 - **Angular CLI**: Creating applications, generating code (components, routes, services), serving, and building. Read [cli.md](references/cli.md)
 - **Code Modernization**: Automatically refactoring to modern standards using migrations. Read [migrations.md](references/migrations.md)
 - **Angular MCP Server**: Available tools, configuration, and experimental features. Read [mcp.md](references/mcp.md)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй angular-developer.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй angular-developer.
+Реши задачу в области «angular developer» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |

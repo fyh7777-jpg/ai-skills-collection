@@ -13,6 +13,10 @@ scenarios:
   - "I want to run a structured positioning workshop with my product team — set up the facilitation protocol"
   - "Help me facilitate a discovery sprint kickoff with clear questions, options, and progress labels"
 estimated_time: "varies by workshop"
+version: 1.0.0
+tags: [workshop, facilitation, ai-skill]
+trigger: workshop-facilitation, workshop, facilitation
+tools: []
 ---
 
 ## Purpose
@@ -85,3 +89,24 @@ Provide the canonical facilitation pattern for interactive skills: one step at a
 ## References
 - Use as the source of truth for interactive facilitation behavior.
 - Apply alongside workshop skills in `skills/*-workshop/SKILL.md` and advisor-style interactive skills.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй workshop-facilitation.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

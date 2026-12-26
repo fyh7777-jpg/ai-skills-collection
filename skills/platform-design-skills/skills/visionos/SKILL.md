@@ -1,10 +1,14 @@
 ---
-name: visionos-design-guidelines
+name: visionos
 description: Apple Human Interface Guidelines for Apple Vision Pro. Use when building spatial computing apps, implementing eye/hand input, or designing immersive experiences. Triggers on tasks involving visionOS, RealityKit, spatial UI, or mixed reality.
 license: MIT
 metadata:
   author: platform-design-skills
   version: "1.0.0"
+version: 1.0.0
+tags: [visionos, ai-skill]
+trigger: visionos
+tools: []
 ---
 
 # visionOS Design Guidelines
@@ -373,3 +377,36 @@ These are common mistakes in visionOS design. Avoid them.
 | Sustained arm raising | Physical fatigue in minutes | Design for hands resting at sides |
 | Custom window chrome | Breaks platform consistency | Use system window controls |
 | Z-fighting layers | Visual flicker, unclear hierarchy | Use intentional depth offsets |
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй visionos.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй visionos.
+Реши задачу в области «visionos» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

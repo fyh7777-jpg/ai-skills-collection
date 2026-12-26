@@ -4,6 +4,10 @@ description: Calculate TAM, SAM, and SOM with explicit assumptions, methods, and
 intent: >-
   Guide product managers through calculating Total Addressable Market (TAM), Serviceable Available Market (SAM), and Serviceable Obtainable Market (SOM) for a product idea by asking adaptive, contextually relevant questions. Use this to build defensible market size estimates backed by real-world citations, economic projections, and population data—essential for pitching to investors, securing budget, or validating product-market fit.
 type: interactive
+version: 1.0.0
+tags: [tam, sam, som, ai-skill]
+trigger: tam-sam-som-calculator, tam, sam, som, calculator
+tools: []
 ---
 
 
@@ -390,3 +394,25 @@ Mini example excerpt:
 **Suggested filename:** `tam-sam-som-calculator.md`
 **Suggested placement:** `/skills/interactive/`
 **Dependencies:** None (standalone interactive skill)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй tam-sam-som-calculator.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |

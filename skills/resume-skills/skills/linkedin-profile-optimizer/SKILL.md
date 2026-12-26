@@ -1,6 +1,13 @@
 ---
-name: LinkedIn Profile Optimizer
-description: Optimize LinkedIn profile for searchability, recruiter visibility, and engagement
+name: linkedin-profile-optimizer
+description: >
+  Optimize LinkedIn profile for searchability, recruiter visibility, and
+  engagement. Use when the user asks for linkedin profile optimizer or
+  mentions linkedin, profile, optimizer.
+version: 1.0.0
+tags: [linkedin, profile, optimizer, ai-skill]
+trigger: linkedin-profile-optimizer, linkedin, profile, optimizer
+tools: []
 ---
 
 # LinkedIn Profile Optimizer
@@ -368,3 +375,24 @@ When optimizing a LinkedIn profile:
 - Length (can be longer)
 - Keywords (broader than job-specific)
 - Call to action (add contact info)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй linkedin-profile-optimizer.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

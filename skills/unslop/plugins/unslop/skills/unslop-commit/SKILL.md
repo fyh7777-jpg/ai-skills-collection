@@ -8,6 +8,10 @@ description: >
   Use when user says "humanize commit", "de-slop commit message", "make this commit sound human",
   "/unslop-commit", "/commit", "write a commit", or pastes a draft commit to clean up.
   Auto-triggers when staging changes.
+version: 1.0.0
+tags: [unslop, commit, ai-skill]
+trigger: unslop-commit, unslop, commit
+tools: []
 ---
 
 # Unslop Commit
@@ -101,3 +105,17 @@ Closes #1290
 - Do not run `git commit`, stage, or amend.
 - If the change is genuinely trivial (`docs(readme): fix typo`), keep it trivial. Don't pad.
 - Never invent context the user didn't provide. If the "why" isn't clear, ask, or omit the body.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй unslop-commit.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

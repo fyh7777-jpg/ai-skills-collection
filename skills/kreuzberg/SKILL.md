@@ -47,11 +47,11 @@ tools: []
 
 | Навык | Путь | Что делает |
 |-------|------|------------|
-| `api-server-mcp` | `.ai-rulez/skills/api-server-mcp/SKILL.md` | REST API server and MCP protocol integration |
-| `chunking-embeddings` | `.ai-rulez/skills/chunking-embeddings/SKILL.md` | Chunking, embeddings, and RAG pipeline integration |
-| `extraction-pipeline-patterns` | `.ai-rulez/skills/extraction-pipeline-patterns/SKILL.md` | Document extraction pipeline architecture and patterns |
-| `format-specific-extraction` | `.ai-rulez/skills/format-specific-extraction/SKILL.md` | Format-specific document extraction workflows |
-| `plugin-architecture-patterns` | `.ai-rulez/skills/plugin-architecture-patterns/SKILL.md` | Plugin architecture, registration, and trait patterns |
+| `api-server-mcp` | `.ai-rulez/skills/api-server-mcp/SKILL.md` | REST API server and MCP protocol integration. Use when the user asks for api server mcp or mentions api, serve |
+| `chunking-embeddings` | `.ai-rulez/skills/chunking-embeddings/SKILL.md` | Chunking, embeddings, and RAG pipeline integration. Use when the user asks for chunking embeddings or mentions |
+| `extraction-pipeline-patterns` | `.ai-rulez/skills/extraction-pipeline-patterns/SKILL.md` | Document extraction pipeline architecture and patterns. Use when the user asks for extraction pipeline pattern |
+| `format-specific-extraction` | `.ai-rulez/skills/format-specific-extraction/SKILL.md` | Format-specific document extraction workflows. Use when the user asks for format specific extraction or mentio |
+| `plugin-architecture-patterns` | `.ai-rulez/skills/plugin-architecture-patterns/SKILL.md` | Plugin architecture, registration, and trait patterns. Use when the user asks for plugin architecture patterns |
 | `kreuzberg` | `skills/kreuzberg/SKILL.md` | Extract text, tables, metadata, and images from 91+ document formats (PDF, Office, images, HTML, email, archiv |
 
 ## Ограничения

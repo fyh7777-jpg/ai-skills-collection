@@ -1,7 +1,14 @@
 ---
 name: setup-serena-mcp
-description: Guide for setup Serena MCP server for semantic code retrieval and editing capabilities
+description: >
+  Guide for setup Serena MCP server for semantic code retrieval and editing
+  capabilities. Use when the user asks for setup serena mcp or mentions setup,
+  serena, mcp.
 argument-hint: Optional - specific configuration preferences or client type
+version: 1.0.0
+tags: [setup, serena, mcp, ai-skill]
+trigger: setup-serena-mcp, setup, serena, mcp
+tools: []
 ---
 
 User Input:
@@ -118,3 +125,36 @@ If this is a new project or Serena hasn't been initialized:
 1. Guide user to run project initialization commands
 2. Explain project-based workflow and indexing
 3. Configure project-specific settings if needed
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй setup-serena-mcp.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй setup-serena-mcp.
+Реши задачу в области «setup serena mcp» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

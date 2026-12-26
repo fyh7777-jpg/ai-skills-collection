@@ -1,6 +1,13 @@
 ---
 name: daily-briefing-builder
-description: Generate a clean morning brief in Claude Code — pulls today's priorities, unposted content, and weather from your vault.
+description: >
+  Generate a clean morning brief in Claude Code — pulls today's priorities,
+  unposted content, and weather from your vault. Use when the user asks for
+  daily briefing builder or mentions daily, briefing, builder.
+version: 1.0.0
+tags: [daily, briefing, builder, ai-skill]
+trigger: daily-briefing-builder, daily, briefing, builder
+tools: []
 ---
 
 # Daily Briefing Builder
@@ -186,3 +193,24 @@ If you use a different path or heading, tell Claude Code when invoking the skill
 - Vault with `content/ready-to-post/` folder (files must contain `**Posted:** ❌` to register as unposted)
 - `curl` installed (weather fails gracefully without it)
 - Daily actions file optional — brief still runs without it
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй daily-briefing-builder.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

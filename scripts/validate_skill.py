@@ -223,6 +223,8 @@ def validate_nested(skills_dir):
         if "SKILL.md" not in files:
             continue
         md_path = os.path.join(root, "SKILL.md")
+        if os.path.islink(md_path):
+            continue  # симлинк-алиас топового навыка: валидируется по целевому пути
         dir_name = os.path.basename(root)
         top = os.path.relpath(root, skills_dir).split(os.sep)[0]
         md = open(md_path, encoding="utf-8", errors="replace").read()

@@ -3,8 +3,8 @@ name: wonda
 description: >
   Bundle of 1 nested skills. wonda-cli: Using the Wonda CLI to generate
   images, videos, music, and audio from the terminal — plus LinkedIn, Reddit,
-  and X/Twitter research and Use when user needs wonda: open exactly one
-  nested SKILL.md below.
+  and X/Twitter research and automation. Use when the Use when user needs
+  wonda: open exactly one nested SKILL.md below.
 version: 1.0.0
 tags: [bundle, wonda]
 trigger: wonda, wonda-cli

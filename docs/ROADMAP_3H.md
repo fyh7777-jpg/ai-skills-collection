@@ -52,3 +52,13 @@
 | R5 Финал | Полный набор зелёный; пуш в PR #4 |
 
 Следующая очередь: nested-пилоты остальных бандлов (pm-skills-phuryn, context-engineering-kit, product-manager-skills-deanpeters, aso-skills, marketing-skills-coreyhaines…), сплит оставшихся 17 длинных тел, ручное обогащение 20 шаблонных примеров Tier-3.
+
+## Раунд 5 (2026-12-26, продолжение)
+
+| Блок | Итог |
+|---|---|
+| R1 Nested mass | `--nested` по всем бандлам (кроме agno cookbook-фикстур) + superpowers/contentanalysis/frontend-slides/postiz-agent: **494 файла**; симлинк-алиасы postiz/frontend-slides исключены из обоих инструментов; ExtractWisdom → extract-wisdom. Nested PASS: 189→**682/685 (99,6%)**, падают только 3 agno-фикстуры |
+| R2 Long-body tranche 2 | web-reader 1168→594, video-generation 1110→669, video-understand 943→430, web-search 940→446, image-edit 929→409, llm 884→537, image-understand 882→390, pdf 953→761, market-research-reports 934→701, marketing-mode 728→425, nanobanana-ppt 719→457, email-marketing-bible 711→362, linear-skill 706→467, seo-content-writer 684→537, humanizer 584→527. Тел ≥500: 17→**9** |
+| R3 Исключения (осознанно) | last30days (1699): сквозной последовательный агентный воркфлоу — сплит ломает исполнение; pdf/market-research/video-generation/web-reader: оставшиеся тела — ядро (production lines / report structure / best practices), справочные хвосты уже вынесены |
+
+Следующая очередь: ручная доводка 20 шаблонных Tier-3 примеров, дальнейший сплит 9 оставшихся длинных тел только по находке новых справочных разделов, agno-фикстуры не трогаем принципиально.

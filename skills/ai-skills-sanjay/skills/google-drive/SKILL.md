@@ -10,6 +10,10 @@ license: Apache-2.0
 metadata:
   author: sanjay3290
   version: "1.0"
+version: 1.0.0
+tags: [google, drive, ai-skill]
+trigger: google-drive, google, drive
+tools: []
 ---
 
 # Google Drive
@@ -136,3 +140,26 @@ Tokens stored securely using the system keyring:
 Service name: `google-drive-skill-oauth`
 
 Automatically refreshes expired tokens using Google's cloud function.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй google-drive.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |
+| `README.md` | Описание пакета |

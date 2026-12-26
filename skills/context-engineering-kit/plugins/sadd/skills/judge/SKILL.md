@@ -1,7 +1,14 @@
 ---
 name: judge
-description: Launch a meta-judge then a judge sub-agent to evaluate results produced in the current conversation
+description: >
+  Launch a meta-judge then a judge sub-agent to evaluate results produced in
+  the current conversation. Use when the user asks for judge or mentions
+  judge.
 argument-hint: "[evaluation-focus]"
+version: 1.0.0
+tags: [judge, ai-skill]
+trigger: judge
+tools: []
 ---
 
 # Judge Command
@@ -201,3 +208,36 @@ After receiving the judge's evaluation:
 - Low scores indicate improvement opportunities, not failures
 - Use the evaluation to inform next steps and iterations
 - Low confidence evaluations may warrant human review
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй judge.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй judge.
+Реши задачу в области «judge» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

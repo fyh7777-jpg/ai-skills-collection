@@ -1,9 +1,15 @@
 ---
 name: last30days
-description: Research any topic across Reddit, X, and web from the last 30 days. Get current trends, real community sentiment, and actionable insights in 7 minutes vs 2 hours manual research.
+description: >
+  Research any topic across Reddit, X, and web from the last 30 days. Get
+  current trends, real community sentiment, and actionable insights in 7
+  minutes vs 2 hours manual research. Use when the user asks for last30days or
+  mentions last30days.
 version: 2.0.0
 author: theflohart
 tags: [research, trends, reddit, twitter, competitive-intel, content-research]
+trigger: last30days
+tools: []
 ---
 
 # /last30days Research Skill
@@ -476,3 +482,25 @@ Issues or missing sources? Provide:
 **Built to replace 2-hour research sessions with 7-minute intelligence reports.**
 
 **Know what's working RIGHT NOW. Not last quarter. Not last year. Today.**
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй last30days.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `README.md` | Описание пакета |

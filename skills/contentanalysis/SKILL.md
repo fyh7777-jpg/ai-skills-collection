@@ -15,7 +15,7 @@ Unified skill for content extraction and analysis workflows.
 
 | Request Pattern | Route To |
 |---|---|
-| Extract wisdom, content analysis, insight report, analyze content | `ExtractWisdom/SKILL.md` |
+| Extract wisdom, content analysis, insight report, analyze content | `extract-wisdom/SKILL.md` |
 
 ## Как использовать
 
@@ -46,4 +46,4 @@ Content extraction and analysis — wisdom extraction from videos, podcasts, art
 | Файл | Назначение |
 |------|-----------|
 | `SKILL.md` | Основная инструкция (этот файл) |
-| `(подкаталоги)/` | Вложенные поднавыки (1): `ExtractWisdom` |
+| `(подкаталоги)/` | Вложенные поднавыки (1): `extract-wisdom` |

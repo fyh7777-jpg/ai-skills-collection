@@ -1,6 +1,10 @@
 ---
 name: grammar-check
 description: "Identify grammar, logical, and flow errors in text and suggest targeted fixes without rewriting the entire text. Use when proofreading content, checking writing quality, or reviewing a draft."
+version: 1.0.0
+tags: [grammar, check, ai-skill]
+trigger: grammar-check, grammar, check
+tools: []
 ---
 # Grammar and Flow Checking
 
@@ -207,3 +211,24 @@ Not every phrase needs fixing. Leave alone:
 - Personal voice and style (unless it undermines clarity or objective)
 
 Focus on clarity and correctness, not perfection or style uniformity.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй grammar-check.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

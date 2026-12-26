@@ -1,7 +1,14 @@
 ---
 name: do-and-judge
-description: Execute a task with sub-agent implementation and LLM-as-a-judge verification with automatic retry loop
+description: >
+  Execute a task with sub-agent implementation and LLM-as-a-judge verification
+  with automatic retry loop. Use when the user asks for do and judge or
+  mentions do, and, judge.
 argument-hint: Task description (e.g., "Refactor the UserService class to use dependency injection")
+version: 1.0.0
+tags: [do, and, judge, ai-skill]
+trigger: do-and-judge, do, and, judge
+tools: []
 ---
 
 # do-and-judge
@@ -1121,3 +1128,24 @@ Phase 6: Final Report
 - **Trust sub-agents** - They can read files themselves
 - **Meta-judge YAML** - Pass only the meta-judge YAML to the judge, do not add any additional text or comments to it!
 - **Track pre-existing changes** - Pass context about prior modifications to the judge to prevent attribution confusion between pre-existing and current changes
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй do-and-judge.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

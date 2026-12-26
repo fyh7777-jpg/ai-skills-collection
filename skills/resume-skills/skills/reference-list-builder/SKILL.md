@@ -1,6 +1,13 @@
 ---
-name: Reference List Builder
-description: Format professional references properly and prepare reference materials
+name: reference-list-builder
+description: >
+  Format professional references properly and prepare reference materials. Use
+  when the user asks for reference list builder or mentions reference, list,
+  builder.
+version: 1.0.0
+tags: [reference, list, builder, ai-skill]
+trigger: reference-list-builder, reference, list, builder
+tools: []
 ---
 
 # Reference List Builder
@@ -345,3 +352,36 @@ When building a reference list:
 - ✅ References are enthusiastic (not just willing)
 - ✅ Backup references identified
 - ✅ Thank you notes planned
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй reference-list-builder.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй reference-list-builder.
+Реши задачу в области «reference list builder» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

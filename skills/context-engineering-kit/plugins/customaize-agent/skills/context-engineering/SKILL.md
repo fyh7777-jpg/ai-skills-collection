@@ -1,6 +1,10 @@
 ---
 name: context-engineering
 description: Understand the components, mechanics, and constraints of context in agent systems. Use when writing, editing, or optimizing commands, skills, or sub-agents prompts.
+version: 1.0.0
+tags: [context, engineering, ai-skill]
+trigger: context-engineering, context, engineering
+tools: []
 ---
 
 # Context Engineering Fundamentals
@@ -1259,3 +1263,24 @@ login.ts, session.ts, tokens.ts... [500 more tokens of context]"
 6. Balance token savings against quality preservation
 7. Test optimization at production scale
 8. Implement graceful degradation for edge cases
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй context-engineering.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

@@ -1,7 +1,14 @@
 ---
 name: setup-context7-mcp
-description: Guide for setup Context7 MCP server to load documentation for specific technologies.
+description: >
+  Guide for setup Context7 MCP server to load documentation for specific
+  technologies. Use when the user asks for setup context7 mcp or mentions
+  setup, context7, mcp.
 argument-hint: List of languages and frameworks to load documentation for
+version: 1.0.0
+tags: [setup, context7, mcp, ai-skill]
+trigger: setup-context7-mcp, setup, context7, mcp
+tools: []
 ---
 
 User Input:
@@ -54,3 +61,36 @@ Context7 MCP is available to fetch up-to-date documentation with code examples.
 - `[doc-id]` - short description of documentation
 
 ```
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй setup-context7-mcp.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй setup-context7-mcp.
+Реши задачу в области «setup context7 mcp» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

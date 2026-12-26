@@ -1,12 +1,17 @@
 ---
 name: tutor-setup
 description: >
-  Transforms knowledge sources into an Obsidian StudyVault. Two modes:
-  (1) Document Mode — PDF/text/web sources → study notes with practice questions.
-  (2) Codebase Mode — source code project → onboarding vault for new developers.
-  Mode is auto-detected based on project markers in CWD.
+  Transforms knowledge sources into an Obsidian StudyVault. Two modes: (1)
+  Document Mode — PDF/text/web sources → study notes with practice questions.
+  (2) Codebase Mode — source code project → onboarding vault for new
+  developers. Mode is auto-detected based on project markers in CWD. Use when
+  the user asks for tutor setup or mentions tutor, setup.
 argument-hint: "[source-path-or-url]"
 allowed-tools: Read, Write, Edit, Glob, Grep, Bash, WebFetch
+version: 1.0.0
+tags: [tutor, setup, ai-skill]
+trigger: tutor-setup, tutor, setup
+tools: []
 ---
 
 # Tutor Setup — Knowledge to Obsidian StudyVault
@@ -148,3 +153,37 @@ See [codebase-workflow.md](references/codebase-workflow.md) for detailed per-pha
 
 - Match source material language (Korean → Korean notes, etc.)
 - **Tags/keywords**: ALWAYS English
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй tutor-setup.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй tutor-setup.
+Реши задачу в области «tutor setup» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |

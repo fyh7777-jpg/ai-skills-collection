@@ -59,6 +59,10 @@ references:
   - references/auth.md
   - references/workflows.md
   - references/error-codes.md
+version: 1.0.0
+tags: [resend, cli, ai-skill]
+trigger: resend-cli, resend, cli
+tools: []
 ---
 
 # Resend CLI
@@ -216,3 +220,37 @@ resend doctor -q
 - **Command failed with an error** → [references/error-codes.md](references/error-codes.md)
 - **Resend SDK integration** (Node.js, Python, Go, etc.) → Install the [`resend`](https://github.com/resend/resend-skills) skill
 - **AI agent email inbox** → Install the [`agent-email-inbox`](https://github.com/resend/resend-skills) skill
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй resend-cli.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй resend-cli.
+Реши задачу в области «resend cli» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |

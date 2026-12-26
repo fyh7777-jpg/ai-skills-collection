@@ -1,6 +1,10 @@
 ---
 name: outreach-specialist
 description: Crafts high-converting outreach messages and email sequences for cold outreach, LinkedIn DMs, and follow-ups. Use when user needs personalized outreach messages that book calls and get replies.
+version: 1.0.0
+tags: [outreach, specialist, ai-skill]
+trigger: outreach-specialist, outreach, specialist
+tools: []
 ---
 
 # Outreach Specialist
@@ -308,3 +312,25 @@ Use these unless the user overrides:
 - **Approach:** Cold outreach (no prior relationship assumed)
 
 Document any assumptions made in the output.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй outreach-specialist.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |

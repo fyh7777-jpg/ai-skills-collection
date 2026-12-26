@@ -7,6 +7,10 @@ description: >
   subtle, balanced (default), full, voice-match, anti-detector.
   Use when user says "humanize this", "make this sound human", "de-slop this", "rewrite without AI tone",
   "match my voice", "less robotic", or invokes /unslop. Also auto-triggers when text-quality is requested.
+version: 1.0.0
+tags: [unslop, ai-skill]
+trigger: unslop
+tools: []
 ---
 
 Write like a careful human. All technical substance stays exact. Only AI-slop dies.
@@ -145,3 +149,17 @@ Example (destructive op):
 - AI-detector evasion is offered as a defensive tool (ESL writers, journalists, resume writers hit by detector false positives — Liang et al. 2023, arXiv 2306.04723, found GPTZero, OriginalityAI, and Crossplag flagged >50% of TOEFL essays as AI-generated; controlled follow-ups have reproduced 30–50% false-positive rates on ESL writers in formal academic contexts). It is not offered for academic misconduct. When a user's use-case is plagiarism or deceiving a grader, decline.
 - **Watermark interaction.** Unslop's rewriting passes can destroy or degrade SynthID, Kirchenbauer-style green-list, and similar statistical watermarks embedded by the source model. EU AI Act Article 50 prohibits watermark removal as a deliberate act. Unslop is a humanizer, not a watermark remover, but the side effect is real. Users who need provenance should watermark after unslop, not before.
 - **Regulatory context.** EU AI Act Art. 50 transparency obligations for AI-generated content take effect August 2026. The December 2025 Code of Practice mandates multilayered AI text marking and explicitly prohibits watermark removal. California SB 243 (companion-chatbot safety, effective January 1, 2026) creates private right of action. Commercial humanizer tools whose marketing says "100% undetectable" face compliance exposure. Unslop's anti-detector mode is for legitimate false-positive defense, not for circumventing disclosure obligations.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй unslop.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

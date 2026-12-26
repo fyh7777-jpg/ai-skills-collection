@@ -1,6 +1,14 @@
 ---
 name: vault-cleanup-auditor
-description: Audit your Obsidian vault in Claude Code — finds stale drafts, empty folders, duplicate filenames, and incomplete files. Saves a dated report.
+description: >
+  Audit your Obsidian vault in Claude Code — finds stale drafts, empty
+  folders, duplicate filenames, and incomplete files. Saves a dated report.
+  Use when the user asks for vault cleanup auditor or mentions vault, cleanup,
+  auditor.
+version: 1.0.0
+tags: [vault, cleanup, auditor, ai-skill]
+trigger: vault-cleanup-auditor, vault, cleanup, auditor
+tools: []
 ---
 
 # Vault Cleanup Auditor
@@ -247,3 +255,24 @@ Generated: 2026-03-01 08:14
 - Read access to vault directory
 - Write access to `vault-audit/` inside the vault (auto-created)
 - No APIs, no paid services, no external dependencies
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй vault-cleanup-auditor.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

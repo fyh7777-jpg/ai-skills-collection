@@ -14,6 +14,10 @@ scenarios:
    - "I'm newly promoted to Director and something isn't clicking — help me diagnose it"
    - "My team has no clear direction and I need to create context from a vague company strategy"
 estimated_time: "10-15 min"
+version: 1.0.0
+tags: [altitude, horizon, framework, ai-skill]
+trigger: altitude-horizon-framework, altitude, horizon, framework
+tools: []
 ---
 
 ## Purpose
@@ -248,3 +252,24 @@ See `examples/sample.md` for a full worked scenario with a completed Cascading C
 - Marty Cagan, *Empowered* — Organizational dynamics and role clarity in product leadership
 - Julie Zhuo, *The Making of a Manager* — IC-to-manager transition with practical war stories
 - Michael Watkins, *The First 90 Days* — Structured approach to leadership transitions
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй altitude-horizon-framework.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

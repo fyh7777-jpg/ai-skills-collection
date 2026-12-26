@@ -1,7 +1,15 @@
 ---
 name: do-competitively
-description: Execute tasks through competitive multi-agent generation, meta-judge evaluation specification, multi-judge evaluation, and evidence-based synthesis
+description: >
+  Execute tasks through competitive multi-agent generation, meta-judge
+  evaluation specification, multi-judge evaluation, and evidence-based
+  synthesis. Use when the user asks for do competitively or mentions do,
+  competitively.
 argument-hint: Task description and optional output path/criteria
+version: 1.0.0
+tags: [do, competitively, ai-skill]
+trigger: do-competitively, do, competitively
+tools: []
 ---
 
 # do-competitively
@@ -775,3 +783,24 @@ Synthesis Decisions
 
 - Do not stop, return to phase 1 and eventiualy should result in finish at SELECT_AND_POLISH or FULL_SYNTHESIS strategies
 </output>
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй do-competitively.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

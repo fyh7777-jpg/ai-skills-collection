@@ -1,6 +1,10 @@
 ---
 name: lead-magnet-generator
 description: Creates viral lead magnet posts that drive comments and DMs. Produces 2 versions - a quick punchy format and a detailed format with bullet points. Use when user needs social media posts to give away a lead magnet in exchange for engagement.
+version: 1.0.0
+tags: [lead, magnet, generator, ai-skill]
+trigger: lead-magnet-generator, lead, magnet, generator
+tools: []
 ---
 
 # Lead Magnet Generator
@@ -383,3 +387,25 @@ Use these unless the user overrides:
 If the user doesn't provide what's inside the lead magnet, ask for 3-5 key benefits or contents before generating the detailed version.
 
 ---
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй lead-magnet-generator.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |

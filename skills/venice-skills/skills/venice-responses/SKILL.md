@@ -1,6 +1,15 @@
 ---
 name: venice-responses
-description: Use Venice's Alpha POST /responses endpoint - an OpenAI-compatible Responses API with typed output blocks (reasoning, message, function_call, web_search_call). Covers request shape, streaming, differences from /chat/completions, supported venice_parameters subset, and E2EE behavior.
+description: >
+  Use Venice's Alpha POST /responses endpoint - an OpenAI-compatible Responses
+  API with typed output blocks (reasoning, message, function_call,
+  web_search_call). Covers request shape, streaming, differences from
+  /chat/completions, supported venice_parameters subset, and E2EE behavior.
+  Use when the user asks for venice responses or mentions venice, responses.
+version: 1.0.0
+tags: [venice, responses, ai-skill]
+trigger: venice-responses, venice, responses
+tools: []
 ---
 
 # Venice Responses API (Alpha)
@@ -167,3 +176,24 @@ Consume events in order and reconstruct `output[]` client-side; the shape on `re
 - `venice_parameters.strip_thinking_response` / `disable_thinking` → **not supported on `/responses`** in Alpha; stay on `/chat/completions` for these.
 - Full E2EE flow (E2EE request headers + encrypted response) → stay on `/chat/completions`. For TEE-only inference on an E2EE-capable model, pass `venice_parameters.enable_e2ee: false` here.
 - `response_format` / JSON-schema structured output → stay on `/chat/completions`.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй venice-responses.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

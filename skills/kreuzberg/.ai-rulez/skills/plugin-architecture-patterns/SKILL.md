@@ -1,7 +1,14 @@
 ---
 name: plugin-architecture-patterns
-description: "Plugin architecture, registration, and trait patterns"
+description: >
+  Plugin architecture, registration, and trait patterns. Use when the user
+  asks for plugin architecture patterns or mentions plugin, architecture,
+  patterns.
 priority: critical
+version: 1.0.0
+tags: [plugin, architecture, patterns, ai-skill]
+trigger: plugin-architecture-patterns, plugin, architecture, patterns
+tools: []
 ---
 
 # Plugin Architecture & Registration
@@ -95,3 +102,36 @@ Stages: `Early` → `Middle` → `Late`. Failures isolated (don't block others).
 3. Use `#[async_trait]` for `DocumentExtractor`
 4. Initialization via `ensure_initialized()` (lazy, called before first extraction)
 5. Plugin names: kebab-case (e.g., `"pdf-extractor"`)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй plugin-architecture-patterns.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй plugin-architecture-patterns.
+Реши задачу в области «plugin architecture patterns» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

@@ -1,6 +1,15 @@
 ---
 name: venice-api-keys
-description: Manage Venice API keys. Covers GET/POST/PATCH/DELETE /api_keys, GET /api_keys/{id}, GET /api_keys/rate_limits, GET /api_keys/rate_limits/log, the two-step /api_keys/generate_web3_key wallet flow, INFERENCE vs ADMIN key types, and per-key consumption limits (USD / DIEM).
+description: >
+  Manage Venice API keys. Covers GET/POST/PATCH/DELETE /api_keys, GET
+  /api_keys/{id}, GET /api_keys/rate_limits, GET /api_keys/rate_limits/log,
+  the two-step /api_keys/generate_web3_key wallet flow, INFERENCE vs ADMIN key
+  types, and per-key consumption limits (USD / DIEM). Use when the user asks
+  for venice api keys or mentions venice, api, keys.
+version: 1.0.0
+tags: [venice, api, keys, ai-skill]
+trigger: venice-api-keys, venice, api, keys
+tools: []
 ---
 
 # Venice API Keys
@@ -266,3 +275,36 @@ if (!data.accessPermitted) alert('Key blocked — top up or change tier')
 - `expiresAt` of empty string `""` means "no expiration" in CREATE; on UPDATE it **removes** an existing one.
 - Rate-limit log is capped at 50 entries — pull it frequently if debugging bursts.
 - The Web3 key flow requires wallet holdings of **sVVV**; otherwise the signing step is rejected.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй venice-api-keys.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй venice-api-keys.
+Реши задачу в области «venice api keys» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

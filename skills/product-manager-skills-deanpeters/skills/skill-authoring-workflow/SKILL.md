@@ -2,7 +2,7 @@
 name: skill-authoring-workflow
 description: Turn raw PM content into a compliant, publish-ready skill. Use when creating or updating a repo skill without breaking standards.
 intent: >-
-  Create or update PM skills without chaos. This workflow turns rough notes, workshop content, or half-baked prompt dumps into compliant `skills/<skill-name>/SKILL.md` assets that actually pass validation and belong in this repo.
+  Create or update PM skills without chaos. This workflow turns rough notes, workshop content, or half-baked prompt dumps into compliant `skills//SKILL.md` assets that actually pass validation and belong in this repo.
 type: workflow
 best_for:
   - "Creating a new repo skill from notes or source material"
@@ -12,6 +12,10 @@ scenarios:
   - "Help me turn these workshop notes into a new PM skill"
   - "I need to update an existing skill without breaking the repo standards"
   - "What workflow should I use to author a new skill in this repo?"
+version: 1.0.0
+tags: [skill, authoring, workflow, ai-skill]
+trigger: skill-authoring-workflow, skill, authoring, workflow
+tools: []
 ---
 
 ## Purpose
@@ -181,3 +185,24 @@ Result:
 - `scripts/check-skill-metadata.py`
 - `scripts/check-skill-triggers.py`
 - `scripts/zip-a-skill.sh`
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй skill-authoring-workflow.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

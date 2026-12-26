@@ -1,6 +1,12 @@
 ---
 name: decay
-description: "Manage evidence freshness by identifying stale decisions and providing governance actions"
+description: >
+  Manage evidence freshness by identifying stale decisions and providing
+  governance actions. Use when the user asks for decay or mentions decay.
+version: 1.0.0
+tags: [decay, ai-skill]
+trigger: decay
+tools: []
 ---
 
 # Evidence Freshness Management
@@ -225,3 +231,24 @@ Files created in `.fpf/evidence/`:
 # Deprecate obsolete decisions
 # Start new hypothesis cycle for replacements
 ```
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй decay.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

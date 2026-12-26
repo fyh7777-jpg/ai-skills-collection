@@ -1,7 +1,13 @@
 ---
-description: "Chunking, embeddings, and RAG pipeline integration"
+description: >
+  Chunking, embeddings, and RAG pipeline integration. Use when the user asks
+  for chunking embeddings or mentions chunking, embeddings.
 name: chunking-embeddings
 priority: critical
+version: 1.0.0
+tags: [chunking, embeddings, ai-skill]
+trigger: chunking-embeddings, chunking, embeddings
+tools: []
 ---
 
 # Chunking & Embeddings
@@ -118,3 +124,36 @@ See `ChunkWithEmbedding` struct in `types.rs`: contains `text`, `embedding: Vec<
 - **extraction-pipeline-patterns** - Text extraction preceding chunking
 - **api-server-mcp** - Endpoint for chunking + embedding operations
 - **ocr-backend-management** - OCR text quality affects chunking success
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй chunking-embeddings.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй chunking-embeddings.
+Реши задачу в области «chunking embeddings» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

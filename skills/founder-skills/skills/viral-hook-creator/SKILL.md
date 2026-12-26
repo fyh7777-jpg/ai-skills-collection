@@ -1,6 +1,10 @@
 ---
 name: viral-hook-creator
 description: Creates viral social media hooks using proven psychological patterns and trigger words. Use when user needs attention-grabbing openings for posts, threads, videos, or content.
+version: 1.0.0
+tags: [viral, hook, creator, ai-skill]
+trigger: viral-hook-creator, viral, hook, creator
+tools: []
 ---
 
 # Viral Hook Creator
@@ -200,3 +204,25 @@ Before finalizing, verify ALL of the following:
 If ANY hook is missing trigger words from the reference file or uses patterns not from hook-patterns.md → revise before presenting.
 
 ---
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй viral-hook-creator.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |

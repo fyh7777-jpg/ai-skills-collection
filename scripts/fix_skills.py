@@ -345,6 +345,8 @@ def main(argv):
             if "SKILL.md" not in files or os.path.abspath(root) == os.path.abspath(bundle):
                 continue
             md_path = os.path.join(root, "SKILL.md")
+            if os.path.islink(md_path):
+                continue  # симлинк на топовый SKILL.md: правится только целевой файл
             text = open(md_path, encoding="utf-8", errors="replace").read()
             new_text, changes = fix_leaf(os.path.basename(root), text, root)
             if new_text != text:

@@ -1,6 +1,13 @@
 ---
-name: Creative Portfolio Resume
-description: Balance visual design with ATS compatibility for creative roles
+name: creative-portfolio-resume
+description: >
+  Balance visual design with ATS compatibility for creative roles. Use when
+  the user asks for creative portfolio resume or mentions creative, portfolio,
+  resume.
+version: 1.0.0
+tags: [creative, portfolio, resume, ai-skill]
+trigger: creative-portfolio-resume, creative, portfolio, resume
+tools: []
 ---
 
 # Creative Portfolio Resume
@@ -329,3 +336,36 @@ When creating a creative resume:
 - ✅ File is optimized for sharing (reasonable size)
 - ✅ Content quality matches design quality
 - ✅ Resume is a worthy portfolio piece
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй creative-portfolio-resume.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй creative-portfolio-resume.
+Реши задачу в области «creative portfolio resume» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

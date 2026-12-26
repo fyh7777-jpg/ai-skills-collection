@@ -1,7 +1,14 @@
 ---
 name: plan-do-check-act
-description: Iterative PDCA cycle for systematic experimentation and continuous improvement
+description: >
+  Iterative PDCA cycle for systematic experimentation and continuous
+  improvement. Use when the user asks for plan do check act or mentions plan,
+  do, check, act.
 argument-hint: Optional improvement goal or problem to address
+version: 1.0.0
+tags: [plan, do, check, ai-skill]
+trigger: plan-do-check-act, plan, do, check, act
+tools: []
 ---
 
 # Plan-Do-Check-Act (PDCA)
@@ -254,3 +261,24 @@ ACT:
 - If stuck after 3 cycles, revisit root cause analysis
 - PDCA works for technical and process improvements
 - Use `/analyse-problem` (A3) for comprehensive documentation
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй plan-do-check-act.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

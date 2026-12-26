@@ -2,13 +2,17 @@
 name: unslop-reasoning
 description: >
   Strip AI-slop patterns from reasoning traces (chain-of-thought, extended
-  thinking, agent decomposition) — not final prose. Reasoning text has its
-  own slop catalog that regular unslop doesn't target: over-explaining the
+  thinking, agent decomposition) — not final prose. Reasoning text has its own
+  slop catalog that regular unslop doesn't target: over-explaining the
   question, over-hedging, over-decomposing trivial problems into 6-bullet
-  substeps, infinite-loop rationalization.
-  Trigger: /unslop-reasoning, "clean up my reasoning", "fix this chain of
-  thought", "this CoT sounds robotic". Applies to reasoning output; does
-  not override regular /unslop mode.
+  substeps, infinite-loop rationalization. Trigger: /unslop-reasoning, "clean
+  up my reasoning", "fix this chain of thought", "this CoT sounds robotic".
+  Applies to reasoning output; does not override regular /unslop mode. Use
+  when the user asks for unslop reasoning or mentions unslop, reasoning.
+version: 1.0.0
+tags: [unslop, reasoning, ai-skill]
+trigger: unslop-reasoning, unslop, reasoning
+tools: []
 ---
 
 # unslop-reasoning
@@ -167,3 +171,29 @@ Cat 06 (Chain-of-Thought Reasoning) makes the case that visible-reasoning
 traces are a feature, not a bug. The goal here is not to hide reasoning
 but to make the visible part read like a person thinking, not a model
 performing thought.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй unslop-reasoning.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй unslop-reasoning.
+Реши задачу в области «unslop reasoning» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

@@ -1,7 +1,14 @@
 ---
-description: "Document extraction pipeline architecture and patterns"
+description: >
+  Document extraction pipeline architecture and patterns. Use when the user
+  asks for extraction pipeline patterns or mentions extraction, pipeline,
+  patterns.
 name: extraction-pipeline-patterns
 priority: critical
+version: 1.0.0
+tags: [extraction, pipeline, patterns, ai-skill]
+trigger: extraction-pipeline-patterns, extraction, pipeline, patterns
+tools: []
 ---
 
 # Extraction Pipeline Patterns
@@ -124,3 +131,36 @@ Conditional compilation: modules gated with `#[cfg(feature = "...")]`. Runtime `
 - **ocr-backend-management** - OCR engine selection and image preprocessing
 - **chunking-embeddings** - Post-extraction text splitting with FastEmbed
 - **api-server-mcp** - Axum endpoint for extraction pipeline exposure and MCP server
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй extraction-pipeline-patterns.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй extraction-pipeline-patterns.
+Реши задачу в области «extraction pipeline patterns» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

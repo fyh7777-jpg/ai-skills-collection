@@ -1,7 +1,15 @@
 ---
 name: update-docs
-description: Update and maintain project documentation for local code changes using multi-agent workflow with tech-writer agents. Covers docs/, READMEs, JSDoc, and API documentation.
+description: >
+  Update and maintain project documentation for local code changes using
+  multi-agent workflow with tech-writer agents. Covers docs/, READMEs, JSDoc,
+  and API documentation. Use when the user asks for update docs or mentions
+  update, docs.
 argument-hint: Optional target directory, documentation type (api, guides, readme, jsdoc), or specific focus area
+version: 1.0.0
+tags: [update, docs, ai-skill]
+trigger: update-docs, update, docs
+tools: []
 ---
 
 # Update Documentation for Local Changes
@@ -658,3 +666,24 @@ toLowerCase(str: string): string
 - [Any follow-up documentation tasks]
 - [Maintenance notes]
 ```
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй update-docs.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

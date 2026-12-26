@@ -3,6 +3,10 @@ name: slack-messaging
 description: Use when asked to send or read Slack messages, check Slack channels, test Slack integrations, or interact with a Slack workspace from the command line.
 user-invocable: false
 allowed-tools: Bash(slackcli:*, curl:*)
+version: 1.0.0
+tags: [slack, messaging, ai-skill]
+trigger: slack-messaging, slack, messaging
+tools: []
 ---
 
 # Slack Messaging via slackcli
@@ -140,3 +144,37 @@ When sending messages, slackcli automatically routes to the correct workspace ba
 - Tokens expire when the user logs out of the browser session
 - To refresh: re-extract tokens from a logged-in browser session
 - All workspace credentials are stored at `~/.config/slackcli/workspaces.json`
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй slack-messaging.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй slack-messaging.
+Реши задачу в области «slack messaging» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |

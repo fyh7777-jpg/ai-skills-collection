@@ -1,6 +1,15 @@
 ---
 name: venice-image-edit
-description: Transform existing images with Venice. Covers POST /image/edit (prompt-driven single-image edit), /image/multi-edit (compose 1-3 images), /image/upscale (2-4x upscale + enhance), and /image/background-remove. Accepts base64, file upload, or HTTPS URL.
+description: >
+  Transform existing images with Venice. Covers POST /image/edit
+  (prompt-driven single-image edit), /image/multi-edit (compose 1-3 images),
+  /image/upscale (2-4x upscale + enhance), and /image/background-remove.
+  Accepts base64, file upload, or HTTPS URL. Use when the user asks for venice
+  image edit or mentions venice, image, edit.
+version: 1.0.0
+tags: [venice, image, edit, ai-skill]
+trigger: venice-image-edit, venice, image, edit
+tools: []
 ---
 
 # Venice Image Editing
@@ -174,3 +183,36 @@ Send **either** `image` (base64 / file) **or** `image_url`. Response is `image/p
 - `/image/upscale` with `scale=4` on a large input is silently clamped to stay under 16 MP.
 - `safe_mode: true` can blur otherwise valid inputs if the source image trips content classifiers; switch to `false` (and handle the legal/ToS consequences yourself) when you control the input.
 - `/image/background-remove` takes **either** `image` **or** `image_url`, not both.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй venice-image-edit.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй venice-image-edit.
+Реши задачу в области «venice image edit» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

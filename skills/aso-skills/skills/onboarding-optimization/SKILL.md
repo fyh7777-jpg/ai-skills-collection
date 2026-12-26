@@ -3,6 +3,10 @@ name: onboarding-optimization
 description: When the user wants to improve their app's onboarding experience, increase activation rate, reduce Day 1 drop-off, or optimize the first-run flow. Use when the user mentions "onboarding", "first-run", "activation", "tutorial", "day 1 retention", "new user flow", "permission prompts", "sign-up conversion", "onboarding funnel", or "users dropping off early". For overall retention strategy, see retention-optimization. For paywall placement, see monetization-strategy.
 metadata:
   version: 1.0.0
+version: 1.0.0
+tags: [onboarding, optimization, ai-skill]
+trigger: onboarding-optimization, onboarding, optimization
+tools: []
 ---
 
 # Onboarding Optimization
@@ -192,3 +196,36 @@ e.g., "We'll only send you reminders you set — no spam."
 - `ab-test-store-listing` — Test onboarding variants
 - `app-analytics` — Set up activation funnel tracking
 - `rating-prompt-strategy` — When to ask for a rating post-activation
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй onboarding-optimization.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй onboarding-optimization.
+Реши задачу в области «onboarding optimization» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

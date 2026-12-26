@@ -1,6 +1,10 @@
 ---
 name: observe-whatsapp
 description: "Observe and troubleshoot WhatsApp in Kapso: debug message delivery, inspect webhook deliveries/retries, triage API errors, and run health checks. Use when investigating production issues, message failures, or webhook delivery problems."
+version: 1.0.0
+tags: [observe, whatsapp, ai-skill]
+trigger: observe-whatsapp, observe, whatsapp
+tools: []
 ---
 
 # Observe WhatsApp
@@ -129,3 +133,27 @@ node scripts/openapi-explore.mjs --spec platform schema WebhookDelivery
 |scripts/lib/triage:{args.js,kapso-api.js}
 ```
 <!-- FILEMAP:END -->
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй observe-whatsapp.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |
+| `references/` | Справочные материалы (по требованию) |
+| `assets/` | Ресурсы и шаблоны |

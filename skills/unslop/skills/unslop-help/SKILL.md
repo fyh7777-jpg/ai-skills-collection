@@ -2,8 +2,13 @@
 name: unslop-help
 description: >
   Quick-reference card for unslop modes, sub-skills, and slash commands.
-  One-shot display, not a persistent mode. Trigger: /unslop-help,
-  "unslop help", "what unslop commands", "how do I use unslop".
+  One-shot display, not a persistent mode. Trigger: /unslop-help, "unslop
+  help", "what unslop commands", "how do I use unslop". Use when the user asks
+  for unslop help or mentions unslop, help.
+version: 1.0.0
+tags: [unslop, help, ai-skill]
+trigger: unslop-help, unslop, help
+tools: []
 ---
 
 # Unslop Help
@@ -61,3 +66,29 @@ Full docs and source: <https://github.com/MohamedAbdallah-14/unslop>
 
 - One-shot. Do not toggle a mode, write a flag file, or persist any state.
 - Do not output in unslop style — this card is reference material.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй unslop-help.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй unslop-help.
+Реши задачу в области «unslop help» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

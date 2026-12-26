@@ -1,10 +1,19 @@
 ---
 name: tweetclaw
-description: "Safety-reviewed guide for @xquik/tweetclaw, the Xquik OpenClaw plugin for structured X/Twitter workflows. Covers setup, credential boundaries, explicit approval for writes and paid actions, spending limits, private-data handling, and monitor controls."
+description: >
+  Safety-reviewed guide for @xquik/tweetclaw, the Xquik OpenClaw plugin for
+  structured X/Twitter workflows. Covers setup, credential boundaries,
+  explicit approval for writes and paid actions, spending limits, private-data
+  handling, and monitor controls. Use when the user asks for tweetclaw or
+  mentions tweetclaw.
 homepage: https://xquik.com
 read_when: ["Installing or configuring the TweetClaw OpenClaw plugin","Using Xquik from OpenClaw with explicit user approval","Checking TweetClaw pricing, credentials, permissions, or safety boundaries","Planning X/Twitter reads, writes, extractions, draws, or monitors safely"]
 metadata: {"openclaw":{"emoji":"🐦","tags":["twitter","x","automation","social-media","tweets","scraping","giveaway","monitoring","rest-api","pay-per-use","clawhub","context7"],"primaryEnv":"XQUIK_API_KEY","envVars":[{"name":"XQUIK_API_KEY","required":false,"description":"Optional Xquik API key for account-backed TweetClaw workflows. Prefer storing it in OpenClaw plugin config rather than exposing it to the agent session."},{"name":"MPP_SIGNING_KEY","required":false,"description":"Optional Machine Payments Protocol signing key for read-only pay-per-use mode. Store as sensitive OpenClaw plugin config and never print it."}]}}
 license: MIT-0
+version: 1.0.0
+tags: [tweetclaw, ai-skill]
+trigger: tweetclaw
+tools: []
 ---
 
 # TweetClaw
@@ -462,3 +471,24 @@ Some endpoints return private or sensitive user data. The agent must handle this
 - Use `/xstatus` to quickly check subscription, usage, and credit balance without invoking the AI agent
 - The compose workflow (compose/refine/score) is free and helps draft high-engagement tweets
 - Top up credits in the Xquik dashboard for pay-per-use without a subscription
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй tweetclaw.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

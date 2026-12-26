@@ -13,6 +13,10 @@ scenarios:
   - "I have 15 competing initiatives and need to build a Q2 roadmap my exec team will actually approve"
   - "I'm planning our 6-month product roadmap and need to sequence work across 3 teams"
 estimated_time: "45-90 min"
+version: 1.0.0
+tags: [roadmap, planning, ai-skill]
+trigger: roadmap-planning, roadmap, planning
+tools: []
 ---
 
 
@@ -503,3 +507,24 @@ Later: Mobile workflows (DAU lift)
 **Suggested filename:** `roadmap-planning.md`
 **Suggested placement:** `/skills/workflows/`
 **Dependencies:** Orchestrates `skills/epic-hypothesis/SKILL.md`, `skills/prioritization-advisor/SKILL.md`, plus manual activities
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй roadmap-planning.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

@@ -12,6 +12,10 @@ scenarios:
   - "Define a Proof of Life probe for a new workflow automation idea"
   - "Help me write a PoL probe for this pricing hypothesis"
   - "Create a low-cost validation probe before we build this feature"
+version: 1.0.0
+tags: [pol, probe, ai-skill]
+trigger: pol-probe, pol, probe
+tools: []
 ---
 
 ## Purpose
@@ -215,3 +219,24 @@ Mini example excerpt:
 - **Narrative:** Loom, Sora, Synthesia, Veo3 (text-to-video)
 - **Synthetic Data:** Synthea (patient simulation), DataStax LangFlow
 - **Vibe-Coded:** ChatGPT Canvas, Replit, Airtable, Carrd
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй pol-probe.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

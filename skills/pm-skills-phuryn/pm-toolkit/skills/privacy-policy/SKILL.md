@@ -1,6 +1,10 @@
 ---
 name: privacy-policy
 description: "Draft a detailed privacy policy covering data types, jurisdiction, GDPR and compliance considerations, and clauses needing legal review. Use when creating a privacy policy, updating data protection documentation, or preparing for compliance."
+version: 1.0.0
+tags: [privacy, policy, ai-skill]
+trigger: privacy-policy, privacy, policy
+tools: []
 ---
 # Privacy Policy Generator
 
@@ -236,3 +240,36 @@ Guidance on:
 - [ ] Document your legal basis for each type of processing
 - [ ] Have a Data Processing Agreement (DPA) with all third-party processors
 - [ ] Notify users of material changes; consider giving them a choice to opt-out
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй privacy-policy.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй privacy-policy.
+Реши задачу в области «privacy policy» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

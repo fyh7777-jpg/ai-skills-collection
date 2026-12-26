@@ -1,6 +1,14 @@
 ---
 name: venice-api-overview
-description: High-level map of the Venice.ai API - base URL, authentication modes, endpoint categories, response headers, pricing model, error shape, and versioning. Load this first when starting any Venice integration.
+description: >
+  High-level map of the Venice.ai API - base URL, authentication modes,
+  endpoint categories, response headers, pricing model, error shape, and
+  versioning. Load this first when starting any Venice integration. Use when
+  the user asks for venice api overview or mentions venice, api, overview.
+version: 1.0.0
+tags: [venice, api, overview, ai-skill]
+trigger: venice-api-overview, venice, api, overview
+tools: []
 ---
 
 # Venice API Overview
@@ -138,3 +146,36 @@ or, for 400 validation errors:
 3. Wire up one happy-path call from the matching skill.
 4. Add error handling using [`venice-errors`](../venice-errors/SKILL.md) (402, 422, 429).
 5. Hook up observability via `X-Balance-Remaining` / `/billing/usage` / `/x402/transactions`.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй venice-api-overview.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй venice-api-overview.
+Реши задачу в области «venice api overview» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

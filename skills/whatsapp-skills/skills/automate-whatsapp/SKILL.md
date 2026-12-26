@@ -1,6 +1,10 @@
 ---
 name: automate-whatsapp
 description: "Build WhatsApp automations with Kapso workflows: configure WhatsApp triggers, edit workflow graphs, manage executions, deploy functions, and use databases/integrations for state. Use when automating WhatsApp conversations and event handling."
+version: 1.0.0
+tags: [automate, whatsapp, ai-skill]
+trigger: automate-whatsapp, automate, whatsapp
+tools: []
 ---
 
 # Automate WhatsApp
@@ -354,3 +358,27 @@ Other references:
 |scripts/lib/workflows:{args.js,kapso-api.js,result.js}
 ```
 <!-- FILEMAP:END -->
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй automate-whatsapp.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |
+| `references/` | Справочные материалы (по требованию) |
+| `assets/` | Ресурсы и шаблоны |

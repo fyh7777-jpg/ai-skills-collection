@@ -1,7 +1,13 @@
 ---
 name: review-pr
-description: Comprehensive pull request review using specialized agents
+description: >
+  Comprehensive pull request review using specialized agents. Use when the
+  user asks for review pr or mentions review, pr.
 argument-hint: "[review-aspects] [--min-impact critical|high|medium|medium-low|low]"
+version: 1.0.0
+tags: [review, pr, ai-skill]
+trigger: review-pr, review, pr
+tools: []
 ---
 
 # Pull Request Review Instructions
@@ -279,3 +285,24 @@ Do not post any comments. Simply report to the user that no issues were found.
 ## Remember
 
 The goal is to catch bugs and security issues, improve code quality while maintaining development velocity, not to enforce perfection. Be thorough but pragmatic, focus on what matters for code safety and maintainability.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй review-pr.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

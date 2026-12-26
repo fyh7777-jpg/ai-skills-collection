@@ -1,6 +1,13 @@
 ---
-name: Portfolio Case Study Writer
-description: Transform resume bullets into detailed portfolio case studies
+name: portfolio-case-study-writer
+description: >
+  Transform resume bullets into detailed portfolio case studies. Use when the
+  user asks for portfolio case study writer or mentions portfolio, case,
+  study, writer.
+version: 1.0.0
+tags: [portfolio, case, study, ai-skill]
+trigger: portfolio-case-study-writer, portfolio, case, study, writer
+tools: []
 ---
 
 # Portfolio Case Study Writer
@@ -367,3 +374,24 @@ When creating a case study:
 - ✅ Appropriate length (3-10 min read)
 - ✅ Proofread and polished
 - ✅ Can discuss in detail in interview
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй portfolio-case-study-writer.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

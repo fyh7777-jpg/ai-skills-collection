@@ -14,6 +14,10 @@ scenarios:
   - "I'm validating a new product idea with a 2-week deadline and cold outreach only"
   - "I want to understand why users aren't activating on our core feature"
 estimated_time: "15-20 min"
+version: 1.0.0
+tags: [discovery, interview, prep, ai-skill]
+trigger: discovery-interview-prep, discovery, interview, prep
+tools: []
 ---
 
 
@@ -408,3 +412,24 @@ You'll know these interviews are successful if:
 **Suggested filename:** `discovery-interview-prep.md`
 **Suggested placement:** `/skills/interactive/`
 **Dependencies:** Uses `problem-statement.md`, `proto-persona.md`, `jobs-to-be-done.md`
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй discovery-interview-prep.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

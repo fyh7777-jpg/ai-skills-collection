@@ -1,6 +1,10 @@
 ---
-name: ExtractWisdom
+name: extract-wisdom
 description: Content-adaptive wisdom extraction — detects what domains exist in content and builds custom sections (not static IDEAS/QUOTES). Produces tailored insight reports from videos, podcasts, articles. USE WHEN extract wisdom, analyze video, analyze podcast, extract insights, what's interesting, extract from YouTube, what did I miss, key takeaways.
+version: 1.0.0
+tags: [ExtractWisdom, ai-skill]
+trigger: extractwisdom
+tools: []
 ---
 
 ## Customization
@@ -227,3 +231,24 @@ Before delivering output, verify:
 - [ ] No inventory sections (just listing facts without insight)
 - [ ] "If You Only Have 2 Minutes" bullets are each under 20 words
 - [ ] Reading the output makes you want to consume the original content
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй extract-wisdom.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

@@ -7,6 +7,10 @@ description: >
   (3) Drill weak areas identified in previous sessions,
   (4) Check their learning progress or dashboard,
   or says things like "quiz me", "test me", "let's study", "/tutor", "학습", "퀴즈", "평가".
+version: 1.0.0
+tags: [tutor, ai-skill]
+trigger: tutor
+tools: []
 ---
 
 # Tutor Skill
@@ -164,3 +168,25 @@ Create per area when first question is asked. Example:
 - Randomize correct answer position
 - After grading, ALWAYS update both concept file AND dashboard
 - Communicate in user's language
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй tutor.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |

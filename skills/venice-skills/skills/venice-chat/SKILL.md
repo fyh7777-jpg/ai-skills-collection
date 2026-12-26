@@ -1,6 +1,16 @@
 ---
 name: venice-chat
-description: Call POST /chat/completions on Venice. Covers the OpenAI-compatible request shape, Venice-only venice_parameters (web search, E2EE, characters, thinking control, X search), multimodal inputs (images/audio/video), tool calls, reasoning controls, streaming, prompt caching, structured output, and model feature suffixes.
+description: >
+  Call POST /chat/completions on Venice. Covers the OpenAI-compatible request
+  shape, Venice-only venice_parameters (web search, E2EE, characters, thinking
+  control, X search), multimodal inputs (images/audio/video), tool calls,
+  reasoning controls, streaming, prompt caching, structured output, and model
+  feature suffixes. Use when the user asks for venice chat or mentions venice,
+  chat.
+version: 1.0.0
+tags: [venice, chat, ai-skill]
+trigger: venice-chat, venice, chat
+tools: []
 ---
 
 # Venice Chat Completions
@@ -275,3 +285,24 @@ When `enable_web_search` is `"auto"` or `"on"`, the response includes `venice_pa
 - For multi-turn with tools on Claude Opus 4.7, GPT-5.4 Pro, and similar, always round-trip `reasoning_details` unchanged.
 - `parallel_tool_calls: true` means you MUST be prepared to execute several tools in parallel before sending a single `tool`-role reply chain.
 - `character_slug` **replaces** the default Venice system prompt. Combine with `include_venice_system_prompt: false` for total control.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй venice-chat.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

@@ -12,6 +12,10 @@ scenarios:
   - "Should we raise prices 15% for new customers next quarter?"
   - "Evaluate a new premium tier for our SaaS product"
   - "Help me assess whether an annual discount will improve revenue"
+version: 1.0.0
+tags: [finance, based, pricing, ai-skill]
+trigger: finance-based-pricing-advisor, finance, based, pricing, advisor
+tools: []
 ---
 
 
@@ -761,3 +765,24 @@ For topics NOT covered here, see future `pricing-strategy-suite`:
 ### Provenance
 - Adapted from `research/finance/Finance_For_PMs.Putting_It_Together_Synthesis.md` (Decision Framework #3)
 - Pricing scenarios from `research/finance/Finance for Product Managers.md`
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй finance-based-pricing-advisor.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

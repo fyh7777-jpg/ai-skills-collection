@@ -12,6 +12,10 @@ scenarios:
   - "Should we keep investing in paid LinkedIn ads for enterprise leads?"
   - "Compare content marketing, outbound email, and partner referrals as acquisition channels"
   - "Help me decide whether to scale or kill our webinar acquisition channel"
+version: 1.0.0
+tags: [acquisition, channel, advisor, ai-skill]
+trigger: acquisition-channel-advisor, acquisition, channel, advisor
+tools: []
 ---
 
 
@@ -641,3 +645,24 @@ See `examples/` folder for sample conversation flows. Mini examples below:
 ### Provenance
 - Adapted from `research/finance/Finance_For_PMs.Putting_It_Together_Synthesis.md` (Decision Framework #2)
 - Channel economics from `research/finance/Finance for Product Managers.md`
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй acquisition-channel-advisor.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

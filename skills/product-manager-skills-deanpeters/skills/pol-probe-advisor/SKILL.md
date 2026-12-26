@@ -1,6 +1,10 @@
 ---
 name: pol-probe-advisor
-description: Select the right Proof of Life (PoL) probe based on hypothesis, risk, and resources. Use this to match the validation method to the real learning goal, not tooling comfort.
+description: >
+  Select the right Proof of Life (PoL) probe based on hypothesis, risk, and
+  resources. Use this to match the validation method to the real learning
+  goal, not tooling comfort. Use when the user asks for pol probe advisor or
+  mentions pol, probe, advisor.
 intent: >-
   Guide product managers through selecting the right **Proof of Life (PoL) probe** type (of 5 flavors) based on their hypothesis, risk, and available resources. Use this when you need to eliminate a specific risk or test a narrow hypothesis, but aren't sure which validation method to use. This interactive skill ensures you match the cheapest prototype to the harshest truth—not the prototype you're most comfortable building.
 type: interactive
@@ -12,6 +16,10 @@ scenarios:
   - "Which Proof of Life probe should I use to test demand for this idea?"
   - "Help me pick the right validation method for an onboarding hypothesis"
   - "I have a risky AI concept. What PoL probe should I run first?"
+version: 1.0.0
+tags: [pol, probe, advisor, ai-skill]
+trigger: pol-probe-advisor, pol, probe, advisor
+tools: []
 ---
 
 ## Purpose
@@ -490,3 +498,24 @@ If executives need a demo, build it *after* you've validated the hypothesis with
 - **Narrative:** Loom, Sora, Synthesia, PowerPoint
 - **Synthetic Data:** Synthea, DataStax LangFlow, Faker
 - **Vibe-Coded:** ChatGPT Canvas, Replit, Airtable, Carrd
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй pol-probe-advisor.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

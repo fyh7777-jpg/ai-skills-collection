@@ -6,6 +6,10 @@ description: >
   "It might be worth considering..."). Each comment is direct: location, the issue, a concrete fix.
   Use when user says "humanize review", "de-slop PR comment", "make this feedback sound human",
   "review this PR", "code review", "/review", "/unslop-review". Auto-triggers when reviewing PRs.
+version: 1.0.0
+tags: [unslop, review, ai-skill]
+trigger: unslop-review, unslop, review
+tools: []
 ---
 
 # Unslop Review
@@ -88,3 +92,17 @@ If the change is solid and you have nothing concrete: `LGTM` on its own line. No
 - Comments only. No commits, no `git push`, no auto-approve, no linter runs.
 - Output is paste-ready: one comment per line, or a clearly separated list.
 - Severity must be honest. Don't downgrade a `bug` to a `nit` to soften the message.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй unslop-review.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

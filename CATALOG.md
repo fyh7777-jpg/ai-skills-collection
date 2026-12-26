@@ -83,7 +83,7 @@
 - `anti-pua` (leaf) — 识别和分析PUA（Pickup… → `skills/anti-pua/SKILL.md`
 - `beautiful-prose` (leaf) — A hard-edged writing style contract for timeless, forceful English prose without modern AI tics. Use when users ask for prose… → `skills/beautiful-prose/SKILL.md`
 - `blog-writer` (leaf) — This skill should be used when writing blog posts, articles, or long-form content in the writer's distinctive writing style.… → `skills/blog-writer/SKILL.md`
-- `claude-speed-reader` (bundle, вложенных: 1) — Bundle of 1 nested skills. speed: Launch RSVP speed reader for Use when user needs claude speed reader: open exactly one… → `skills/claude-speed-reader/SKILL.md`
+- `claude-speed-reader` (bundle, вложенных: 1) — Bundle of 1 nested skills. speed: Launch RSVP speed reader for text. Use when the user asks for speed or mentions Use when… → `skills/claude-speed-reader/SKILL.md`
 - `contentanalysis` (leaf, вложенных: 1) — Content extraction and analysis — wisdom extraction from videos, podcasts, articles, and YouTube. USE WHEN extract wisdom,… → `skills/contentanalysis/SKILL.md`
 - `gift-evaluator` (leaf) — The PRIMARY tool for Spring Festival gift analysis and social interaction generation. Use this skill when users upload photos… → `skills/gift-evaluator/SKILL.md`
 - `resume-skills` (bundle, вложенных: 27) — Bundle index: 27 nested skills (executive-resume-writer, interview-prep-generator, job-description-analyzer,… → `skills/resume-skills/SKILL.md`
@@ -172,26 +172,18 @@
 - `mcp-servers` (bundle) — Bundle index: 0 nested skills (). Use when the user needs one of these skills or mentions mcp servers: open exactly one nested… → `skills/mcp-servers/SKILL.md`
 - `mem0` (bundle, вложенных: 9) — Bundle index: 9 nested skills (mem0-mcp, mem0, memory-dream, memory-triage, mem0-cli, mem0-integrate…). Use when the user… → `skills/mem0/SKILL.md`
 
-## Длинные тела (≥500 строк, 17)
+## Длинные тела (≥500 строк, 9)
 
 Спека agentskills.io рекомендует <500 строк: кандидаты на вынос справочных разделов в `references/`.
 
 - `last30days` — 1699 строк → `skills/last30days/SKILL.md`
-- `web-reader` — 1168 строк → `skills/web-reader/SKILL.md`
-- `video-generation` — 1110 строк → `skills/video-generation/SKILL.md`
-- `pdf` — 953 строк → `skills/pdf/SKILL.md`
-- `video-understand` — 943 строк → `skills/video-understand/SKILL.md`
-- `web-search` — 940 строк → `skills/web-search/SKILL.md`
-- `market-research-reports` — 934 строк → `skills/market-research-reports/SKILL.md`
-- `image-edit` — 929 строк → `skills/image-edit/SKILL.md`
-- `llm` — 884 строк → `skills/llm/SKILL.md`
-- `image-understand` — 882 строк → `skills/image-understand/SKILL.md`
-- `marketing-mode` — 728 строк → `skills/marketing-mode/SKILL.md`
-- `nanobanana-ppt` — 719 строк → `skills/nanobanana-ppt/SKILL.md`
-- `email-marketing-bible` — 711 строк → `skills/email-marketing-bible/SKILL.md`
-- `linear-skill` — 706 строк → `skills/linear-skill/SKILL.md`
-- `seo-content-writer` — 684 строк → `skills/seo-content-writer/SKILL.md`
-- `humanizer` — 584 строк → `skills/humanizer/SKILL.md`
+- `pdf` — 761 строк → `skills/pdf/SKILL.md`
+- `market-research-reports` — 701 строк → `skills/market-research-reports/SKILL.md`
+- `video-generation` — 669 строк → `skills/video-generation/SKILL.md`
+- `web-reader` — 594 строк → `skills/web-reader/SKILL.md`
+- `llm` — 537 строк → `skills/llm/SKILL.md`
+- `seo-content-writer` — 537 строк → `skills/seo-content-writer/SKILL.md`
+- `humanizer` — 530 строк → `skills/humanizer/SKILL.md`
 - `postiz-agent` — 524 строк → `skills/postiz-agent/SKILL.md`
 
 ## Перегенерация

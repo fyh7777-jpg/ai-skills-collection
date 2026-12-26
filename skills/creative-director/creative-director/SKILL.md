@@ -14,6 +14,10 @@ description: >
   and ensure originality. Do not use for media planning, production budgeting,
   brand identity/logo design, copywriting final drafts, or market research data
   collection.
+version: 1.0.0
+tags: [creative, director, ai-skill]
+trigger: creative-director, creative, director
+tools: []
 ---
 
 # Creative Director
@@ -377,3 +381,27 @@ User: "Need 5 concepts for brand X social media posts"
 - **Insight is banal**: ask "does every marketer in the category know this?" If yes, dig deeper through Tension Spotting
 - **Can't improve above 8.5**: try a RESTART with a different HMW. Plateau = wrong problem framing
 - **Idea is hard to explain**: it's not an idea, it's a plan. Simplify to one sentence (Simplicity as Violence)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй creative-director.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |
+| `references/` | Справочные материалы (по требованию) |
+| `assets/` | Ресурсы и шаблоны |

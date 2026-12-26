@@ -1,17 +1,18 @@
 ---
 name: mem0-integrate
 description: >
-  Integrate Mem0 into an existing repository using a goal-driven, TDD pipeline.
-  Detects the repo's language automatically and asks the user to pick between
-  Mem0 Platform (managed) and Mem0 Open Source (self-hosted). Writes failing
-  tests before any implementation. Produces a local feature branch plus
-  `.mem0-integration/` artifacts consumed by the paired verification skill.
-  TRIGGER when: user says "integrate mem0", "add mem0 to this repo", "wire
-  mem0 into <repo>", or asks how to add memory to an existing project.
-  DO NOT TRIGGER when: the user wants general SDK usage (use skill:mem0),
-  CLI usage (use skill:mem0-cli), or Vercel AI SDK (use skill:mem0-vercel-ai-sdk).
-  After success, invoke skill:mem0-test-integration to verify in the same
-  workspace (loose coupling).
+  Integrate Mem0 into an existing repository using a goal-driven, TDD
+  pipeline. Detects the repo's language automatically and asks the user to
+  pick between Mem0 Platform (managed) and Mem0 Open Source (self-hosted).
+  Writes failing tests before any implementation. Produces a local feature
+  branch plus `.mem0-integration/` artifacts consumed by the paired
+  verification skill. TRIGGER when: user says "integrate mem0", "add mem0 to
+  this repo", "wire mem0 into ", or asks how to add memory to an existing
+  project. DO NOT TRIGGER when: the user wants general SDK usage (use
+  skill:mem0), CLI usage (use skill:mem0-cli), or Vercel AI SDK (use
+  skill:mem0-vercel-ai-sdk). After success, invoke skill:mem0-test-integration
+  to verify in the same workspace (loose coupling). Use when the user asks for
+  mem0 integrate or mentions mem0, integrate.
 license: Apache-2.0
 metadata:
   author: mem0ai
@@ -19,6 +20,10 @@ metadata:
   category: ai-memory
   tags: "memory, integration, tdd, platform, oss"
   mem0_tested_versions: "mem0ai (PyPI) >=2.0.0,<3.0.0; mem0ai (npm) >=3.0.0,<4.0.0"
+version: 1.0.0
+tags: [mem0, integrate, ai-skill]
+trigger: mem0-integrate, mem0, integrate, .mem0-integration/
+tools: []
 ---
 
 # mem0-integrate
@@ -618,3 +623,25 @@ written outside this directory and the repo's source tree.
 - Provider selection beyond the default LLM for OSS. If they need a custom
   LLM / embedder / vector store, route to `components/*` docs and re-run
   step 4 with the new key.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй mem0-integrate.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `README.md` | Описание пакета |

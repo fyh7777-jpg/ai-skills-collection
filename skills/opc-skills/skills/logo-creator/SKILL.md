@@ -1,6 +1,10 @@
 ---
 name: logo-creator
 description: Create logos using AI image generation. Discuss style/ratio, generate variations, iterate with user feedback, crop, remove background, and export as SVG. Use when user wants to create a logo, icon, favicon, brand mark, mascot, emblem, or design a logo.
+version: 1.0.0
+tags: [logo, creator, ai-skill]
+trigger: logo-creator, logo, creator
+tools: []
 ---
 
 # Logo Creator Skill
@@ -206,3 +210,26 @@ Letter "{letter}" logo, modern typography, {style} design, {colors}, clean profe
 
 - [references/styles.md](./references/styles.md) - Logo style guide with prompt examples
 - [examples/opc-logo-creation.md](./examples/opc-logo-creation.md) - Full example conversation
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй logo-creator.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |
+| `references/` | Справочные материалы (по требованию) |

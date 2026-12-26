@@ -1,6 +1,13 @@
 ---
-name: Academic CV Builder
-description: Format CVs for academic positions with publications, grants, and teaching
+name: academic-cv-builder
+description: >
+  Format CVs for academic positions with publications, grants, and teaching.
+  Use when the user asks for academic cv builder or mentions academic, cv,
+  builder.
+version: 1.0.0
+tags: [academic, cv, builder, ai-skill]
+trigger: academic-cv-builder, academic, cv, builder
+tools: []
 ---
 
 # Academic CV Builder
@@ -419,3 +426,36 @@ When creating an academic CV:
 - ✅ Reverse chronological order (usually)
 - ✅ No unexplained gaps
 - ✅ Updated within last 6 months
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй academic-cv-builder.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй academic-cv-builder.
+Реши задачу в области «academic cv builder» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

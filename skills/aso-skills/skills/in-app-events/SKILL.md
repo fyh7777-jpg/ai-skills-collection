@@ -3,6 +3,10 @@ name: in-app-events
 description: When the user wants to create, plan, or optimize App Store In-App Events — the event cards that appear on the Today tab, search results, and your product page. Use when the user mentions "in-app event", "App Store event", "event card", "Today tab", "live event", "challenge", "game event", "seasonal event card", or wants visibility beyond organic search. For general ASO, see aso-audit. For seasonal keyword strategy, see seasonal-aso.
 metadata:
   version: 1.0.0
+version: 1.0.0
+tags: [in, app, events, ai-skill]
+trigger: in-app-events, in, app, events
+tools: []
 ---
 
 # In-App Events
@@ -174,3 +178,24 @@ Week 4:  [Event name] — [type] — [dates]
 - `screenshot-optimization` — Apply same visual best practices to event images
 - `app-store-featured` — Events increase editorial feature eligibility
 - `retention-optimization` — Track re-engagement lift from events
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй in-app-events.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

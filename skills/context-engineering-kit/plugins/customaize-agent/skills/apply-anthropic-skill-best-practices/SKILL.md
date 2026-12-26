@@ -2,6 +2,10 @@
 name: apply-anthropic-skill-best-practices
 description: Comprehensive guide for skill development based on Anthropic's official best practices - use for complex skills requiring detailed structure
 argument-hint: Optional skill name or path to skill being reviewed
+version: 1.0.0
+tags: [apply, anthropic, skill, ai-skill]
+trigger: apply-anthropic-skill-best-practices, apply, anthropic, skill, best, practices
+tools: []
 ---
 
 # Anthropic's official skill authoring best practices
@@ -1019,3 +1023,24 @@ Before sharing a Skill, verify:
 - [ ] Tested with Haiku, Sonnet, and Opus
 - [ ] Tested with real usage scenarios
 - [ ] Team feedback incorporated (if applicable)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй apply-anthropic-skill-best-practices.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

@@ -1,6 +1,13 @@
 ---
-name: Career Changer Translator
-description: Translate skills from one industry to another, identify transferable skills
+name: career-changer-translator
+description: >
+  Translate skills from one industry to another, identify transferable skills.
+  Use when the user asks for career changer translator or mentions career,
+  changer, translator.
+version: 1.0.0
+tags: [career, changer, translator, ai-skill]
+trigger: career-changer-translator, career, changer, translator
+tools: []
 ---
 
 # Career Changer Translator
@@ -366,3 +373,24 @@ When helping a career changer:
 5. **Focus on value you bring** - your unique perspective is an asset
 6. **Address concerns proactively** - don't let them wonder "why"
 7. **Network in target field** - referrals help career changers most
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй career-changer-translator.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

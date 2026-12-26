@@ -14,6 +14,10 @@ metadata:
   repository: "https://github.com/PSPDFKit-labs/nutrient-agent-skill"
   compatibility: "Requires Python 3.10+, uv, and internet. Works with Claude Code, Codex CLI, Gemini CLI, OpenCode, Cursor, Windsurf, GitHub Copilot, Amp, or any Agent Skills-compatible product."
   short-description: "Generate, convert, assemble, OCR, redact, sign, archive, and optimize documents"
+version: 1.0.0
+tags: [nutrient, document, processing, ai-skill]
+trigger: nutrient-document-processing, nutrient, document, processing
+tools: []
 ---
 
 # Nutrient Document Processing
@@ -128,3 +132,38 @@ Read only what you need:
 - Restrict file access with `SANDBOX_PATH` to the minimum required working directory.
 - Before enabling MCP mode in production, verify package provenance and lock version.
 
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй nutrient-document-processing.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй nutrient-document-processing.
+Реши задачу в области «nutrient document processing» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |
+| `references/` | Справочные материалы (по требованию) |
+| `assets/` | Ресурсы и шаблоны |

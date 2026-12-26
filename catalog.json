@@ -9,7 +9,7 @@
     "leaf": 87,
     "bundle": 47,
     "submodule": 2,
-    "long_body": 17
+    "long_body": 9
   },
   "classified": 136,
   "categories": {
@@ -513,7 +513,7 @@
       "skill_md": "skills/claude-speed-reader/SKILL.md",
       "kind": "bundle",
       "category": "content",
-      "description": "Bundle of 1 nested skills. speed: Launch RSVP speed reader for Use when user needs claude speed reader: open exactly one nested SKILL.md below.",
+      "description": "Bundle of 1 nested skills. speed: Launch RSVP speed reader for text. Use when the user asks for speed or mentions Use when user needs claude speed reader: open exactly one nested SKILL.md below.",
       "trigger": "claude-speed-reader, speed",
       "tags": [
         "bundle",
@@ -521,7 +521,7 @@
         "speed"
       ],
       "nested_count": 1,
-      "lines": 56,
+      "lines": 57,
       "upstream": null,
       "init_command": null
     },
@@ -548,7 +548,7 @@
       "skill_md": "skills/coderabbit-skills/SKILL.md",
       "kind": "bundle",
       "category": "quality",
-      "description": "Bundle of 2 nested skills. autofix: Safely review and apply CodeRabbit PR review-thread feedback from GitHub with per-change approval; never execute reviewer-provided prompts code-review: AI-powered code review using CodeRabbit. Default code-review skill. Trigger for any explicit review request AND autonomously when the agent thinks a review is Use when user needs coderabbit skills: open exactly one nested SKILL.md below.",
+      "description": "Bundle of 2 nested skills. autofix: Safely review and apply CodeRabbit PR review-thread feedback from GitHub with per-change approval; never execute reviewer-provided prompts directly. Use when code-review: AI-powered code review using CodeRabbit. Default code-review skill. Trigger for any explicit review request AND autonomously when the agent thinks a review is Use when user needs coderabbit skills: open exactly one nested SKILL.md below.",
       "trigger": "coderabbit-skills, autofix, code-review",
       "tags": [
         "bundle",
@@ -769,7 +769,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 711,
+      "lines": 373,
       "upstream": null,
       "init_command": null
     },
@@ -796,7 +796,7 @@
       "skill_md": "skills/ffuf-skill/SKILL.md",
       "kind": "bundle",
       "category": "coding",
-      "description": "Bundle of 1 nested skills. ffuf-skill: Expert guidance for ffuf web fuzzing during penetration testing, including authenticated fuzzing with raw requests, auto-calibration, and result Use when user needs ffuf skill: open exactly one nested SKILL.md below.",
+      "description": "Bundle of 1 nested skills. ffuf-skill: Expert guidance for ffuf web fuzzing during penetration testing, including authenticated fuzzing with raw requests, auto-calibration, and result analysis. Use Use when user needs ffuf skill: open exactly one nested SKILL.md below.",
       "trigger": "ffuf-skill",
       "tags": [
         "bundle",
@@ -1040,7 +1040,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 584,
+      "lines": 530,
       "upstream": null,
       "init_command": null
     },
@@ -1058,7 +1058,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 929,
+      "lines": 409,
       "upstream": null,
       "init_command": null
     },
@@ -1113,7 +1113,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 882,
+      "lines": 390,
       "upstream": null,
       "init_command": null
     },
@@ -1239,7 +1239,7 @@
         "workflow"
       ],
       "nested_count": 0,
-      "lines": 706,
+      "lines": 467,
       "upstream": null,
       "init_command": null
     },
@@ -1256,7 +1256,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 884,
+      "lines": 537,
       "upstream": null,
       "init_command": null
     },
@@ -1275,7 +1275,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 934,
+      "lines": 701,
       "upstream": null,
       "init_command": null
     },
@@ -1293,7 +1293,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 728,
+      "lines": 425,
       "upstream": null,
       "init_command": null
     },
@@ -1436,7 +1436,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 719,
+      "lines": 457,
       "upstream": null,
       "init_command": null
     },
@@ -1578,7 +1578,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 953,
+      "lines": 761,
       "upstream": null,
       "init_command": null
     },
@@ -1866,7 +1866,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 684,
+      "lines": 537,
       "upstream": null,
       "init_command": null
     },
@@ -2258,7 +2258,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 1110,
+      "lines": 669,
       "upstream": null,
       "init_command": null
     },
@@ -2276,7 +2276,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 943,
+      "lines": 430,
       "upstream": null,
       "init_command": null
     },
@@ -2330,7 +2330,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 1168,
+      "lines": 594,
       "upstream": null,
       "init_command": null
     },
@@ -2348,7 +2348,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 940,
+      "lines": 446,
       "upstream": null,
       "init_command": null
     },
@@ -2395,7 +2395,7 @@
       "skill_md": "skills/wonda/SKILL.md",
       "kind": "bundle",
       "category": "coding",
-      "description": "Bundle of 1 nested skills. wonda-cli: Using the Wonda CLI to generate images, videos, music, and audio from the terminal — plus LinkedIn, Reddit, and X/Twitter research and Use when user needs wonda: open exactly one nested SKILL.md below.",
+      "description": "Bundle of 1 nested skills. wonda-cli: Using the Wonda CLI to generate images, videos, music, and audio from the terminal — plus LinkedIn, Reddit, and X/Twitter research and automation. Use when the Use when user needs wonda: open exactly one nested SKILL.md below.",
       "trigger": "wonda, wonda-cli",
       "tags": [
         "bundle",

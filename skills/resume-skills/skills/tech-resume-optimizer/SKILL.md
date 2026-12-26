@@ -1,6 +1,12 @@
 ---
-name: Tech Resume Optimizer
-description: Optimize resumes for software engineering, PM, and technical roles
+name: tech-resume-optimizer
+description: >
+  Optimize resumes for software engineering, PM, and technical roles. Use when
+  the user asks for tech resume optimizer or mentions tech, resume, optimizer.
+version: 1.0.0
+tags: [tech, resume, optimizer, ai-skill]
+trigger: tech-resume-optimizer, tech, resume, optimizer
+tools: []
 ---
 
 # Tech Resume Optimizer
@@ -368,3 +374,24 @@ Remember: Your resume must pass ATS AND impress technical recruiters.
 - Include metrics and scale
 - Demonstrate problem-solving
 - Show you understand systems
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй tech-resume-optimizer.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

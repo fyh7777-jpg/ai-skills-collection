@@ -3,6 +3,10 @@ name: competitor-tracking
 description: When the user wants to monitor competitor apps on an ongoing basis — tracking metadata changes, keyword shifts, screenshot updates, rating trends, or new features. Use when the user mentions "competitor monitoring", "track competitors", "competitor alert", "competitor changed their title", "watch a competitor app", "competitor weekly report", "competitive intelligence", or "what changed in competitor's listing". For a one-time deep competitive analysis, see competitor-analysis. For market-wide chart movements, see market-movers.
 metadata:
   version: 1.0.0
+version: 1.0.0
+tags: [competitor, tracking, ai-skill]
+trigger: competitor-tracking, competitor, tracking
+tools: []
 ---
 
 # Competitor Tracking
@@ -183,3 +187,36 @@ The agent will use `get_app`, `get_app_keywords`, `get_app_reviews` to produce t
 - `market-movers` — Catch chart-level competitor movements automatically
 - `apple-search-ads` — Respond to competitor keyword moves with ASA bids
 - `aso-audit` — Run on yourself after finding competitive gaps
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй competitor-tracking.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй competitor-tracking.
+Реши задачу в области «competitor tracking» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

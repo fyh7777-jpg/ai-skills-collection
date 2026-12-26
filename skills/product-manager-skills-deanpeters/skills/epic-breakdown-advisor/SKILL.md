@@ -12,6 +12,10 @@ scenarios:
   - "Break this onboarding epic into smaller user stories"
   - "Help me split a large reporting feature before sprint planning"
   - "Which story-splitting pattern should I use for this admin workflow epic?"
+version: 1.0.0
+tags: [epic, breakdown, advisor, ai-skill]
+trigger: epic-breakdown-advisor, epic, breakdown, advisor
+tools: []
 ---
 
 
@@ -663,3 +667,24 @@ Work through patterns in order. For each pattern, ask "Does this apply?"
 **Suggested filename:** `epic-breakdown-advisor.md`
 **Suggested placement:** `/skills/interactive/`
 **Dependencies:** Uses `user-story-splitting.md`, `user-story.md`, `epic-hypothesis.md`
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй epic-breakdown-advisor.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

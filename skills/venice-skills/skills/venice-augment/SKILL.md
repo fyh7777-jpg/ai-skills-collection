@@ -1,6 +1,17 @@
 ---
 name: venice-augment
-description: Venice augmentation endpoints for agent pipelines. Covers POST /augment/text-parser (extract text from PDF/DOCX/XLSX/plain text, multipart, up to 25MB, JSON or plain text response), POST /augment/scrape (fetch a URL and return markdown; blocks X/Reddit), and POST /augment/search (Brave ZDR or anonymized Google; structured title/url/content/date results, up to 20 per query). Privacy (zero data retention), rate limits, and error shapes.
+description: >
+  Venice augmentation endpoints for agent pipelines. Covers POST
+  /augment/text-parser (extract text from PDF/DOCX/XLSX/plain text, multipart,
+  up to 25MB, JSON or plain text response), POST /augment/scrape (fetch a URL
+  and return markdown; blocks X/Reddit), and POST /augment/search (Brave ZDR
+  or anonymized Google; structured title/url/content/date results, up to 20
+  per query). Privacy (zero data retention), rate limits, and error shapes.
+  Use when the user asks for venice augment or mentions venice, augment.
+version: 1.0.0
+tags: [venice, augment, ai-skill]
+trigger: venice-augment, venice, augment
+tools: []
 ---
 
 # Venice Augment (text parse / scrape / search)
@@ -156,3 +167,24 @@ curl -X POST https://api.venice.ai/api/v1/augment/search \
 - **Research agent** — `/augment/search` → parallel `/augment/scrape` → `/chat/completions` with all markdown bodies.
 - **Data extraction** — XLSX via text-parser surfaces tab-delimited cell data you can then pipe to a model with `response_format: { type: "json_schema", ... }`.
 - **Citation pipeline** — Use `/augment/search` to pick sources, then give the chat model `venice_parameters.enable_web_citations: true` for inline `[n]` marks.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй venice-augment.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

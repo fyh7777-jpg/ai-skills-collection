@@ -1,8 +1,15 @@
 ---
 name: attach-review-to-pr
-description: Add line-specific review comments to pull requests using GitHub CLI API
+description: >
+  Add line-specific review comments to pull requests using GitHub CLI API. Use
+  when the user asks for attach review to pr or mentions attach, review, to,
+  pr.
 argument-hint: PR number or URL (optional - can work with current branch)
 allowed-tools: Bash(gh api:*), Bash(gh auth:*), Bash(gh pr:*), mcp__github_inline_comment__create_inline_comment
+version: 1.0.0
+tags: [attach, review, to, ai-skill]
+trigger: attach-review-to-pr, attach, review, to, pr
+tools: []
 ---
 
 # How to Attach Line-Specific Review Comments to Pull Requests
@@ -509,3 +516,24 @@ Creates a review with optional line-specific comments.
 - `side` (string, required): "LEFT" or "RIGHT"
 - `start_line` (integer, optional): Start line for multi-line
 - `start_side` (string, optional): Start side for multi-line
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй attach-review-to-pr.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

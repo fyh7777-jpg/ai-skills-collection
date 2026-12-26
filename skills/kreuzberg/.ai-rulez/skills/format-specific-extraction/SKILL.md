@@ -1,7 +1,13 @@
 ---
 name: format-specific-extraction
-description: "Format-specific document extraction workflows"
+description: >
+  Format-specific document extraction workflows. Use when the user asks for
+  format specific extraction or mentions format, specific, extraction.
 priority: high
+version: 1.0.0
+tags: [format, specific, extraction, ai-skill]
+trigger: format-specific-extraction, format, specific, extraction
+tools: []
 ---
 
 # Format-Specific Extraction Workflows
@@ -76,3 +82,36 @@ See: `extraction/email.rs`, `extractors/email.rs`
 5. Feature-gate if optional: `#[cfg(feature = "my-format")]`
 6. Apply security validators for user content
 7. Add tests with fixture files
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй format-specific-extraction.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй format-specific-extraction.
+Реши задачу в области «format specific extraction» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

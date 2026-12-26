@@ -1,6 +1,15 @@
 ---
 name: venice-video
-description: Generate and transcribe videos via Venice. Covers the async /video/quote + /video/queue + /video/retrieve + /video/complete loop, text-to-video, image-to-video, video-to-video (upscale), audio input, reference images, scene and element support, plus /video/transcriptions for YouTube URLs.
+description: >
+  Generate and transcribe videos via Venice. Covers the async /video/quote +
+  /video/queue + /video/retrieve + /video/complete loop, text-to-video,
+  image-to-video, video-to-video (upscale), audio input, reference images,
+  scene and element support, plus /video/transcriptions for YouTube URLs. Use
+  when the user asks for venice video or mentions venice, video.
+version: 1.0.0
+tags: [venice, video, ai-skill]
+trigger: venice-video, venice, video
+tools: []
 ---
 
 # Venice Video
@@ -222,3 +231,36 @@ async function waitForVideo(model: string, queueId: string, downloadUrl?: string
 - `reference_image_urls[]` is capped at 9 entries, `elements[]` at 4, `scene_image_urls[]` at 4. Over-limit is `400`.
 - `data:` URLs count toward payload size; large base64 videos may trip `413` — prefer hosted URLs.
 - `/video/transcriptions` is YouTube-URL-only; it does not accept arbitrary video uploads (use ffmpeg to strip audio, then `/audio/transcriptions`).
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй venice-video.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй venice-video.
+Реши задачу в области «venice video» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

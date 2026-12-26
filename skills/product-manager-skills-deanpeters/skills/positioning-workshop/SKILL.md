@@ -12,6 +12,10 @@ scenarios:
   - "Help me run a positioning workshop for our B2B analytics product"
   - "Our messaging feels generic. Facilitate a positioning session."
   - "We need to define who we serve and why we're different"
+version: 1.0.0
+tags: [positioning, workshop, ai-skill]
+trigger: positioning-workshop, positioning, workshop
+tools: []
 ---
 
 
@@ -422,3 +426,24 @@ Acme Workflows is a no-code automation platform for small business owners that r
 **Suggested filename:** `positioning-workshop.md`
 **Suggested placement:** `/skills/interactive/`
 **Dependencies:** Uses `positioning-statement.md`, references `proto-persona.md`, `jobs-to-be-done.md`, `problem-statement.md`
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй positioning-workshop.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

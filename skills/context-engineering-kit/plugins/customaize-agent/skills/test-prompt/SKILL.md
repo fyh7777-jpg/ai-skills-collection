@@ -1,6 +1,10 @@
 ---
 name: test-prompt
 description: Use when creating or editing any prompt (commands, hooks, skills, subagent instructions) to verify it produces desired behavior - applies RED-GREEN-REFACTOR cycle to prompt engineering using subagents for isolated testing
+version: 1.0.0
+tags: [test, prompt, ai-skill]
+trigger: test-prompt, test, prompt
+tools: []
 ---
 
 # Testing Prompts With Subagents
@@ -712,3 +716,24 @@ If you wouldn't write code without tests, don't write prompts without testing th
 RED-GREEN-REFACTOR for prompts works exactly like RED-GREEN-REFACTOR for code.
 
 **Always use fresh subagents via Task tool for isolated, reproducible testing.**
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй test-prompt.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

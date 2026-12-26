@@ -1,6 +1,17 @@
 ---
 name: venice-crypto-rpc
-description: Use Venice as a pay-per-call JSON-RPC proxy to 20+ EVM and Starknet networks. Covers GET /crypto/rpc/networks, POST /crypto/rpc/{network}, the 1×/2×/4× method-tier pricing model, per-minute + 24-hour credit rate limits, idempotency keys for safe retries, single vs batch requests, and the unsupported stateful/WebSocket methods (eth_subscribe, eth_newFilter, etc.).
+description: >
+  Use Venice as a pay-per-call JSON-RPC proxy to 20+ EVM and Starknet
+  networks. Covers GET /crypto/rpc/networks, POST /crypto/rpc/{network}, the
+  1×/2×/4× method-tier pricing model, per-minute + 24-hour credit rate limits,
+  idempotency keys for safe retries, single vs batch requests, and the
+  unsupported stateful/WebSocket methods (eth_subscribe, eth_newFilter, etc.).
+  Use when the user asks for venice crypto rpc or mentions venice, crypto,
+  rpc.
+version: 1.0.0
+tags: [venice, crypto, rpc, ai-skill]
+trigger: venice-crypto-rpc, venice, crypto, rpc
+tools: []
 ---
 
 # Venice Crypto RPC (JSON-RPC proxy)
@@ -166,3 +177,36 @@ Concurrent-call collisions on the per-user mutex also return `429`. Retry with j
 - **Wallet-based (x402) RPC** — Pay per RPC call with USDC on Base. Use the SIWE header; a `402` indicates low credit and carries structured top-up instructions.
 - **Cost tracking** — Log `X-Venice-RPC-Credits` and `X-Venice-RPC-Cost-USD` per request; aggregate by `method` to see where credits go.
 - **Safe transaction submission** — Always include an `Idempotency-Key` on `eth_sendRawTransaction`. The proxy then guarantees exactly-once semantics within 24 hours.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй venice-crypto-rpc.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй venice-crypto-rpc.
+Реши задачу в области «venice crypto rpc» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

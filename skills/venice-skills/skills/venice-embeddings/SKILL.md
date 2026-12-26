@@ -1,6 +1,15 @@
 ---
 name: venice-embeddings
-description: Call POST /embeddings on Venice. Covers request shape (input, model, encoding_format, dimensions, user), OpenAI compatibility, response compression (gzip/br), and practical usage for retrieval, clustering, and RAG.
+description: >
+  Call POST /embeddings on Venice. Covers request shape (input, model,
+  encoding_format, dimensions, user), OpenAI compatibility, response
+  compression (gzip/br), and practical usage for retrieval, clustering, and
+  RAG. Use when the user asks for venice embeddings or mentions venice,
+  embeddings.
+version: 1.0.0
+tags: [venice, embeddings, ai-skill]
+trigger: venice-embeddings, venice, embeddings
+tools: []
 ---
 
 # Venice Embeddings
@@ -127,3 +136,36 @@ Always pin the model ID — cosine distances are **not** comparable across diffe
 - `input` must not be empty; Venice rejects empty strings with `400`.
 - Whether the returned vectors are L2-normalized depends on the model — verify with `Math.hypot(...v) ≈ 1` before assuming.
 - For RAG, store `model` alongside the vector so you can re-embed on upgrade.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй venice-embeddings.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй venice-embeddings.
+Реши задачу в области «venice embeddings» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

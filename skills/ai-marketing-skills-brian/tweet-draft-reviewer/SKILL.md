@@ -1,6 +1,13 @@
 ---
 name: tweet-draft-reviewer
-description: Review tweet drafts in Claude Code against 8 voice rules. Scores 1-10, breaks down every rule, and rewrites anything that scores below 7.
+description: >
+  Review tweet drafts in Claude Code against 8 voice rules. Scores 1-10,
+  breaks down every rule, and rewrites anything that scores below 7. Use when
+  the user asks for tweet draft reviewer or mentions tweet, draft, reviewer.
+version: 1.0.0
+tags: [tweet, draft, reviewer, ai-skill]
+trigger: tweet-draft-reviewer, tweet, draft, reviewer
+tools: []
 ---
 
 # Tweet Draft Reviewer
@@ -236,3 +243,24 @@ Need rewrite (<7): 2
 - No external APIs — pure LLM reasoning for the review
 - Tweet drafts folder at `content/tweet-drafts/` (optional — direct paste always works)
 - Files in the drafts folder are marked `reviewed: true` to skip them in future scans
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй tweet-draft-reviewer.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

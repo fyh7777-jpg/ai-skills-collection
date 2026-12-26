@@ -18,6 +18,10 @@ scenarios:
   - "Design a product for travelers with flight anxiety"
   - "What would you build next for DoorDash?"
 estimated_time: "20-30 min"
+version: 1.0.0
+tags: [product, sense, interview, ai-skill]
+trigger: product-sense-interview-answer, product, sense, interview, answer
+tools: []
 ---
 
 ## Purpose
@@ -248,3 +252,24 @@ This kind of answer can sound energetic in the moment, but it signals weak PM ju
 - [`skills/opportunity-solution-tree/SKILL.md`](../opportunity-solution-tree/SKILL.md)
 - Lewis C. Lin, *Decode and Conquer*
 - Gayle Laakmann McDowell and Jackie Bavaro, *Cracking the PM Interview*
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй product-sense-interview-answer.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

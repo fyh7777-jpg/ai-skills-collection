@@ -18,6 +18,10 @@ hooks:
     - matcher: Bash(cdk deploy*)
       command: aws sts get-caller-identity --query Account --output text
       once: true
+version: 1.0.0
+tags: [aws, cdk, development, ai-skill]
+trigger: aws-cdk-development, aws, cdk, development
+tools: []
 ---
 
 # AWS CDK Development
@@ -279,3 +283,26 @@ This reference includes:
 ## GitHub Actions Integration
 
 When GitHub Actions workflow files exist in the repository, ensure all checks defined in `.github/workflows/` pass before committing. This prevents CI/CD failures and maintains code quality standards.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй aws-cdk-development.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |
+| `references/` | Справочные материалы (по требованию) |

@@ -1,7 +1,14 @@
 ---
 name: review-local-changes
-description: Comprehensive review of local uncommitted changes using specialized agents with code improvement suggestions
+description: >
+  Comprehensive review of local uncommitted changes using specialized agents
+  with code improvement suggestions. Use when the user asks for review local
+  changes or mentions review, local, changes.
 argument-hint: "[review-aspects] [--min-impact critical|high|medium|medium-low|low] [--json]"
+version: 1.0.0
+tags: [review, local, changes, ai-skill]
+trigger: review-local-changes, review, local, changes
+tools: []
 ---
 
 # Local Changes Review Instructions
@@ -336,3 +343,24 @@ When `--json` flag is set, output results in this JSON structure:
 The goal is to catch bugs and security issues, improve code quality while maintaining development velocity, not to enforce perfection. Be thorough but pragmatic, focus on what matters for code safety, maintainability, and continuous improvement.
 
 This review happens **before commit**, so it's a great opportunity to catch issues early and improve code quality proactively. However, don't block reasonable changes for minor style issues - those can be addressed in future iterations.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй review-local-changes.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

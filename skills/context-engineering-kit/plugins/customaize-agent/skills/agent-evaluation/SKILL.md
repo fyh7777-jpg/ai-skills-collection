@@ -1,6 +1,10 @@
 ---
 name: agent-evaluation
 description: Evaluate and improve Claude Code commands, skills, and agents. Use when testing prompt effectiveness, validating context engineering choices, or measuring improvement quality.
+version: 1.0.0
+tags: [agent, evaluation, ai-skill]
+trigger: agent-evaluation, agent, evaluation
+tools: []
 ---
 
 # Evaluation Methods for Claude Code Agents
@@ -1708,3 +1712,24 @@ What type of evaluation task?
 - All metrics within acceptable ranges
 - Monitor "Clarity" criterion - lower agreement may indicate need for rubric refinement
 ```
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй agent-evaluation.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

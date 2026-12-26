@@ -1,9 +1,15 @@
 ---
 name: youtube-summarizer
-description: Automatically fetch YouTube video transcripts, generate structured summaries, and send full transcripts to messaging platforms. Detects YouTube URLs and provides metadata, key insights, and downloadable transcripts.
+description: >
+  Automatically fetch YouTube video transcripts, generate structured
+  summaries, and send full transcripts to messaging platforms. Detects YouTube
+  URLs and provides metadata, key insights, and downloadable transcripts. Use
+  when the user asks for youtube summarizer or mentions youtube, summarizer.
 version: 2.0.0
 author: abe238
 tags: [youtube, transcription, summarization, video, telegram]
+trigger: youtube-summarizer, youtube, summarizer
+tools: []
 ---
 
 # YouTube Summarizer Skill
@@ -409,3 +415,25 @@ Issues or suggestions? Provide:
 
 **Built on MCP YouTube Transcript server (Android emulation for cloud reliability).**
 **Turn any YouTube video into structured, searchable knowledge in 20 seconds.**
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй youtube-summarizer.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `README.md` | Описание пакета |

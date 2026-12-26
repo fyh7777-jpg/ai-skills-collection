@@ -1,7 +1,13 @@
 ---
 name: add-task
-description: creates draft task file in .specs/tasks/draft/ with original user intent
+description: >
+  creates draft task file in .specs/tasks/draft/ with original user intent.
+  Use when the user asks for add task or mentions add, task.
 argument-hint: Task title or description (e.g., "Add validation to form inputs") [list of task files that this task depends on]
+version: 1.0.0
+tags: [add, task, ai-skill]
+trigger: add-task, add, task
+tools: []
 ---
 
 # Create Draft Task File
@@ -201,3 +207,24 @@ add dark mode to settings page
 
 // Will be filled in future stages by business analyst
 ```
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй add-task.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

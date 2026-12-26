@@ -7,6 +7,10 @@ allowed-tools:
   - Bash(claude mcp *)
   - Bash(cat *mcp.json*)
   - Bash(cat *claude.json*)
+version: 1.0.0
+tags: [aws, mcp, setup, ai-skill]
+trigger: aws-mcp-setup, aws, mcp, setup
+tools: []
 ---
 
 # AWS MCP Server Configuration Guide
@@ -179,3 +183,36 @@ After configuration, verify tools are available:
 | `AccessDenied` error | Missing IAM permissions | Add aws-mcp:* permissions to IAM policy |
 | `InvalidSignatureException` | Credential issue | Check `aws sts get-caller-identity` |
 | Tools not appearing | MCP not started | Restart your agent after config change |
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй aws-mcp-setup.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй aws-mcp-setup.
+Реши задачу в области «aws mcp setup» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

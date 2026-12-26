@@ -1,6 +1,13 @@
 ---
-name: Interview Prep Generator
-description: Generate STAR stories, practice questions, and talking points from resume
+name: interview-prep-generator
+description: >
+  Generate STAR stories, practice questions, and talking points from resume.
+  Use when the user asks for interview prep generator or mentions interview,
+  prep, generator.
+version: 1.0.0
+tags: [interview, prep, generator, ai-skill]
+trigger: interview-prep-generator, interview, prep, generator
+tools: []
 ---
 
 # Interview Prep Generator
@@ -373,3 +380,24 @@ For complete interview prep:
 8. ✅ Prepare logistics (outfit, route, tech check)
 9. ✅ Review the day before interview
 10. ✅ Send thank you notes after
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй interview-prep-generator.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

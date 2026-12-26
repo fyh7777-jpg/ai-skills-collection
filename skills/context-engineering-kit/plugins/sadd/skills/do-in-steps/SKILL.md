@@ -1,7 +1,14 @@
 ---
 name: do-in-steps
-description: Execute complex tasks through sequential sub-agent orchestration with intelligent model selection, meta-judge → LLM-as-a-judge verification
+description: >
+  Execute complex tasks through sequential sub-agent orchestration with
+  intelligent model selection, meta-judge → LLM-as-a-judge verification. Use
+  when the user asks for do in steps or mentions do, in, steps.
 argument-hint: Task description (e.g., "Refactor UserService class and update all consumers")
+version: 1.0.0
+tags: [do, in, steps, ai-skill]
+trigger: do-in-steps, do, in, steps
+tools: []
 ---
 
 # do-in-steps
@@ -1414,3 +1421,24 @@ IMPROVEMENTS:
 ```
 
 **Key Insight:** Complex tasks with dependencies benefit from sequential execution where each step operates in a fresh context while receiving only the relevant outputs from previous steps. **Per-step meta-judge evaluation specifications** ensure tailored evaluation criteria specific to each step's requirements, while running in parallel with implementation for speed. **External judge verification** catches blind spots that self-critique misses, while the **iteration loop** (reusing the same step's meta-judge spec) ensures quality before proceeding. This prevents both context pollution and error propagation.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй do-in-steps.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

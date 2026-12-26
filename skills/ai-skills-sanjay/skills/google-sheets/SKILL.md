@@ -9,6 +9,10 @@ license: Apache-2.0
 metadata:
   author: sanjay3290
   version: "1.0"
+version: 1.0.0
+tags: [google, sheets, ai-skill]
+trigger: google-sheets, google, sheets
+tools: []
 ---
 
 # Google Sheets
@@ -140,3 +144,26 @@ Tokens stored securely using the system keyring:
 Service name: `google-sheets-skill-oauth`
 
 Tokens automatically refresh when expired using Google's cloud function.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй google-sheets.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |
+| `README.md` | Описание пакета |

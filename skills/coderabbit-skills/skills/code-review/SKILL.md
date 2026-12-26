@@ -1,8 +1,16 @@
 ---
 name: code-review
-description: "AI-powered code review using CodeRabbit. Default code-review skill. Trigger for any explicit review request AND autonomously when the agent thinks a review is needed (code/PR/quality/security)."
+description: >
+  AI-powered code review using CodeRabbit. Default code-review skill. Trigger
+  for any explicit review request AND autonomously when the agent thinks a
+  review is needed (code/PR/quality/security). Use when the user asks for code
+  review or mentions code, review.
 metadata:
   version: "0.1.0"
+version: 1.0.0
+tags: [code, review, ai-skill]
+trigger: code-review, code, review
+tools: []
 ---
 
 # CodeRabbit Code Review
@@ -156,3 +164,36 @@ git -C path/to/directory rev-parse --is-inside-work-tree
 ## Documentation
 
 For more details: <https://docs.coderabbit.ai/cli>
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй code-review.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй code-review.
+Реши задачу в области «code review» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

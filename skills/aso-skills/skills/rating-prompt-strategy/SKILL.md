@@ -3,6 +3,10 @@ name: rating-prompt-strategy
 description: When the user wants to improve their app's star rating, increase ratings volume, optimize when and how they prompt users for a review, or recover from a bad rating period. Use when the user mentions "app rating", "star rating", "review prompt", "SKStoreReviewRequest", "In-App Review API", "ask for review", "low rating", "rating drop", "get more reviews", or "recover from 1-star". For responding to reviews, see review-management. For overall ASO health, see aso-audit.
 metadata:
   version: 1.0.0
+version: 1.0.0
+tags: [rating, prompt, strategy, ai-skill]
+trigger: rating-prompt-strategy, rating, prompt, strategy
+tools: []
 ---
 
 # Rating Prompt Strategy
@@ -182,3 +186,36 @@ Recovery plan (if rating < 4.0):
 - `onboarding-optimization` — Fix activation issues that drive 1-star reviews
 - `android-aso` — Play In-App Review API context
 - `retention-optimization` — Engaged users give better ratings
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй rating-prompt-strategy.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй rating-prompt-strategy.
+Реши задачу в области «rating prompt strategy» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

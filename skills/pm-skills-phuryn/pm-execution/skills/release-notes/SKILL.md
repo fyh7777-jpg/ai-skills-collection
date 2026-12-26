@@ -1,6 +1,10 @@
 ---
 name: release-notes
 description: "Generate user-facing release notes from tickets, PRDs, or changelogs. Creates clear, engaging summaries organized by category (new features, improvements, fixes). Use when writing release notes, creating changelogs, announcing product updates, or summarizing what shipped."
+version: 1.0.0
+tags: [release, notes, ai-skill]
+trigger: release-notes, release, notes
+tools: []
 ---
 
 ## Release Notes Generator
@@ -61,3 +65,24 @@ If the user provides files (JIRA exports, Linear tickets, PRDs, Git logs, or int
 5. **Adjust tone** to match the product's voice — professional for B2B, friendly for consumer, developer-focused for APIs.
 
 Save as a markdown document. If the user wants HTML or another format, convert accordingly.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй release-notes.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

@@ -12,6 +12,10 @@ scenarios:
   - "Help me run a journey mapping workshop for new customer onboarding"
   - "Map the experience of a buyer from trial signup to first value"
   - "Facilitate a workshop on the support journey for churn-risk customers"
+version: 1.0.0
+tags: [customer, journey, mapping, ai-skill]
+trigger: customer-journey-mapping-workshop, customer, journey, mapping, workshop
+tools: []
 ---
 
 
@@ -521,3 +525,24 @@ Pain Points:
 **Suggested filename:** `customer-journey-mapping-workshop.md`
 **Suggested placement:** `/skills/interactive/`
 **Dependencies:** Uses `customer-journey-map.md`, `proto-persona.md`, `problem-statement.md`, `jobs-to-be-done.md`
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй customer-journey-mapping-workshop.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

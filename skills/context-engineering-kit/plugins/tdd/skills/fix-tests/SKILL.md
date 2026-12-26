@@ -1,7 +1,13 @@
 ---
 name: fix-tests
-description: Systematically fix all failing tests after business logic changes or refactoring
+description: >
+  Systematically fix all failing tests after business logic changes or
+  refactoring. Use when the user asks for fix tests or mentions fix, tests.
 argument-hint: what tests or modules to focus on
+version: 1.0.0
+tags: [fix, tests, ai-skill]
+trigger: fix-tests, fix, tests
+tools: []
 ---
 
 # Fix Tests
@@ -108,3 +114,36 @@ Your task:
 6. Fix the test and verify it passes
 7. Iterate until test passes
 ```
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй fix-tests.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй fix-tests.
+Реши задачу в области «fix tests» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

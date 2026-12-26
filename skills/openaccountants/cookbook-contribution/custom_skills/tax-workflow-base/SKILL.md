@@ -1,6 +1,20 @@
 ---
 name: tax-workflow-base
-description: Workflow-only base skill for regulated-domain classification. Defines the three-state contract (clean / conservative-default-with-flag / refuse), the conservative-defaults principle, the citation discipline, the structured-question form, and the reviewer-attention output contract. Contains no tax content, no rates, no thresholds, no jurisdiction-specific rules. MUST be loaded alongside at least one content skill (e.g., classifying-tax-transactions) that supplies the actual rules and the current year's figures. Loading this skill alone is a configuration error and Claude must refuse to proceed.
+description: >
+  Workflow-only base skill for regulated-domain classification. Defines the
+  three-state contract (clean / conservative-default-with-flag / refuse), the
+  conservative-defaults principle, the citation discipline, the
+  structured-question form, and the reviewer-attention output contract.
+  Contains no tax content, no rates, no thresholds, no jurisdiction-specific
+  rules. MUST be loaded alongside at least one content skill (e.g.,
+  classifying-tax-transactions) that supplies the actual rules and the current
+  year's figures. Loading this skill alone is a configuration error and Claude
+  must refuse to proceed. Use when the user asks for tax workflow base or
+  mentions tax, workflow, base.
+version: 1.0.0
+tags: [tax, workflow, base, ai-skill]
+trigger: tax-workflow-base, tax, workflow, base
+tools: []
 ---
 
 # Tax Workflow Base
@@ -123,3 +137,36 @@ This skill is provided "AS IS", without warranty of any kind, express or implied
 The authors, contributors, distributors, and any party referenced by this skill assume **no liability whatsoever** for any direct, indirect, incidental, consequential, special, exemplary, or punitive damages arising from the use of, or inability to use, this skill or any output it produces — including but not limited to: incorrect classifications, missed deductions, incorrect tax positions, penalties, interest, audit costs, professional fees, or any other loss.
 
 The user assumes **all risk** associated with using this skill and any output it produces. Every output must be independently reviewed and signed off by a qualified human professional credentialed under the applicable jurisdiction's regulatory regime (e.g., Treasury Department Circular 230 for the United States — Enrolled Agent, CPA, or attorney) before any reliance, filing, or communication with a taxing authority. The reviewing professional, not this skill, is responsible for the final positions and the accuracy of any return or filing. Use of this skill constitutes acceptance of these terms.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй tax-workflow-base.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй tax-workflow-base.
+Реши задачу в области «tax workflow base» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

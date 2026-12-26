@@ -1,6 +1,10 @@
 ---
 name: banner-creator
 description: Create banners using AI image generation. Discuss format/style, generate variations, iterate with user feedback, crop to target ratio. Use when user wants to create a banner, header, hero image, cover image, GitHub banner, Twitter header, or readme banner.
+version: 1.0.0
+tags: [banner, creator, ai-skill]
+trigger: banner-creator, banner, creator
+tools: []
 ---
 
 # Banner Creator Skill
@@ -190,3 +194,26 @@ Generate at widest ratio, then crop:
 
 - [references/formats.md](./references/formats.md) - Common banner sizes by platform
 - [examples/opc-banner-creation.md](./examples/opc-banner-creation.md) - Full example conversation
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй banner-creator.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |
+| `references/` | Справочные материалы (по требованию) |
