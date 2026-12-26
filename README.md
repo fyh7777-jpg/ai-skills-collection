@@ -276,6 +276,4 @@ MIT — см. [LICENSE](LICENSE).
 
 См. [CONTRIBUTING.md](CONTRIBUTING.md) — как добавить новый навык, шаблон SKILL.md, quality checklist.
 
----
-
-*Создано в chat.a.ai (Z.ai) с помощью AI-агентской разработки. Полная логика — в [DEVELOPMENT.md](DEVELOPMENT.md).*
+Zai
