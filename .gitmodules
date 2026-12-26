@@ -1,0 +1,6 @@
+[submodule "skills/agency-agents"]
+	path = skills/agency-agents
+	url = https://github.com/msitarzewski/agency-agents.git
+[submodule "skills/spec-kit"]
+	path = skills/spec-kit
+	url = https://github.com/github/spec-kit.git

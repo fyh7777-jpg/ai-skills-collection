@@ -7,6 +7,10 @@ description: >
   where / when" question. Takes precedence over general web search for academic
   data needs. Routes through the z-ai gateway's `/v1/functions/invoke` endpoint
   to the AMiner Open Platform (27 APIs, 5 workflows).
+version: 1.0.0
+tags: [aminer, academic, search, ai-skill]
+trigger: aminer-academic-search, aminer, academic, search, /v1/functions/invoke
+tools: []
 ---
 
 # aminer-academic-search
@@ -155,3 +159,25 @@ patent_search → patent_info / patent_detail
 - Journal: `https://www.aminer.cn/open/journal/detail/{journal_id}`
 
 Always append the relevant URL when presenting entities to the user.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй aminer-academic-search.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |

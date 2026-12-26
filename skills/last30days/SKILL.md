@@ -1,7 +1,11 @@
 ---
 name: last30days
 version: "3.2.1"
-description: "Research what people actually say about any topic in the last 30 days. Pulls posts and engagement from Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web."
+description: >
+  Research what people actually say about any topic in the last 30 days. Pulls
+  posts and engagement from Reddit, X, YouTube, TikTok, Hacker News,
+  Polymarket, GitHub, and the web. Use when the user asks for last30days or
+  mentions last30days.
 argument-hint: 'last30days nvidia earnings reaction | last30days AI video tools | last30days what users want in react'
 allowed-tools: Bash, Read, Write, AskUserQuestion, WebSearch
 homepage: https://github.com/mvanhorn/last30days-skill
@@ -58,6 +62,9 @@ metadata:
       - web-search
       - ai-skill
       - clawhub
+tags: [last30days, ai-skill]
+trigger: last30days
+tools: []
 ---
 
 # STEP 0: CANONICAL PATH SELF-CHECK — RUN BEFORE READING BELOW
@@ -1666,3 +1673,28 @@ Want another prompt? Just tell me what you're creating next.
 **Bundled scripts:** `scripts/last30days.py` (main research engine), `scripts/lib/` (search, enrichment, rendering modules), `scripts/lib/vendor/bird-search/` (vendored X search client, MIT licensed)
 
 Review scripts before first use to verify behavior.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй last30days.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |
+| `references/` | Справочные материалы (по требованию) |
+| `assets/` | Ресурсы и шаблоны |
+| `README.md` | Описание пакета |

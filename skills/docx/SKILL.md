@@ -3,8 +3,18 @@ name: docx
 metadata:
   author: Z.AI
   version: "1.0"
-description: "Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. When GLM needs to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifying or editing content, (3) Working with tracked changes, (4) Adding comments, or any other document tasks"
+description: >
+  Comprehensive document creation, editing, and analysis with support for
+  tracked changes, comments, formatting preservation, and text extraction.
+  When GLM needs to work with professional documents (.docx files) for: (1)
+  Creating new documents, (2) Modifying or editing content, (3) Working with
+  tracked changes, (4) Adding comments, or any other document tasks. Use when
+  the user asks for docx or mentions docx.
 license: Proprietary. LICENSE.txt has complete terms
+version: 1.0.0
+tags: [docx, ai-skill]
+trigger: docx
+tools: []
 ---
 
 # DOCX Creation, Editing, and Analysis
@@ -199,3 +209,38 @@ See `references/chart-templates.md`.
 - **Poppler**: PDF to image (`pdftoppm`)
 - **defusedxml**: Secure XML parsing
 - **python-docx**: Simple comment operations
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй docx.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй docx.
+Реши задачу в области «docx» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |
+| `references/` | Справочные материалы (по требованию) |

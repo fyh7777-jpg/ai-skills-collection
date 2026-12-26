@@ -4,28 +4,25 @@ metadata:
   author: Z.AI
   version: "1.0"
 description: >
-  Professional chart and diagram creation skill. Covers all types of visual data
-  representation and structural diagrams:
-  - **Data charts**: bar charts, line charts, pie charts, scatter plots, heatmaps,
-    radar charts, candlestick charts, boxplots, histograms, area charts, waterfall charts,
-    regression plots, distribution plots, and statistical visualizations.
-  - **Structural diagrams**: flowcharts, mind maps, tree diagrams, org charts,
-    architecture diagrams, network/relationship graphs, ER diagrams, class diagrams,
-    Gantt charts, swimlane diagrams, and sequence diagrams.
-  - **Dashboards**: data dashboards, KPI panels, multi-chart compositions,
-    and interactive visualizations.
-  - **Design quality**: professional color systems, anti-overlap rules, layout optimization,
-    scene-based framework routing (matplotlib, seaborn, ECharts, D3.js, Mermaid, Playwright+CSS),
-    and publication-ready output.
-  Applies when the user wants to create, generate, draw, plot, visualize, or improve
-  any chart, graph, diagram, or dashboard. Also applies when the user asks for something
-  more polished, cleaner, or publication-ready.
-  NOT for: PDF document layout (use pdf skill), slide decks (use slides skill),
-  spreadsheets with embedded charts (use xlsx skill), AI image generation (use image_gen),
-  posters / infographics / creative cards (use pdf skill Creative pipeline).
-  FORBIDDEN: Using matplotlib/seaborn to draw mind maps, tree diagrams, org charts,
-  flowcharts, or any structural diagram. These MUST use Playwright+CSS.
+  Professional chart and diagram creation skill. Covers all types of visual
+  data representation and structural diagrams: - **Data charts**: bar charts,
+  line charts, pie charts, scatter plots, heatmaps, radar charts, candlestick
+  charts, boxplots, histograms, area charts, waterfall charts, regression
+  plots, distribution plots, and statistical visualizations. - **Structural
+  diagrams**: flowcharts, mind maps, tree diagrams, org charts, architecture
+  diagrams, network/relationship graphs, ER diagrams, class diagrams, Gantt
+  charts, swimlane diagrams, and sequence diagrams. - **Dashboards**: data
+  dashboards, KPI panels, multi-chart compositions, and interactive
+  visualizations. - **Design quality**: professional color systems,
+  anti-overlap rules, layout optimization, scene-based framework routing
+  (matplotlib, seaborn, ECharts, D3.js, Mermaid, Playwright+CSS), and
+  publication-ready output. Applies when the user wants to create, generate,
+  draw, plot, visualize, or improve any chart, graph,
 license: Proprietary. LICENSE.txt has complete terms
+version: 1.0.0
+tags: [charts, ai-skill]
+trigger: charts
+tools: []
 ---
 
 # Beautiful Charts
@@ -425,3 +422,37 @@ When building UI-style outputs (dashboards, panels), apply "Invisible Precision"
 - **Quiet UI**: Action buttons `opacity: 0` by default, `1` on hover. Only active elements get visual indicators.
 - **Numbers**: `font-variant-numeric: tabular-nums` for strict vertical alignment.
 - **Spacing**: `line-height: 1.625`, generous paragraph spacing.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй charts.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй charts.
+Реши задачу в области «charts» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |

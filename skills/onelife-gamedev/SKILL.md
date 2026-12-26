@@ -1,6 +1,10 @@
 ---
 name: onelife-gamedev
 description: Development skill for OneLife — tactical card/cube board game + HTML5 digital client (hexagonal map, 2v2/team/FFA modes). Use for game rules, mechanics, hex grid logic, timers, artifacts, AI opponents, digital client, site (Next.js), assets and playtesting.
+version: 1.0.0
+tags: [onelife, gamedev, ai-skill]
+trigger: onelife-gamedev, onelife, gamedev
+tools: []
 ---
 
 # OneLife Game Development
@@ -36,3 +40,36 @@ description: Development skill for OneLife — tactical card/cube board game + H
 - Card balance
 - Site pages (Next.js App Router)
 - Media kit / promotional assets
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй onelife-gamedev.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй onelife-gamedev.
+Реши задачу в области «onelife gamedev» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

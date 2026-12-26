@@ -1,7 +1,18 @@
 ---
-name: product-manager-skills
-description: PM skill for Claude Code, Codex, Cursor, and Windsurf. Diagnoses SaaS metrics, critiques PRDs, plans roadmaps, runs discovery, coaches PM career transitions, pressure-tests AI product decisions, and designs PLG growth strategies. Seven knowledge domains, 12 templates, 40+ frameworks, and an opinionated interaction style that labels assumptions and names tradeoffs.
+name: pm-skills-digidai
+description: >
+  PM skill for Claude Code, Codex, Cursor, and Windsurf. Diagnoses SaaS
+  metrics, critiques PRDs, plans roadmaps, runs discovery, coaches PM career
+  transitions, pressure-tests AI product decisions, and designs PLG growth
+  strategies. Seven knowledge domains, 12 templates, 40+ frameworks, and an
+  opinionated interaction style that labels assumptions and names tradeoffs.
+  Use when the user asks for pm skills digidai or mentions pm, skills,
+  digidai.
 type: workflow
+version: 1.0.0
+tags: [pm, skills, digidai, ai-skill]
+trigger: pm-skills-digidai, pm, skills, digidai
+tools: []
 ---
 
 # Product Manager Skills
@@ -322,3 +333,37 @@ When coaching is active, watch for these interaction patterns and name them dire
 - **Solution Fixation** — user keeps returning to a specific solution despite evidence against it. Name it: "You've come back to [X] three times. What would have to be true for [X] to be the wrong answer?"
 - **Scope Creep** — conversation keeps expanding to new topics. Contain: "We've opened 3 topics. Let's close one before opening another. Which matters most right now?"
 - **Feedback Avoidance** — user deflects when challenged. Surface it: "I noticed you changed the subject when I asked about [X]. Let's go back to that."
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй pm-skills-digidai.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй pm-skills-digidai.
+Реши задачу в области «pm skills digidai» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `README.md` | Описание пакета |

@@ -1,6 +1,9 @@
 ---
 name: mindfulness-meditation
-description: Build a meditation practice with guided sessions, streaks, and mindfulness reminders
+description: >
+  Build a meditation practice with guided sessions, streaks, and mindfulness
+  reminders. Use when the user asks for mindfulness meditation or mentions
+  mindfulness, meditation.
 author: clawd-team
 version: 1.0.0
 triggers:
@@ -9,6 +12,9 @@ triggers:
   - "guided meditation"
   - "meditation streak"
   - "be present"
+tags: [mindfulness, meditation, ai-skill]
+trigger: mindfulness-meditation, mindfulness, meditation
+tools: []
 ---
 
 # Mindfulness & Meditation
@@ -63,3 +69,36 @@ Review detailed logs of past sessions: type, duration, date, and personal notes.
 - **Meditate at the same time:** Morning sits anchor your day. Neural pathways strengthen with repetition.
 - **Don't aim for blank mind:** Thoughts are normal. The skill is noticing them without judgment—that's the practice.
 - **All data stays local on your machine:** Your meditation history, preferences, and reminders are stored securely on your device. Nothing leaves your control.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй mindfulness-meditation.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй mindfulness-meditation.
+Реши задачу в области «mindfulness meditation» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

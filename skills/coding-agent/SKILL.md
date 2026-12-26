@@ -3,9 +3,15 @@ name: coding-agent
 slug: code
 version: 1.0.4
 homepage: https://clawic.com/skills/code
-description: Coding workflow with planning, implementation, verification, and testing for clean software development.
+description: >
+  Coding workflow with planning, implementation, verification, and testing for
+  clean software development. Use when the user asks for coding agent or
+  mentions coding, agent.
 changelog: Improved description for better discoverability
 metadata: {"clawdbot":{"emoji":"💻","requires":{"bins":[]},"os":["linux","darwin","win32"]}}
+tags: [coding, agent, ai-skill]
+trigger: coding-agent, coding, agent
+tools: []
 ---
 
 ## When to Use
@@ -118,3 +124,36 @@ This skill makes NO network requests.
 - Access files outside `~/code/` and user's project
 - Take autonomous actions without user awareness
 - Delegate to sub-agents without user's explicit request
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй coding-agent.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй coding-agent.
+Реши задачу в области «coding agent» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

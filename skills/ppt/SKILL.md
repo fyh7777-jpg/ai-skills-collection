@@ -3,8 +3,17 @@ name: ppt
 metadata:
   author: Z.AI
   version: "1.0"
-description: "Presentation creation, editing, and analysis for .pptx files: (1) Creating new presentations, (2) Modifying or editing content, (3) Working with layouts, (4) Adding comments or speaker notes. Academic/paper-based presentations use the embedded Beamer module at end of this file (PDF output only)."
+description: >
+  Presentation creation, editing, and analysis for .pptx files: (1) Creating
+  new presentations, (2) Modifying or editing content, (3) Working with
+  layouts, (4) Adding comments or speaker notes. Academic/paper-based
+  presentations use the embedded Beamer module at end of this file (PDF output
+  only). Use when the user asks for ppt or mentions ppt.
 license: Proprietary. LICENSE.txt has complete terms
+version: 1.0.0
+tags: [ppt, ai-skill]
+trigger: ppt
+tools: []
 ---
 
 # PPT creation, editing, and analysis
@@ -434,3 +443,38 @@ Required dependencies (should already be installed):
 - **LibreOffice**: `sudo apt-get install libreoffice` (PDF conversion)
 - **Poppler**: `sudo apt-get install poppler-utils` (pdftoppm)
 - **defusedxml**: `pip install defusedxml` (secure XML parsing)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй ppt.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй ppt.
+Реши задачу в области «ppt» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |
+| `references/` | Справочные материалы (по требованию) |

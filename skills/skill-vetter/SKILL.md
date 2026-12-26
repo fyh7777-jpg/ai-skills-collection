@@ -1,6 +1,14 @@
 ---
 name: skill-vetter
-description: Security-first skill vetting for AI agents. Use before installing any skill from ClawdHub, GitHub, or other sources. Checks for red flags, permission scope, and suspicious patterns.
+description: >
+  Security-first skill vetting for AI agents. Use before installing any skill
+  from ClawdHub, GitHub, or other sources. Checks for red flags, permission
+  scope, and suspicious patterns. Use when the user asks for skill vetter or
+  mentions skill, vetter.
+version: 1.0.0
+tags: [skill, vetter, ai-skill]
+trigger: skill-vetter, skill, vetter
+tools: []
 ---
 
 # Skill Vetter 🔒
@@ -135,3 +143,24 @@ curl -s "https://raw.githubusercontent.com/OWNER/REPO/main/skills/SKILL_NAME/SKI
 ---
 
 *Paranoia is a feature.* 🔒🦀
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй skill-vetter.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

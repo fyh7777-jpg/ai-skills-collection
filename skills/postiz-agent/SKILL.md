@@ -1,8 +1,18 @@
 ---
-name: postiz
-description: Postiz is a tool to schedule social media and chat posts to 28+ channels X, LinkedIn, LinkedIn Page, Reddit, Instagram, Facebook Page, Threads, YouTube, Google My Business, TikTok, Pinterest, Dribbble, Discord, Slack, Kick, Twitch, Mastodon, Bluesky, Lemmy, Farcaster, Telegram, Nostr, VK, Medium, Dev.to, Hashnode, WordPress, ListMonk
+name: postiz-agent
+description: >
+  Postiz is a tool to schedule social media and chat posts to 28+ channels X,
+  LinkedIn, LinkedIn Page, Reddit, Instagram, Facebook Page, Threads, YouTube,
+  Google My Business, TikTok, Pinterest, Dribbble, Discord, Slack, Kick,
+  Twitch, Mastodon, Bluesky, Lemmy, Farcaster, Telegram, Nostr, VK, Medium,
+  Dev.to, Hashnode, WordPress, ListMonk. Use when the user asks for postiz
+  agent or mentions postiz, agent.
 homepage: https://docs.postiz.com/public-api/introduction
 metadata: {"openclaw":{"emoji":"🌎","requires":{"bins":[],"env":["POSTIZ_API_URL"]}}}
+version: 1.0.0
+tags: [postiz, agent, ai-skill]
+trigger: postiz-agent, postiz, agent
+tools: []
 ---
 
 ## Install Postiz if it doesn't exist
@@ -788,3 +798,25 @@ postiz posts:connect <id> --release-id "<rid>"    # Connect content to post
 postiz --help                                     # Show help
 postiz posts:create --help                        # Command help
 ```
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй postiz-agent.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `README.md` | Описание пакета |

@@ -1,5 +1,5 @@
 ---
-name: app-store-preflight-skills
+name: app-store-preflight
 description: >
   Scan an iOS/macOS Xcode project for common App Store rejection patterns before
   submission. Use when preparing an app for App Store review, after receiving a
@@ -8,6 +8,10 @@ description: >
 metadata:
   author: truongduy2611
   version: "1.0"
+version: 1.0.0
+tags: [app, store, preflight, ai-skill]
+trigger: app-store-preflight, app, store, preflight
+tools: []
 ---
 
 # App Store Preflight Skill
@@ -125,3 +129,26 @@ Create a `.md` file in the appropriate `references/rules/` subdirectory:
 ## Resolution
 ## Example Rejection
 ```
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй app-store-preflight.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |
+| `README.md` | Описание пакета |

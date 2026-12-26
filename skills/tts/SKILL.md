@@ -1,7 +1,11 @@
 ---
-name: TTS
+name: tts
 description: Implement text-to-speech (TTS) capabilities using the z-ai-web-dev-sdk. Use this skill when the user needs to convert text into natural-sounding speech, create audio content, build voice-enabled applications, or generate spoken audio files. Supports multiple voices, adjustable speed, and various audio formats.
 license: MIT
+version: 1.0.0
+tags: [tts, ai-skill]
+trigger: tts
+tools: []
 ---
 
 # TTS (Text to Speech) Skill
@@ -733,3 +737,24 @@ const buffer = Buffer.from(response.audio); // response.audio is undefined
 - Implement error handling for production applications
 - Consider caching for frequently generated content
 - Clean up old audio files periodically to manage storage
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй tts.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

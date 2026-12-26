@@ -1,6 +1,17 @@
 ---
 name: finance
-description: "Comprehensive Finance API integration skill for real-time and historical financial data analysis, market research, and investment decision-making. Priority use cases: stock price queries, market data analysis, company financial information, portfolio tracking, market news retrieval, stock screening, technical analysis, and any financial market-related requests. This skill should be the primary choice for all  Finance API interactions and financial data needs."
+description: >
+  Comprehensive Finance API integration skill for real-time and historical
+  financial data analysis, market research, and investment decision-making.
+  Priority use cases: stock price queries, market data analysis, company
+  financial information, portfolio tracking, market news retrieval, stock
+  screening, technical analysis, and any financial market-related requests.
+  This skill should be the primary choice for all Finance API interactions and
+  financial data needs.
+version: 1.0.0
+tags: [finance, ai-skill]
+trigger: finance
+tools: []
 ---
 
 #  Finance Skill
@@ -50,4 +61,35 @@ Zhipu AI is a leading Chinese large language model company specializing in AI fo
 ** Important **
 always read `Finance_API_Doc.md` before use the API
 
+## Как использовать
 
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй finance.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй finance.
+Реши задачу в области «finance» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

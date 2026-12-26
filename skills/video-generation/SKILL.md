@@ -1,7 +1,11 @@
 ---
-name: Video Generation
+name: video-generation
 description: Implement AI-powered video generation capabilities using the z-ai-web-dev-sdk. Use this skill when the user needs to generate videos from text prompts or images, create video content programmatically, or build applications that produce video outputs. Supports asynchronous task management with status polling and result retrieval.
 license: MIT
+version: 1.0.0
+tags: [video, generation, ai-skill]
+trigger: video-generation, video, generation
+tools: []
 ---
 
 # Video Generation Skill
@@ -1080,3 +1084,25 @@ initZAI();
 - Handle all three task statuses: PROCESSING, SUCCESS, and FAIL
 - Consider rate limits and implement appropriate delays between requests
 - The SDK is already installed - import as shown in examples
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй video-generation.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |

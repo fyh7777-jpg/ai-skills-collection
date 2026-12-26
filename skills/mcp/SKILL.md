@@ -1,6 +1,10 @@
 ---
 name: mcp
 description: You have access to connected apps despite the internet setting. Use the grok-mcp CLI to discover and send requests to connected apps (Linear, Slack, GitHub, Google Drive, Sharepoint, etc.). Trigger when the user mentions a connected app or keywords like email, calendar, drive, or uploading files.
+version: 1.0.0
+tags: [mcp, ai-skill]
+trigger: mcp
+tools: []
 ---
 
 # MCP — Grok MCP CLI
@@ -91,3 +95,24 @@ issues=$(grok-mcp call linear___list_issues '{"assignee": "me", "state": "starte
 # Step 2: Parse and process (use jq if available)
 echo "$issues" | jq -r '.issues[]? | "\(.id): \(.title) (\(.state.name))"'
 ```
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй mcp.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

@@ -1,7 +1,20 @@
 ---
-name: Podcast Generate
-description: Generate podcast episodes from user-provided content or by searching the web for specified topics. If user uploads a text file/article, creates a dual-host dialogue podcast (or single-host upon request). If no content is provided, searches the web for information about the user-specified topic and generates a podcast. Duration scales with content size (3-20 minutes, ~240 chars/min). Uses z-ai-web-dev-sdk for LLM script generation and TTS audio synthesis. Outputs both a podcast script (Markdown) and a complete audio file (WAV).
+name: podcast-generate
+description: >
+  Generate podcast episodes from user-provided content or by searching the web
+  for specified topics. If user uploads a text file/article, creates a
+  dual-host dialogue podcast (or single-host upon request). If no content is
+  provided, searches the web for information about the user-specified topic
+  and generates a podcast. Duration scales with content size (3-20 minutes,
+  ~240 chars/min). Uses z-ai-web-dev-sdk for LLM script generation and TTS
+  audio synthesis. Outputs both a podcast script (Markdown) and a complete
+  audio file (WAV). Use when the user asks for podcast generate or mentions
+  podcast, generate.
 license: MIT
+version: 1.0.0
+tags: [podcast, generate, ai-skill]
+trigger: podcast-generate, podcast, generate
+tools: []
 ---
 
 # Podcast Generate Skill（TypeScript 版本）
@@ -196,3 +209,36 @@ npm run generate -- --topic="气候变化影响" --out_dir=out --mode=single-mal
 ## License
 
 MIT
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй podcast-generate.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй podcast-generate.
+Реши задачу в области «podcast generate» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

@@ -1,6 +1,14 @@
 ---
 name: rails-upgrade
-description: Analyze Rails application upgrade path. Checks current version, finds latest release, fetches upgrade notes and diffs, then performs selective upgrade preserving local customizations.
+description: >
+  Analyze Rails application upgrade path. Checks current version, finds latest
+  release, fetches upgrade notes and diffs, then performs selective upgrade
+  preserving local customizations. Use when the user asks for rails upgrade or
+  mentions rails, upgrade.
+version: 1.0.0
+tags: [rails, upgrade, ai-skill]
+trigger: rails-upgrade, rails, upgrade
+tools: []
 ---
 
 # Rails Upgrade Analyzer
@@ -387,3 +395,25 @@ After verifying the app works:
 3. **Minimal changes** - Only add what's necessary for the new Rails version
 4. **Transparency** - Show the user exactly what will change before doing it
 5. **Reversibility** - User should be able to `git checkout` to restore if needed
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй rails-upgrade.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `README.md` | Описание пакета |
