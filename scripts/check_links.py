@@ -11,7 +11,7 @@ from urllib.parse import unquote
 
 ROOT_DOCS = ["README.md", "START_HERE.md", "AGENTS.md", "CLAUDE.md", "SKILL.md",
              "CONTRIBUTING.md", "DEVELOPMENT.md", "WORKFLOWS.md", "CATALOG.md",
-             "scripts/README.md", "docs/ROADMAP_3H.md"]
+             "scripts/README.md", "docs/ROADMAP_3H.md", "docs/submodules.md"]
 PLACEHOLDER_SKILLS = {"my-new-skill", "my-skill", "<name>", "<skill-name>", "<kebab-name>", "name"}
 LINK_RE = re.compile(r"\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 SKILL_PATH_RE = re.compile(r"`skills/([^/`\s]+)/")

@@ -928,20 +928,21 @@ Run `pdf_qa.py` after generating a PDF. It auto-detects: metadata completeness, 
 - [ ] **No debug output in content**: Console logs, file paths, generation timestamps, tool names, or error messages must never appear in the PDF body
 - [ ] **Clean metadata only**: PDF metadata (author, title, subject) should reflect the document content, not the generation process
 
+
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+Сначала **Triage** и **Briefing**: определи тип продукции из четырёх линий (Report via ReportLab / Creative via JSON Blueprint / остальные по телу) и только потом генерируй.
+
 ```
 Используй pdf.
-[Опиши задачу и входные данные здесь.]
+Нужен PDF: [тип документа, аудитория, объём]
 ```
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
-- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
-- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+- Тип линии выбирай по брифу (triage), не смешивай конвейеры в одном документе без причины.
+- Соблюдай **Vector Rendering Iron Rule** и content rules из тела.
+- Проверяй результат постраничным рендером, а не только генерацией файла.
 
 ## Ключевые файлы
 

@@ -9,7 +9,7 @@
     "leaf": 87,
     "bundle": 47,
     "submodule": 2,
-    "long_body": 24
+    "long_body": 22
   },
   "classified": 136,
   "categories": {
@@ -341,7 +341,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 606,
+      "lines": 608,
       "upstream": null,
       "init_command": null
     },
@@ -1095,7 +1095,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 609,
+      "lines": 611,
       "upstream": null,
       "init_command": null
     },
@@ -1256,7 +1256,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 882,
+      "lines": 884,
       "upstream": null,
       "init_command": null
     },
@@ -1578,7 +1578,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 952,
+      "lines": 953,
       "upstream": null,
       "init_command": null
     },
@@ -1687,7 +1687,7 @@
         "ai-skill"
       ],
       "nested_count": 1,
-      "lines": 822,
+      "lines": 823,
       "upstream": null,
       "init_command": null
     },
@@ -1884,7 +1884,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 515,
+      "lines": 473,
       "upstream": null,
       "init_command": null
     },
@@ -1903,7 +1903,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 504,
+      "lines": 462,
       "upstream": null,
       "init_command": null
     },
@@ -2116,7 +2116,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 760,
+      "lines": 762,
       "upstream": null,
       "init_command": null
     },
@@ -2258,7 +2258,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 1108,
+      "lines": 1110,
       "upstream": null,
       "init_command": null
     },
@@ -2312,7 +2312,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 614,
+      "lines": 616,
       "upstream": null,
       "init_command": null
     },
@@ -2330,7 +2330,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 1166,
+      "lines": 1168,
       "upstream": null,
       "init_command": null
     },
@@ -2348,7 +2348,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 938,
+      "lines": 940,
       "upstream": null,
       "init_command": null
     },
@@ -2473,7 +2473,7 @@
         "ai-skill"
       ],
       "nested_count": 0,
-      "lines": 255,
+      "lines": 256,
       "upstream": null,
       "init_command": null
     },

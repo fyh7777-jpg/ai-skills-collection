@@ -561,24 +561,24 @@ This skill is based on [Wikipedia:Signs of AI writing](https://en.wikipedia.org/
 
 Key insight from Wikipedia: "LLMs use statistical algorithms to guess what should come next. The result tends toward the most statistically likely result that applies to the widest variety of cases."
 
+
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+Руководствуйся **Your Task** и паттернами тела (content/language/style/communication patterns по Wikipedia «Signs of AI writing»); при заданном образце — **Voice Calibration**.
+
 ```
 Используй humanizer.
-[Опиши задачу и входные данные здесь.]
+Очеловечь текст: [текст или файл; желаемый голос]
 ```
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
-- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
-- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+- Сохраняй смысл, факты и имена: человечность — не повод искажать содержание.
+- Не перебарщивай с «живостью»: держи калибровку под голос автора/цель текста.
+- Работай по паттернам тела, а не вкусовым правкам наугад.
 
 ## Ключевые файлы
 
 | Файл | Назначение |
 |------|-----------|
 | `SKILL.md` | Основная инструкция (этот файл) |
-| `README.md` | Описание пакета |

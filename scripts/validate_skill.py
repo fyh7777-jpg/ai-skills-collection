@@ -217,16 +217,19 @@ def validate_nested(skills_dir):
     total = passed = 0
     counter = collections.Counter()
     examples = []
+    by_top = collections.defaultdict(lambda: [0, 0])  # top -> [total, passed]
     for root, dirs, files in os.walk(skills_dir):
         dirs.sort()
         if "SKILL.md" not in files:
             continue
         md_path = os.path.join(root, "SKILL.md")
         dir_name = os.path.basename(root)
+        top = os.path.relpath(root, skills_dir).split(os.sep)[0]
         md = open(md_path, encoding="utf-8", errors="replace").read()
         res = validate_skill(md, dir_name)
         fails = [r for r in res if r[0] == "FAIL"]
         total += 1
+        by_top[top][0] += 1
         if fails:
             for _l, c, _m in fails:
                 counter[c] += 1
@@ -234,18 +237,24 @@ def validate_nested(skills_dir):
                 examples.append((md_path, ", ".join(c for _l, c, _m in fails)))
         else:
             passed += 1
-    return total, passed, counter, examples
+            by_top[top][1] += 1
+    return total, passed, counter, examples, dict(by_top)
 
 
 def main(argv):
     if len(argv) > 1 and argv[1] == "--nested-report":
         skills_dir = argv[2] if len(argv) > 2 else "skills"
-        total, passed, counter, examples = validate_nested(skills_dir)
+        total, passed, counter, examples, by_top = validate_nested(skills_dir)
         for path, codes in examples:
             print(f"FAIL {path}: {codes}")
         print(f"nested-report: {passed}/{total} PASS ({passed/total:.0%})" if total else "nested-report: пусто")
         if counter:
             print("коды ошибок:", ", ".join(f"{c}×{n}" for c, n in counter.most_common()))
+        worst = sorted(((p / t, t, p, name) for name, (t, p) in by_top.items() if t >= 5))
+        if worst:
+            print("худшие бандлы (доля PASS, файлов≥5):")
+            for rate, t, p, name in worst[:8]:
+                print(f"  {name}: {p}/{t} ({rate:.0%})")
         print("режим отчётный: вложенные vendor-навыки этим гейтом не блокируются")
         return 0
     if len(argv) > 1 and argv[1] == "--all":

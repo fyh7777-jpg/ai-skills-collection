@@ -54,7 +54,7 @@
 |---|---|---|
 | `leaf` — один навык | 87 | `skills/<name>/SKILL.md` |
 | `bundle` — пакет вложенных | 47 | `skills/<name>/SKILL.md` (индекс) → ровно один вложенный |
-| `submodule` — внешний репозиторий | 2 | `spec-kit`, `agency-agents`: сначала `git submodule update --init skills/spec-kit` (только если реально нужен) |
+| `submodule` — внешний репозиторий | 2 | `spec-kit`, `agency-agents`: сначала `git submodule update --init skills/spec-kit` (только если реально нужен); точки входа после init — [docs/submodules.md](docs/submodules.md) |
 
 Всего в дереве 687 `SKILL.md` (включая вложенные). Источник правды по составу — `catalog.json` (генератор, не руки).
 

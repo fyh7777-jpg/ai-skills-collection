@@ -229,6 +229,16 @@ def render_catalog_md(catalog):
             extra = f", вложенных: {s['nested_count']}" if s["nested_count"] else ""
             lines.append(f"- `{s['name']}` ({s['kind']}{extra}) — {desc} → {path}")
         lines.append("")
+    longs = sorted((s for s in catalog["skills"] if s["lines"] >= 500),
+                   key=lambda s: -s["lines"])
+    if longs:
+        lines.append(f"## Длинные тела (≥500 строк, {len(longs)})")
+        lines.append("")
+        lines.append("Спека agentskills.io рекомендует <500 строк: кандидаты на вынос справочных разделов в `references/`.")
+        lines.append("")
+        for s in longs:
+            lines.append(f"- `{s['name']}` — {s['lines']} строк → `{s['skill_md']}`")
+        lines.append("")
     lines += ["## Перегенерация", "", "```bash", "python3 scripts/generate_catalog.py", "```", ""]
     return "\n".join(lines)
 

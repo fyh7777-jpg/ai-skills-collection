@@ -20,8 +20,9 @@ def evaluate():
     entries = R.collect_entries()
     rows = []
     for c in cases:
-        qtokens = R.expand_synonyms(R.tokenize(c["query"]))
-        scored = sorted(((R.score_entry(e, qtokens, c["query"].lower()), e) for e in entries),
+        original = R.tokenize(c["query"])
+        qtokens = R.expand_synonyms(original)
+        scored = sorted(((R.score_entry(e, qtokens, c["query"].lower(), original), e) for e in entries),
                         key=lambda x: (-x[0], x[1].path))
         top = [e.name for s, e in scored if s > 0][: c.get("top", 3)]
         ok = any(name in top for name in c["any_of"])
