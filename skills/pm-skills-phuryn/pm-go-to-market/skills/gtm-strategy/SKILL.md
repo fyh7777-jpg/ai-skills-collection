@@ -1,6 +1,10 @@
 ---
 name: gtm-strategy
 description: "Create a go-to-market strategy covering marketing channels, messaging, success metrics, and launch timeline. Use when planning a product launch, creating a GTM plan from scratch, or defining a launch strategy for a new market."
+version: 1.0.0
+tags: [gtm, strategy, ai-skill]
+trigger: gtm-strategy, gtm, strategy
+tools: []
 ---
 # GTM Strategy
 
@@ -92,3 +96,36 @@ This skill applies Product Compass GTM strategy methodology, focusing on market 
 - [Product-Led Growth 101, Part 1/2](https://www.productcompass.pm/p/product-led-growth-101-12)
 - [How to Design a Value Proposition Customers Can't Resist?](https://www.productcompass.pm/p/how-to-design-value-proposition-template)
 - [How to Achieve Product-Market Fit? Part I: Market and Value Proposition](https://www.productcompass.pm/p/how-to-achieve-the-product-market)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй gtm-strategy.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй gtm-strategy.
+Реши задачу в области «gtm strategy» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

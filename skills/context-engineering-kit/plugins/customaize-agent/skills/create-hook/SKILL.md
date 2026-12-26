@@ -1,7 +1,14 @@
 ---
 name: create-hook
-description: Create and configure git hooks with intelligent project analysis, suggestions, and automated testing
+description: >
+  Create and configure git hooks with intelligent project analysis,
+  suggestions, and automated testing. Use when the user asks for create hook
+  or mentions create, hook.
 argument-hint: Optional hook type or description of desired behavior
+version: 1.0.0
+tags: [create, hook, ai-skill]
+trigger: create-hook, create, hook
+tools: []
 ---
 
 # Create Hook Command
@@ -2314,3 +2321,24 @@ Run `claude --debug` to see hook execution details, including which hooks matche
 ```
 
 For troubleshooting common issues like hooks not firing, infinite Stop hook loops, or configuration errors, see [Limitations and troubleshooting](/en/hooks-guide#limitations-and-troubleshooting) in the guide.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй create-hook.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

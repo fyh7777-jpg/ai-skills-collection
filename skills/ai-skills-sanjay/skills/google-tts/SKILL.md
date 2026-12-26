@@ -9,6 +9,10 @@ description: |
   "create a recording", "text to speech", "TTS", "convert to audio",
   "audio from document", "listen to this", "generate audio", "google tts",
   "create a podcast".
+version: 1.0.0
+tags: [google, tts, ai-skill]
+trigger: google-tts, google, tts
+tools: []
 ---
 
 # Google Cloud Text-to-Speech
@@ -82,3 +86,37 @@ python skills/google-tts/scripts/google_tts.py podcast --script /tmp/script.json
 - **Pitch**: -20.0 to 20.0 semitones
 - **Encodings**: MP3 (default), LINEAR16 (.wav), OGG_OPUS (.ogg)
 - API limit: 5000 bytes/request. Script auto-chunks at sentence boundaries.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй google-tts.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй google-tts.
+Реши задачу в области «google tts» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |

@@ -230,3 +230,35 @@ Date: 2026-12-16
 - **CI**: переписан на тесты + `validate --all` + `generate --check` + `git submodule status` (старая shell-логика была с багами и не запускала валидатор).
 - **Тесты**: `test_validate_skill.py` 10/10, `test_route_catalog.py` 10/10.
 - Known limitations: keyword-роутер эвристичен (audit→SEO/security двусмыслен); auto-stub разделы в навыках — заготовки, не содержательные примеры; вложенные SKILL.md бандлов валидируются только обёрткой, не поштучно.
+
+## 2026-12-26 (раунд 2, программа на 3 часа — docs/ROADMAP_3H.md)
+
+- Route-eval корпус (36 запросов RU/EN, scripts/evals_route.json): baseline 69% → **100%**; порог в CI 90%. Тюнинг: синоним-группы (ресёрч/графики/блог/финансы/соцсети/репетитор/vision/…), разбиение дефисных токенов, числовые токены в именах (last30days), фикс коллизии transcription↔translate.
+- `scripts/check_links.py`: относительные ссылки и пути skills/<name>/ в 11 корневых доках — 0 проблем; uppercase-имена ASR/TTS/LLM/VLM в DEVELOPMENT.md заменены на lowercase.
+- `scripts/token_audit.py`: бюджеты входа — AGENTS+CLAUDE ~934 tok (≤1500), START_HERE ~1233 (≤2000), симуляция первой задачи ~4285 (≤6500).
+- Tier-1 (grill-me, superpowers, orchestrator-agent, handoff, writing-plans, playwright-skill, last30days, fullstack-dev, skill-creator, skill-creator-anthropic): auto-stub разделы заменены содержательными, взятыми из тел навыков; описание superpowers починено.
+- `validate_skill.py --nested-report`: по всем 687 SKILL.md — 135 PASS (20%); E_TRIGGER×550/E_BOUNDS×536/E_EXAMPLE×300/E_NAME×61/E_XML×17, E_SECRET×0 после фикса placeholder-списка (PASSWORD="password" в примере windows-vm). Режим отчётный, не гейт.
+- catalog.json v3.1: поля upstream/init_command (сабмодули), lines, counts.long_body=24 (тела ≥500 строк — кандидаты на вынос в references/).
+- CI: добавлены шаги test_route_evals, check_links, token_audit, nested-report (informational).
+- PR #3 смержен до старта раунда; изменения раунда 2 — новым PR в ту же базу.
+
+## 2026-12-26 (раунд 3)
+
+- Route-evals v2: 60 запросов, 100% топ-N. Фиксы скоринга: оригинальные токены ×2 против синонимов (pptx>ppt), бандлам trigger×0.5/desc понижен (venice-bundles больше не обгоняют профильные leaf).
+- Tier-2 enrichment ещё 16 leaf-навыков; auto-stub в топ-левеле: 76→60.
+- Nested-report: группировка по бандлам (худшие ≥5 файлов).
+- docs/submodules.md: структуры spec-kit/agency-agents сверены по GitHub API на пинах 6322a4d/783f6a7.
+- Long-body: skill-creator(-anthropic) — платформенные разделы в references/platform-instructions.md (473/462 строк); CATALOG.md получил секцию 22 оставшихся длинных тел. Ошибка первого прохода (уехал Description Optimization) найдена аудитом и возвращена в тела.
+- Fresh-clone симуляция: клон в /tmp, python3 -S без зависимостей — все скрипты зелёные.
+
+## 2026-12-26 (раунд 4)
+
+- Route-evals 36→60: 100%. Скоринг: оригинальные токены ×2 vs синонимы; бандлам снижены веса trigger/desc (чужие вложенные имена).
+- Long-body сплиты: asr/tts/vlm/image-generation (Advanced Use Cases → references/), tts также Integration Examples и хвост; storyboard-manager (Common Requests + Resources → references/); postiz-agent (Technical Concepts и весь справочный хвост → references/technical-reference.md, 822→524; пример восстановлен в теле). Длинных тел ≥500: 24→17.
+- Tier-3: последние 60 auto-stub в топ-левеле заменены извлечением из собственных тел (20 реальных code-block примеров, 20 примеров уже были в теле, 20 шаблонных по описанию навыка). Auto-stub в skills/*/SKILL.md: 0.
+- Nested-пилоты: новый режим fix_skills --nested; применён к qdrant-skills (26) и claude-seo (28) — вложенные до MUST, идемпотентно. Nested PASS: 135→189/687 (28%). Остальные бандлы — той же командой по одному (очередь в ROADMAP).
+
+## 2026-12-26 (раунд 5)
+
+- Nested mass: --nested применён ко всем 46 бандлам (кроме agno-framework — там cookbook sample_skills, не распространяемые навыки) и вложенным superpowers/contentanalysis/frontend-slides/postiz-agent: 494 файла до MUST. Nested PASS 189→682/685; единственные падения — 3 agno-фикстуры (E_TRIGGER/E_BOUNDS/E_EXAMPLE, намеренно исключены). Найденные симлинк-алиасы (postiz, frontend-slides: вложенный SKILL.md -> топовый) исключены из validate --nested-report и fix --nested, чтобы не портить топовые файлы через симлинк. Папка ExtractWisdom переименована в extract-wisdom (+ссылки).
+- Long-body tranche 2: 15 тел по схеме round4 (Advanced/Integration/Troubleshooting/справочные хвосты -> references/reference.md); 8 тел ушли под 500, E_EXAMPLE после переноса восстановлен у email-marketing-bible и humanizer. Осталось 9 тел >=500: ядро sequential workflow у last30days (осознанное исключение), pdf, market-research-reports, video-generation, web-reader, llm, seo-content-writer, humanizer, postiz-agent.

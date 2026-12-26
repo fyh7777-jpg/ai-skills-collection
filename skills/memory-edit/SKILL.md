@@ -24,28 +24,25 @@ Check for duplicates before writing. Add new durable facts. Replace when fact ch
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
 Используй memory-edit.
-[Опиши задачу и входные данные здесь.]
+Online memory edit policy for deciding what to store, update, or delete in a user's memory.md file.
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
 Используй memory-edit.
-Реши задачу в области «memory edit» по запросу ниже.
+Online memory edit policy for deciding what to store, update, or delete in a user's memory.md file.
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат строго по назначению выше (Online memory edit policy for deciding what to store, update, or delete in a user's memory.md file); проверка — по разделу «Ограничения».
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Online memory edit policy for deciding what to store, update, or delete in a user's memory.md file. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

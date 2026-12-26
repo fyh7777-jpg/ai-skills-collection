@@ -83,7 +83,7 @@
 - `anti-pua` (leaf) — 识别和分析PUA（Pickup… → `skills/anti-pua/SKILL.md`
 - `beautiful-prose` (leaf) — A hard-edged writing style contract for timeless, forceful English prose without modern AI tics. Use when users ask for prose… → `skills/beautiful-prose/SKILL.md`
 - `blog-writer` (leaf) — This skill should be used when writing blog posts, articles, or long-form content in the writer's distinctive writing style.… → `skills/blog-writer/SKILL.md`
-- `claude-speed-reader` (bundle, вложенных: 1) — Bundle of 1 nested skills. speed: Launch RSVP speed reader for Use when user needs claude speed reader: open exactly one… → `skills/claude-speed-reader/SKILL.md`
+- `claude-speed-reader` (bundle, вложенных: 1) — Bundle of 1 nested skills. speed: Launch RSVP speed reader for text. Use when the user asks for speed or mentions Use when… → `skills/claude-speed-reader/SKILL.md`
 - `contentanalysis` (leaf, вложенных: 1) — Content extraction and analysis — wisdom extraction from videos, podcasts, articles, and YouTube. USE WHEN extract wisdom,… → `skills/contentanalysis/SKILL.md`
 - `gift-evaluator` (leaf) — The PRIMARY tool for Spring Festival gift analysis and social interaction generation. Use this skill when users upload photos… → `skills/gift-evaluator/SKILL.md`
 - `resume-skills` (bundle, вложенных: 27) — Bundle index: 27 nested skills (executive-resume-writer, interview-prep-generator, job-description-analyzer,… → `skills/resume-skills/SKILL.md`
@@ -140,7 +140,7 @@
 
 ## Meta-навыки (22)
 
-- `agency-agents` (submodule) — Submodule: требуется git submodule update --init -- skills/agency-agents → `skills/agency-agents` (инициализировать сабмодуль)
+- `agency-agents` (submodule) — Submodule: требуется git submodule update --init -- skills/agency-agents → `skills/agency-agents` (init: `git submodule update --init skills/agency-agents`)
 - `agent-browser` (leaf) — A fast Rust-based headless browser automation CLI with Node.js fallback that enables AI agents to navigate, click, type, and… → `skills/agent-browser/SKILL.md`
 - `ai-ecosystem` (leaf) — Overview and orchestration of the personal AI ecosystem (skills collection, agents, local Hermes, EKOS, project-specific… → `skills/ai-ecosystem/SKILL.md`
 - `ai-news-collectors` (leaf) — AI 新闻聚合与热度排序工具。当用户询问 AI 领域最新动态时触发，如："今天有什么 AI 新闻？""总结一下这周的 AI 动态""最近有什么火的 AI 产品？""AI… → `skills/ai-news-collectors/SKILL.md`
@@ -157,8 +157,8 @@
 - `skill-creator-anthropic` (leaf) — Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill… → `skills/skill-creator-anthropic/SKILL.md`
 - `skill-finder-cn` (leaf) — Skill 查找器 | Skill Finder. 帮助发现和安装 ClawHub Skills | Discover and install ClawHub Skills. 回答'有什么技能可以X'、'找一个技能' | Answers 'what… → `skills/skill-finder-cn/SKILL.md`
 - `skill-installer` (leaf) — Install skills from GitHub repositories into the local skills directory. Use when a user asks to install a skill, add a skill… → `skills/skill-installer/SKILL.md`
-- `spec-kit` (submodule) — Submodule: требуется git submodule update --init -- skills/spec-kit → `skills/spec-kit` (инициализировать сабмодуль)
-- `superpowers` (leaf, вложенных: 14) — Superpowers is a complete software development methodology for coding agents, built on top of composable skills. Source:… → `skills/superpowers/SKILL.md`
+- `spec-kit` (submodule) — Submodule: требуется git submodule update --init -- skills/spec-kit → `skills/spec-kit` (init: `git submodule update --init skills/spec-kit`)
+- `superpowers` (leaf, вложенных: 14) — Complete software development methodology for coding agents, built on composable skills (obra/superpowers): spec via Socratic… → `skills/superpowers/SKILL.md`
 - `superpowers-lab` (bundle, вложенных: 5) — Bundle index: 5 nested skills (finding-duplicate-functions, mcp-cli, slack-messaging, using-tmux-for-interactive-commands,… → `skills/superpowers-lab/SKILL.md`
 - `tasks` (leaf) — Use this skill when the user asks to create, modify, update, view, delete, pause, or resume scheduled tasks or reminders. Also… → `skills/tasks/SKILL.md`
 - `writing-plans` (leaf) — Use when you have a spec or requirements for a multi-step task, before touching code → `skills/writing-plans/SKILL.md`
@@ -171,6 +171,20 @@
 - `mcp` (leaf) — You have access to connected apps despite the internet setting. Use the grok-mcp CLI to discover and send requests to… → `skills/mcp/SKILL.md`
 - `mcp-servers` (bundle) — Bundle index: 0 nested skills (). Use when the user needs one of these skills or mentions mcp servers: open exactly one nested… → `skills/mcp-servers/SKILL.md`
 - `mem0` (bundle, вложенных: 9) — Bundle index: 9 nested skills (mem0-mcp, mem0, memory-dream, memory-triage, mem0-cli, mem0-integrate…). Use when the user… → `skills/mem0/SKILL.md`
+
+## Длинные тела (≥500 строк, 9)
+
+Спека agentskills.io рекомендует <500 строк: кандидаты на вынос справочных разделов в `references/`.
+
+- `last30days` — 1699 строк → `skills/last30days/SKILL.md`
+- `pdf` — 761 строк → `skills/pdf/SKILL.md`
+- `market-research-reports` — 701 строк → `skills/market-research-reports/SKILL.md`
+- `video-generation` — 669 строк → `skills/video-generation/SKILL.md`
+- `web-reader` — 594 строк → `skills/web-reader/SKILL.md`
+- `llm` — 537 строк → `skills/llm/SKILL.md`
+- `seo-content-writer` — 537 строк → `skills/seo-content-writer/SKILL.md`
+- `humanizer` — 530 строк → `skills/humanizer/SKILL.md`
+- `postiz-agent` — 524 строк → `skills/postiz-agent/SKILL.md`
 
 ## Перегенерация
 

@@ -1,17 +1,17 @@
 ---
 name: mem0
 description: >
-  Mem0 Platform SDK for adding persistent memory to AI applications.
-  TRIGGER when: user mentions "mem0", "MemoryClient", "memory layer",
-  "remember user preferences", "persistent context", "personalization",
-  or needs to add long-term memory to chatbots, agents, or AI apps.
-  Covers Python SDK (mem0ai), TypeScript SDK (mem0ai), and framework integrations
-  (LangChain, CrewAI, OpenAI Agents SDK, Pipecat, LlamaIndex, AutoGen, LangGraph).
-  Also covers the open-source self-hosted Memory class.
-  This is the DEFAULT mem0 skill for ambiguous queries.
-  DO NOT TRIGGER when: user asks about CLI commands, terminal usage, or shell
-  scripts (use mem0-cli), or Vercel AI SDK / @mem0/vercel-ai-provider / createMem0
-  (use mem0-vercel-ai-sdk).
+  Mem0 Platform SDK for adding persistent memory to AI applications. TRIGGER
+  when: user mentions "mem0", "MemoryClient", "memory layer", "remember user
+  preferences", "persistent context", "personalization", or needs to add
+  long-term memory to chatbots, agents, or AI apps. Covers Python SDK
+  (mem0ai), TypeScript SDK (mem0ai), and framework integrations (LangChain,
+  CrewAI, OpenAI Agents SDK, Pipecat, LlamaIndex, AutoGen, LangGraph). Also
+  covers the open-source self-hosted Memory class. This is the DEFAULT mem0
+  skill for ambiguous queries. DO NOT TRIGGER when: user asks about CLI
+  commands, terminal usage, or shell scripts (use mem0-cli), or Vercel AI SDK
+  / @mem0/vercel-ai-provider / createMem0 (use mem0-vercel-ai-sdk). Use when
+  the user asks for mem0 or mentions mem0.
 license: Apache-2.0
 metadata:
   author: mem0ai
@@ -19,6 +19,10 @@ metadata:
   category: ai-memory
   tags: "memory, personalization, ai, python, typescript, vector-search"
 compatibility: Requires Python 3.10+ or Node.js 18+, pip install mem0ai or npm install mem0ai, MEM0_API_KEY env var (Platform), and internet access to api.mem0.ai. Uses Mem0 v3 API.
+version: 1.0.0
+tags: [mem0, ai-skill]
+trigger: mem0
+tools: []
 ---
 
 # Mem0 Platform Integration
@@ -191,3 +195,39 @@ Load these on demand for deeper detail:
 |-------|-------------|------|
 | mem0-cli | Terminal commands, scripting, CI/CD, agent tool loops | [GitHub](https://github.com/mem0ai/mem0/tree/main/skills/mem0-cli) |
 | mem0-vercel-ai-sdk | Vercel AI SDK provider with automatic memory | [GitHub](https://github.com/mem0ai/mem0/tree/main/skills/mem0-vercel-ai-sdk) |
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй mem0.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй mem0.
+Реши задачу в области «mem0» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |
+| `references/` | Справочные материалы (по требованию) |
+| `README.md` | Описание пакета |

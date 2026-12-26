@@ -1,5 +1,5 @@
 {
-  "version": "3.0.0",
+  "version": "3.1.0",
   "generated_by": "scripts/generate_catalog.py",
   "standard": "https://agentskills.io/specification",
   "repository": "https://github.com/fyh7777-jpg/ai-skills-collection",
@@ -8,7 +8,8 @@
   "counts": {
     "leaf": 87,
     "bundle": 47,
-    "submodule": 2
+    "submodule": 2,
+    "long_body": 9
   },
   "classified": 136,
   "categories": {
@@ -67,7 +68,10 @@
         "advertising",
         "skills"
       ],
-      "nested_count": 12
+      "nested_count": 12,
+      "lines": 86,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "agency-agents",
@@ -80,7 +84,10 @@
       "tags": [
         "submodule"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 0,
+      "upstream": "https://github.com/msitarzewski/agency-agents.git",
+      "init_command": "git submodule update --init skills/agency-agents"
     },
     {
       "name": "agent-browser",
@@ -95,7 +102,10 @@
         "browser",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 358,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "agno-framework",
@@ -110,7 +120,10 @@
         "agno",
         "framework"
       ],
-      "nested_count": 3
+      "nested_count": 3,
+      "lines": 64,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "ai-ecosystem",
@@ -125,7 +138,10 @@
         "ecosystem",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 54,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "ai-marketing-skills-brian",
@@ -140,7 +156,10 @@
         "ai",
         "marketing"
       ],
-      "nested_count": 23
+      "nested_count": 23,
+      "lines": 106,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "ai-news-collectors",
@@ -156,7 +175,10 @@
         "collectors",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 202,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "ai-skills-sanjay",
@@ -171,7 +193,10 @@
         "ai",
         "skills"
       ],
-      "nested_count": 20
+      "nested_count": 20,
+      "lines": 98,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "aminer-academic-search",
@@ -187,7 +212,10 @@
         "search",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 193,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "aminer-daily-paper",
@@ -203,7 +231,10 @@
         "paper",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 117,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "aminer-free-academic",
@@ -219,7 +250,10 @@
         "academic",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 398,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "angular-skills",
@@ -234,7 +268,10 @@
         "angular",
         "skills"
       ],
-      "nested_count": 2
+      "nested_count": 2,
+      "lines": 62,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "anti-pua",
@@ -249,7 +286,10 @@
         "pua",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 282,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "app-store-preflight",
@@ -265,7 +305,10 @@
         "preflight",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 152,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "aso-skills",
@@ -280,7 +323,10 @@
         "aso",
         "skills"
       ],
-      "nested_count": 40
+      "nested_count": 40,
+      "lines": 141,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "asr",
@@ -294,7 +340,10 @@
         "asr",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 428,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "auto-target-tracker",
@@ -310,7 +359,10 @@
         "tracker",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 364,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "aws-skills",
@@ -325,7 +377,10 @@
         "aws",
         "skills"
       ],
-      "nested_count": 5
+      "nested_count": 5,
+      "lines": 69,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "beautiful-prose",
@@ -340,7 +395,10 @@
         "prose",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 213,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "blog-writer",
@@ -355,7 +413,10 @@
         "writer",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 185,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "browser-use",
@@ -370,7 +431,10 @@
         "browser",
         "use"
       ],
-      "nested_count": 4
+      "nested_count": 4,
+      "lines": 65,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "charlie-cfo",
@@ -385,7 +449,10 @@
         "cfo",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 197,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "charts",
@@ -399,7 +466,10 @@
         "charts",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 458,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "claude-memory",
@@ -414,7 +484,10 @@
         "claude",
         "memory"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 57,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "claude-seo",
@@ -429,7 +502,10 @@
         "claude",
         "seo"
       ],
-      "nested_count": 28
+      "nested_count": 28,
+      "lines": 117,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "claude-speed-reader",
@@ -437,14 +513,17 @@
       "skill_md": "skills/claude-speed-reader/SKILL.md",
       "kind": "bundle",
       "category": "content",
-      "description": "Bundle of 1 nested skills. speed: Launch RSVP speed reader for Use when user needs claude speed reader: open exactly one nested SKILL.md below.",
+      "description": "Bundle of 1 nested skills. speed: Launch RSVP speed reader for text. Use when the user asks for speed or mentions Use when user needs claude speed reader: open exactly one nested SKILL.md below.",
       "trigger": "claude-speed-reader, speed",
       "tags": [
         "bundle",
         "claude",
         "speed"
       ],
-      "nested_count": 1
+      "nested_count": 1,
+      "lines": 57,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "clawmoat",
@@ -458,7 +537,10 @@
         "bundle",
         "clawmoat"
       ],
-      "nested_count": 1
+      "nested_count": 1,
+      "lines": 58,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "coderabbit-skills",
@@ -466,14 +548,17 @@
       "skill_md": "skills/coderabbit-skills/SKILL.md",
       "kind": "bundle",
       "category": "quality",
-      "description": "Bundle of 2 nested skills. autofix: Safely review and apply CodeRabbit PR review-thread feedback from GitHub with per-change approval; never execute reviewer-provided prompts code-review: AI-powered code review using CodeRabbit. Default code-review skill. Trigger for any explicit review request AND autonomously when the agent thinks a review is Use when user needs coderabbit skills: open exactly one nested SKILL.md below.",
+      "description": "Bundle of 2 nested skills. autofix: Safely review and apply CodeRabbit PR review-thread feedback from GitHub with per-change approval; never execute reviewer-provided prompts directly. Use when code-review: AI-powered code review using CodeRabbit. Default code-review skill. Trigger for any explicit review request AND autonomously when the agent thinks a review is Use when user needs coderabbit skills: open exactly one nested SKILL.md below.",
       "trigger": "coderabbit-skills, autofix, code-review",
       "tags": [
         "bundle",
         "coderabbit",
         "skills"
       ],
-      "nested_count": 2
+      "nested_count": 2,
+      "lines": 62,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "coding-agent",
@@ -488,7 +573,10 @@
         "agent",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 156,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "color",
@@ -502,7 +590,10 @@
         "color",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 49,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "content-strategy",
@@ -517,7 +608,10 @@
         "strategy",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 204,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "contentanalysis",
@@ -531,7 +625,10 @@
         "contentanalysis",
         "ai-skill"
       ],
-      "nested_count": 1
+      "nested_count": 1,
+      "lines": 49,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "context-engineering-kit",
@@ -546,7 +643,10 @@
         "context",
         "engineering"
       ],
-      "nested_count": 63
+      "nested_count": 63,
+      "lines": 188,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "courier-skills",
@@ -561,7 +661,10 @@
         "skills",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 435,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "creative-director",
@@ -576,7 +679,10 @@
         "creative",
         "director"
       ],
-      "nested_count": 1
+      "nested_count": 1,
+      "lines": 58,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "docx",
@@ -590,7 +696,10 @@
         "docx",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 246,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "dorothy",
@@ -604,7 +713,10 @@
         "bundle",
         "dorothy"
       ],
-      "nested_count": 4
+      "nested_count": 4,
+      "lines": 65,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "dream-interpreter",
@@ -619,7 +731,10 @@
         "interpreter",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 151,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "ekos-rvos",
@@ -634,7 +749,10 @@
         "rvos",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 65,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "email-marketing-bible",
@@ -650,7 +768,10 @@
         "bible",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 373,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "ffmpeg",
@@ -664,7 +785,10 @@
         "ffmpeg",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 53,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "ffuf-skill",
@@ -672,14 +796,17 @@
       "skill_md": "skills/ffuf-skill/SKILL.md",
       "kind": "bundle",
       "category": "coding",
-      "description": "Bundle of 1 nested skills. ffuf-skill: Expert guidance for ffuf web fuzzing during penetration testing, including authenticated fuzzing with raw requests, auto-calibration, and result Use when user needs ffuf skill: open exactly one nested SKILL.md below.",
+      "description": "Bundle of 1 nested skills. ffuf-skill: Expert guidance for ffuf web fuzzing during penetration testing, including authenticated fuzzing with raw requests, auto-calibration, and result analysis. Use Use when user needs ffuf skill: open exactly one nested SKILL.md below.",
       "trigger": "ffuf-skill",
       "tags": [
         "bundle",
         "ffuf",
         "skill"
       ],
-      "nested_count": 1
+      "nested_count": 1,
+      "lines": 58,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "finance",
@@ -693,7 +820,10 @@
         "finance",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 95,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "founder-skills",
@@ -708,7 +838,10 @@
         "founder",
         "skills"
       ],
-      "nested_count": 15
+      "nested_count": 15,
+      "lines": 90,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "frontend-slides",
@@ -723,7 +856,10 @@
         "slides",
         "ai-skill"
       ],
-      "nested_count": 1
+      "nested_count": 1,
+      "lines": 358,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "fullstack-dev",
@@ -738,7 +874,10 @@
         "dev",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 231,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "get-fortune-analysis",
@@ -754,7 +893,10 @@
         "analysis",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 406,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "gift-evaluator",
@@ -769,7 +911,10 @@
         "evaluator",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 131,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "grill-lite",
@@ -786,7 +931,10 @@
         "yagni",
         "verification"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 145,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "grill-me",
@@ -801,7 +949,10 @@
         "me",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 47,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "hand-drawn-diagrams",
@@ -817,7 +968,10 @@
         "diagrams",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 78,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "handoff",
@@ -831,7 +985,10 @@
         "handoff",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 58,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "hermes-local-agent",
@@ -847,7 +1004,10 @@
         "agent",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 58,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "humanize-chinese",
@@ -862,7 +1022,10 @@
         "chinese",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 349,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "humanizer",
@@ -876,7 +1039,10 @@
         "humanizer",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 530,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "image-edit",
@@ -891,7 +1057,10 @@
         "edit",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 409,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "image-gen-edit",
@@ -907,7 +1076,10 @@
         "edit",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 49,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "image-generation",
@@ -922,7 +1094,10 @@
         "generation",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 438,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "image-understand",
@@ -937,7 +1112,10 @@
         "understand",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 390,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "imagemagick",
@@ -951,7 +1129,10 @@
         "imagemagick",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 52,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "interview-designer",
@@ -966,7 +1147,10 @@
         "designer",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 78,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "ios-accessibility-audit",
@@ -981,7 +1165,10 @@
         "ios",
         "accessibility"
       ],
-      "nested_count": 1
+      "nested_count": 1,
+      "lines": 59,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "ios-simulator",
@@ -996,7 +1183,10 @@
         "ios",
         "simulator"
       ],
-      "nested_count": 1
+      "nested_count": 1,
+      "lines": 59,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "kreuzberg",
@@ -1010,7 +1200,10 @@
         "bundle",
         "kreuzberg"
       ],
-      "nested_count": 6
+      "nested_count": 6,
+      "lines": 72,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "last30days",
@@ -1024,7 +1217,10 @@
         "last30days",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 1699,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "linear-skill",
@@ -1042,7 +1238,10 @@
         "graphql",
         "workflow"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 467,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "llm",
@@ -1056,7 +1255,10 @@
         "llm",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 537,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "market-research-reports",
@@ -1072,7 +1274,10 @@
         "reports",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 701,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "marketing-mode",
@@ -1087,7 +1292,10 @@
         "mode",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 425,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "marketing-skills-coreyhaines",
@@ -1102,7 +1310,10 @@
         "marketing",
         "skills"
       ],
-      "nested_count": 40
+      "nested_count": 40,
+      "lines": 140,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "mcp",
@@ -1116,7 +1327,10 @@
         "mcp",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 118,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "mcp-servers",
@@ -1131,7 +1345,10 @@
         "mcp",
         "servers"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 58,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "mem0",
@@ -1145,7 +1362,10 @@
         "bundle",
         "mem0"
       ],
-      "nested_count": 9
+      "nested_count": 9,
+      "lines": 77,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "memory-edit",
@@ -1160,7 +1380,10 @@
         "edit",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 53,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "mindfulness-meditation",
@@ -1175,7 +1398,10 @@
         "meditation",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 101,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "multi-search-engine",
@@ -1191,7 +1417,10 @@
         "engine",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 106,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "nanobanana-ppt",
@@ -1206,7 +1435,10 @@
         "ppt",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 457,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "notebooklm-skill",
@@ -1221,7 +1453,10 @@
         "skill",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 332,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "nutrient-agent-skill",
@@ -1236,7 +1471,10 @@
         "nutrient",
         "agent"
       ],
-      "nested_count": 1
+      "nested_count": 1,
+      "lines": 58,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "obsidian-skills",
@@ -1251,7 +1489,10 @@
         "obsidian",
         "skills"
       ],
-      "nested_count": 5
+      "nested_count": 5,
+      "lines": 66,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "onelife-gamedev",
@@ -1266,7 +1507,10 @@
         "gamedev",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 72,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "opc-skills",
@@ -1281,7 +1525,10 @@
         "opc",
         "skills"
       ],
-      "nested_count": 12
+      "nested_count": 12,
+      "lines": 82,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "openaccountants",
@@ -1295,7 +1542,10 @@
         "bundle",
         "openaccountants"
       ],
-      "nested_count": 2
+      "nested_count": 2,
+      "lines": 63,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "orchestrator-agent",
@@ -1310,7 +1560,10 @@
         "agent",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 223,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "pdf",
@@ -1324,7 +1577,10 @@
         "pdf",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 761,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "platform-design-skills",
@@ -1339,7 +1595,10 @@
         "platform",
         "design"
       ],
-      "nested_count": 8
+      "nested_count": 8,
+      "lines": 73,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "playwright-skill",
@@ -1354,7 +1613,10 @@
         "skill",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 480,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "pm-skills-digidai",
@@ -1370,7 +1632,10 @@
         "digidai",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 366,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "pm-skills-phuryn",
@@ -1385,7 +1650,10 @@
         "pm",
         "skills"
       ],
-      "nested_count": 65
+      "nested_count": 65,
+      "lines": 189,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "podcast-generate",
@@ -1400,7 +1668,10 @@
         "generate",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 247,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "postiz-agent",
@@ -1415,7 +1686,10 @@
         "agent",
         "ai-skill"
       ],
-      "nested_count": 1
+      "nested_count": 1,
+      "lines": 524,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "ppt",
@@ -1429,7 +1703,10 @@
         "ppt",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 480,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "pptx",
@@ -1443,7 +1720,10 @@
         "pptx",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 46,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "product-manager-skills-deanpeters",
@@ -1458,7 +1738,10 @@
         "product",
         "manager"
       ],
-      "nested_count": 47
+      "nested_count": 47,
+      "lines": 158,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "qdrant-skills",
@@ -1473,7 +1756,10 @@
         "qdrant",
         "skills"
       ],
-      "nested_count": 26
+      "nested_count": 26,
+      "lines": 113,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "qingyan-research",
@@ -1488,7 +1774,10 @@
         "research",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 347,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "rails-upgrade",
@@ -1503,7 +1792,10 @@
         "upgrade",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 420,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "redis-skills",
@@ -1518,7 +1810,10 @@
         "redis",
         "skills"
       ],
-      "nested_count": 1
+      "nested_count": 1,
+      "lines": 60,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "resend-skills",
@@ -1533,7 +1828,10 @@
         "resend",
         "skills"
       ],
-      "nested_count": 5
+      "nested_count": 5,
+      "lines": 68,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "resume-skills",
@@ -1548,7 +1846,10 @@
         "resume",
         "skills"
       ],
-      "nested_count": 27
+      "nested_count": 27,
+      "lines": 116,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "seo-content-writer",
@@ -1564,7 +1865,10 @@
         "writer",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 537,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "skill-creator",
@@ -1579,7 +1883,10 @@
         "creator",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 473,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "skill-creator-anthropic",
@@ -1595,7 +1902,10 @@
         "anthropic",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 462,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "skill-finder-cn",
@@ -1611,7 +1921,10 @@
         "cn",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 111,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "skill-installer",
@@ -1626,7 +1939,10 @@
         "installer",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 91,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "skill-vetter",
@@ -1641,7 +1957,10 @@
         "vetter",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 168,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "spec-kit",
@@ -1654,7 +1973,10 @@
       "tags": [
         "submodule"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 0,
+      "upstream": "https://github.com/github/spec-kit.git",
+      "init_command": "git submodule update --init skills/spec-kit"
     },
     {
       "name": "stock-analysis-skill",
@@ -1670,7 +1992,10 @@
         "skill",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 202,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "storyboard-manager",
@@ -1685,7 +2010,10 @@
         "manager",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 494,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "superpowers",
@@ -1693,13 +2021,16 @@
       "skill_md": "skills/superpowers/SKILL.md",
       "kind": "leaf",
       "category": "meta",
-      "description": "Superpowers is a complete software development methodology for coding agents, built on top of composable skills. Source: https://github.com/obra/superpowers (MIT License) 1. When you start building something, the agent doesn't jump into writing code. Instead, it asks what you're. Use when the user asks for superpowers or mentions superpowers.",
+      "description": "Complete software development methodology for coding agents, built on composable skills (obra/superpowers): spec via Socratic questioning, bite-sized implementation plans, subagent-driven development with two-stage review, strict RED-GREEN-REFACTOR TDD. Use when starting to build something, planning a feature, or debugging systematically.",
       "trigger": "superpowers",
       "tags": [
         "superpowers",
         "ai-skill"
       ],
-      "nested_count": 14
+      "nested_count": 14,
+      "lines": 119,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "superpowers-lab",
@@ -1714,7 +2045,10 @@
         "superpowers",
         "lab"
       ],
-      "nested_count": 5
+      "nested_count": 5,
+      "lines": 68,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "tasks",
@@ -1728,7 +2062,10 @@
         "tasks",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 45,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "terraform-skill",
@@ -1743,7 +2080,10 @@
         "terraform",
         "skill"
       ],
-      "nested_count": 1
+      "nested_count": 1,
+      "lines": 59,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "translate-book",
@@ -1758,7 +2098,10 @@
         "book",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 369,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "tts",
@@ -1772,7 +2115,10 @@
         "tts",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 408,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "tutor-skills",
@@ -1787,7 +2133,10 @@
         "tutor",
         "skills"
       ],
-      "nested_count": 2
+      "nested_count": 2,
+      "lines": 62,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "tweetclaw",
@@ -1801,7 +2150,10 @@
         "bundle",
         "tweetclaw"
       ],
-      "nested_count": 1
+      "nested_count": 1,
+      "lines": 58,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "ui-skills-ibelick",
@@ -1816,7 +2168,10 @@
         "ui",
         "skills"
       ],
-      "nested_count": 4
+      "nested_count": 4,
+      "lines": 64,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "ui-ux-pro-max",
@@ -1832,7 +2187,10 @@
         "pro",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 80,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "unslop",
@@ -1846,7 +2204,10 @@
         "bundle",
         "unslop"
       ],
-      "nested_count": 15
+      "nested_count": 15,
+      "lines": 87,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "venice-skills",
@@ -1861,7 +2222,10 @@
         "venice",
         "skills"
       ],
-      "nested_count": 20
+      "nested_count": 20,
+      "lines": 99,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "vexor",
@@ -1875,7 +2239,10 @@
         "bundle",
         "vexor"
       ],
-      "nested_count": 1
+      "nested_count": 1,
+      "lines": 59,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "video-generation",
@@ -1890,7 +2257,10 @@
         "generation",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 669,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "video-understand",
@@ -1905,7 +2275,10 @@
         "understand",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 430,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "visual-design-foundations",
@@ -1921,7 +2294,10 @@
         "foundations",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 362,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "vlm",
@@ -1935,7 +2311,10 @@
         "vlm",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 466,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "web-reader",
@@ -1950,7 +2329,10 @@
         "reader",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 594,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "web-search",
@@ -1965,7 +2347,10 @@
         "search",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 446,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "web-shader-extractor",
@@ -1981,7 +2366,10 @@
         "extractor",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 193,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "whatsapp-skills",
@@ -1996,7 +2384,10 @@
         "whatsapp",
         "skills"
       ],
-      "nested_count": 3
+      "nested_count": 3,
+      "lines": 67,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "wonda",
@@ -2004,13 +2395,16 @@
       "skill_md": "skills/wonda/SKILL.md",
       "kind": "bundle",
       "category": "coding",
-      "description": "Bundle of 1 nested skills. wonda-cli: Using the Wonda CLI to generate images, videos, music, and audio from the terminal — plus LinkedIn, Reddit, and X/Twitter research and Use when user needs wonda: open exactly one nested SKILL.md below.",
+      "description": "Bundle of 1 nested skills. wonda-cli: Using the Wonda CLI to generate images, videos, music, and audio from the terminal — plus LinkedIn, Reddit, and X/Twitter research and automation. Use when the Use when user needs wonda: open exactly one nested SKILL.md below.",
       "trigger": "wonda, wonda-cli",
       "tags": [
         "bundle",
         "wonda"
       ],
-      "nested_count": 1
+      "nested_count": 1,
+      "lines": 58,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "writing-plans",
@@ -2025,7 +2419,10 @@
         "plans",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 154,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "x-article-publisher",
@@ -2040,7 +2437,10 @@
         "x",
         "article"
       ],
-      "nested_count": 1
+      "nested_count": 1,
+      "lines": 58,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "x-twitter-scraper",
@@ -2055,7 +2455,10 @@
         "x",
         "twitter"
       ],
-      "nested_count": 1
+      "nested_count": 1,
+      "lines": 58,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "xlsx",
@@ -2069,7 +2472,10 @@
         "xlsx",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 256,
+      "upstream": null,
+      "init_command": null
     },
     {
       "name": "youtube-clipper",
@@ -2084,7 +2490,10 @@
         "clipper",
         "ai-skill"
       ],
-      "nested_count": 0
+      "nested_count": 0,
+      "lines": 410,
+      "upstream": null,
+      "init_command": null
     }
   ]
 }

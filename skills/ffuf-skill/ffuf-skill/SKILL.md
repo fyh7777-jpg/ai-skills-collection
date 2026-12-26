@@ -1,6 +1,13 @@
 ---
-name: ffuf-web-fuzzing
-description: Expert guidance for ffuf web fuzzing during penetration testing, including authenticated fuzzing with raw requests, auto-calibration, and result analysis
+name: ffuf-skill
+description: >
+  Expert guidance for ffuf web fuzzing during penetration testing, including
+  authenticated fuzzing with raw requests, auto-calibration, and result
+  analysis. Use when the user asks for ffuf skill or mentions ffuf, skill.
+version: 1.0.0
+tags: [ffuf, skill, ai-skill]
+trigger: ffuf-skill, ffuf, skill
+tools: []
 ---
 
 # FFUF (Fuzz Faster U Fool) Skill
@@ -496,3 +503,24 @@ When helping users with ffuf:
     - Look for interesting endpoints: admin, api, backup, config, .git, etc.
     - Flag potential vulnerabilities: error messages, stack traces, version info
     - Suggest follow-up fuzzing on interesting findings
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй ffuf-skill.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

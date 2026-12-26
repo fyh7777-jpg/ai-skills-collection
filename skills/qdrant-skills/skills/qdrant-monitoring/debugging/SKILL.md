@@ -1,6 +1,10 @@
 ---
-name: qdrant-monitoring-debugging
+name: debugging
 description: "Diagnoses Qdrant production issues using metrics and observability tools. Use when someone reports 'optimizer stuck', 'indexing too slow', 'memory too high', 'OOM crash', 'queries are slow', 'latency spike', or 'search was fast now it's slow'. Also use when performance degrades without obvious config changes."
+version: 1.0.0
+tags: [debugging, ai-skill]
+trigger: debugging
+tools: []
 ---
 
 # How to Debug Qdrant with Metrics
@@ -50,3 +54,36 @@ Use when: queries slower than expected and you need to identify the cause.
 - Assume memory leak when page cache fills RAM (normal OS behavior)
 - Make config changes while optimizer is running (causes cascading re-optimizations)
 - Blame Qdrant before checking if bulk upload just finished (unmerged segments)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй debugging.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй debugging.
+Реши задачу в области «debugging» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

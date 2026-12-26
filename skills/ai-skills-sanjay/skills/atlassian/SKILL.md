@@ -5,6 +5,10 @@ description: |
   Use when: (1) searching/creating/updating Jira issues with JQL, (2) searching/reading/creating Confluence pages
   with CQL, (3) managing Jira workflows, transitions, and comments, (4) browsing Confluence spaces and page
   hierarchies. Supports OAuth 2.1 via MCP server (recommended) or API token authentication (fallback).
+version: 1.0.0
+tags: [atlassian, ai-skill]
+trigger: atlassian
+tools: []
 ---
 
 # Atlassian (Jira + Confluence)
@@ -221,3 +225,37 @@ Credentials stored securely using the system keyring:
 Service name: `atlassian-skill`
 
 OAuth tokens auto-refresh when expired (if refresh token is available).
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй atlassian.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй atlassian.
+Реши задачу в области «atlassian» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |

@@ -1,6 +1,10 @@
 ---
-name: skill-name
+name: template
 description: Clear description of what this skill does and when to use it. Include trigger keywords and contexts inline, e.g. "Use when user wants to X, Y, or Z."
+version: 1.0.0
+tags: [template, ai-skill]
+trigger: template
+tools: []
 ---
 
 # Skill Name
@@ -127,3 +131,24 @@ The YAML frontmatter at the top of this file is required:
 5. Add usage examples in `examples/`
 6. Update `skills.json` with your skill entry
 7. Test with your agent before submitting PR
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй template.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

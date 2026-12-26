@@ -18,6 +18,10 @@ metadata:
   author: AgriciDaniel
   version: "1.9.9"
   category: seo
+version: 1.0.0
+tags: [seo, maps, ai-skill]
+trigger: seo-maps, seo, maps
+tools: []
 ---
 
 # Maps Intelligence (March 2026)
@@ -257,3 +261,36 @@ Generate `MAPS-ANALYSIS-{domain}.md` with:
 | API rate limit hit | Report the limit. Suggest waiting or using standard (queued) method instead of live. |
 | No reviews found | Report zero review state. Recommend review generation strategy with 18-day cadence target. |
 | Multi-location detected | Ask user which location to analyze, or offer batch mode with per-location cost estimate. |
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй seo-maps.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй seo-maps.
+Реши задачу в области «seo maps» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

@@ -379,28 +379,51 @@ For common tasks, you only need to read these specific files:
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
-Используй courier-skills.
-[Опиши задачу и входные данные здесь.]
+from courier import Courier
+
+# Reads COURIER_API_KEY from env by default
+client = Courier()
+
+client.send.message(
+    message={
+        "to": {"user_id": "user-123"},
+        "template": "nt_01kmrbq6ypf25tsge12qek41r0",
+        "data": {},
+    },
+    # Pass the Idempotency-Key via extra_headers. Python does not accept
+    # idempotency_key= as a keyword argument — the header is the only way.
+    extra_headers={"Idempotency-Key": "order-confirmation-12345"},
+)
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
-Используй courier-skills.
-Реши задачу в области «courier skills» по запросу ниже.
+from courier import Courier
+
+# Reads COURIER_API_KEY from env by default
+client = Courier()
+
+client.send.message(
+    message={
+        "to": {"user_id": "user-123"},
+        "template": "nt_01kmrbq6ypf25tsge12qek41r0",
+        "data": {},
+    },
+    # Pass the Idempotency-Key via extra_headers. Python does not accept
+    # idempotency_key= as a keyword argument — the header is the only way.
+    extra_headers={"Idempotency-Key": "order-confirmation-12345"},
+)
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат по назначению навыка (Use when building notifications with Courier across email, SMS, push, in-app inbox, Slack, Teams, or WhatsApp). Ключевые разделы тела: How to Use This Skill; Handling Vague Requests; Canonical SDK Shape; Universal Rules; Official Courier Documentation.
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Use when building notifications with Courier across email, SMS, push, in-app inbox, Slack, Teams, or WhatsApp. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

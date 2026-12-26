@@ -8,6 +8,10 @@ license: Apache-2.0
 metadata:
   author: sanjay3290
   version: "1.0"
+version: 1.0.0
+tags: [elevenlabs, ai-skill]
+trigger: elevenlabs
+tools: []
 ---
 
 # ElevenLabs - Text-to-Speech & Podcast Skill
@@ -128,3 +132,37 @@ When the user asks to create a podcast from a document:
 - For podcasts, suggest voice pairs with contrasting qualities (e.g., one deep, one bright)
 - Default output to `~/Downloads/` unless the user specifies otherwise
 - For large documents, warn the user about character usage on their ElevenLabs plan
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй elevenlabs.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй elevenlabs.
+Реши задачу в области «elevenlabs» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |

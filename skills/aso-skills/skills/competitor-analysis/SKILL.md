@@ -3,6 +3,10 @@ name: competitor-analysis
 description: When the user wants to analyze competitors' App Store strategy, find keyword gaps, or understand competitive positioning. Also use when the user mentions "competitor analysis", "competitive research", "keyword gap", "what are my competitors doing", or "compare my app to". For keyword-specific research, see keyword-research. For metadata writing, see metadata-optimization.
 metadata:
   version: 1.0.0
+version: 1.0.0
+tags: [competitor, analysis, ai-skill]
+trigger: competitor-analysis, competitor, analysis
+tools: []
 ---
 
 # Competitor Analysis
@@ -161,3 +165,36 @@ These are your unique advantages — protect them.
 - `screenshot-optimization` — Redesign based on competitive creative analysis
 - `aso-audit` — Audit your own listing with competitive context
 - `ua-campaign` — Competitive paid acquisition strategy
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй competitor-analysis.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй competitor-analysis.
+Реши задачу в области «competitor analysis» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

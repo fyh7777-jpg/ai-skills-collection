@@ -1,6 +1,10 @@
 ---
 name: nanobanana
 description: Generate and edit images using Google Gemini 3 Pro Image (Nano Banana Pro). Supports text-to-image, image editing, various aspect ratios, and high-resolution output (2K/4K). Use when user wants to generate images, create images, use Gemini image generation, or do AI image generation.
+version: 1.0.0
+tags: [nanobanana, ai-skill]
+trigger: nanobanana
+tools: []
 ---
 
 # Nano Banana - AI Image Generation
@@ -199,3 +203,26 @@ soft focus background, 35mm film photography style"
 
 - [references/prompts.md](./references/prompts.md) - Prompt examples by category
 - [examples/](./examples/) - Example usage scripts
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй nanobanana.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |
+| `references/` | Справочные материалы (по требованию) |

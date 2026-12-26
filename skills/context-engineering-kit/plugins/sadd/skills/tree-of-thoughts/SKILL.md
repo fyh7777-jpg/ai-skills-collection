@@ -1,7 +1,15 @@
 ---
 name: tree-of-thoughts
-description: Execute tasks through systematic exploration, pruning, and expansion using Tree of Thoughts methodology with meta-judge evaluation specifications and multi-agent evaluation
+description: >
+  Execute tasks through systematic exploration, pruning, and expansion using
+  Tree of Thoughts methodology with meta-judge evaluation specifications and
+  multi-agent evaluation. Use when the user asks for tree of thoughts or
+  mentions tree, of, thoughts.
 argument-hint: Task description and optional output path/criteria
+version: 1.0.0
+tags: [tree, of, thoughts, ai-skill]
+trigger: tree-of-thoughts, tree, of, thoughts
+tools: []
 ---
 
 # tree-of-thoughts
@@ -940,3 +948,24 @@ The command produces different outputs depending on the adaptive strategy select
 - `specs/api/users.md` - Resource-based structure (from A), max 2-level nesting (from B), internal services (from C)
 
 </output>
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй tree-of-thoughts.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

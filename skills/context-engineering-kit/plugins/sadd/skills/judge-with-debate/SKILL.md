@@ -1,7 +1,14 @@
 ---
 name: judge-with-debate
-description: Evaluate solutions through multi-round debate between independent judges until consensus
+description: >
+  Evaluate solutions through multi-round debate between independent judges
+  until consensus. Use when the user asks for judge with debate or mentions
+  judge, with, debate.
 argument-hint: Solution path(s) and evaluation criteria
+version: 1.0.0
+tags: [judge, with, debate, ai-skill]
+trigger: judge-with-debate, judge, with, debate
+tools: []
 ---
 
 # judge-with-debate
@@ -479,3 +486,24 @@ Overall: 4.3/5 - PASS
 ```
 
 </output>
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй judge-with-debate.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

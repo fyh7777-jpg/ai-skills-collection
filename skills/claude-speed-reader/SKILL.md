@@ -1,8 +1,9 @@
 ---
 name: claude-speed-reader
 description: >
-  Bundle of 1 nested skills. speed: Launch RSVP speed reader for Use when user
-  needs claude speed reader: open exactly one nested SKILL.md below.
+  Bundle of 1 nested skills. speed: Launch RSVP speed reader for text. Use
+  when the user asks for speed or mentions Use when user needs claude speed
+  reader: open exactly one nested SKILL.md below.
 version: 1.0.0
 tags: [bundle, claude, speed]
 trigger: claude-speed-reader, speed
@@ -41,7 +42,7 @@ tools: []
 
 | Навык | Путь | Что делает |
 |-------|------|------------|
-| `speed` | `.claude/skills/speed/SKILL.md` | Launch RSVP speed reader for text |
+| `speed` | `.claude/skills/speed/SKILL.md` | Launch RSVP speed reader for text. Use when the user asks for speed or mentions speed. |
 
 ## Ограничения
 

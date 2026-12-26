@@ -1,7 +1,14 @@
 ---
 name: critique
-description: Comprehensive multi-perspective review using specialized judges with debate and consensus building
+description: >
+  Comprehensive multi-perspective review using specialized judges with debate
+  and consensus building. Use when the user asks for critique or mentions
+  critique.
 argument-hint: Optional file paths, commits, or context to review (defaults to recent changes)
+version: 1.0.0
+tags: [critique, ai-skill]
+trigger: critique
+tools: []
 ---
 
 # Work Critique Command
@@ -475,3 +482,24 @@ Based on the critique, here are recommended next steps:
 - Scores are relative to professional development standards
 - Disagreements between judges are valuable insights, not failures
 - Use findings to inform future development decisions
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй critique.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

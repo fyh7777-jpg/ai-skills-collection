@@ -1,11 +1,17 @@
 ---
 name: unslop-file
 description: >
-  Humanize natural-language memory files (CLAUDE.md, todos, preferences, docs) by removing AI-isms
-  and adding burstiness while preserving every code block, URL, path, command, and heading exactly.
-  Two modes: --deterministic (fast, regex-based, no API) and LLM (default, calls Claude for rewrite).
-  Humanized version overwrites the original file. Plain backup saved as FILE.original.md.
-  Trigger: /unslop-file <filepath> or "humanize memory file"
+  Humanize natural-language memory files (CLAUDE.md, todos, preferences, docs)
+  by removing AI-isms and adding burstiness while preserving every code block,
+  URL, path, command, and heading exactly. Two modes: --deterministic (fast,
+  regex-based, no API) and LLM (default, calls Claude for rewrite). Humanized
+  version overwrites the original file. Plain backup saved as
+  FILE.original.md. Trigger: /unslop-file or "humanize memory file". Use when
+  the user asks for unslop file or mentions unslop, file.
+version: 1.0.0
+tags: [unslop, file, ai-skill]
+trigger: unslop-file, unslop, file
+tools: []
 ---
 
 # Unslop Humanize
@@ -143,3 +149,30 @@ Everything inside ` ``` ... ``` ` is read-only. No comment changes, no whitespac
 - Backup `FILE.original.md` is written before overwrite. Never humanize a file already named `*.original.md`.
 - Sensitive paths (anything matching `.env*`, `*.pem`, `*.key`, `~/.ssh/`, `~/.aws/`, etc.) are refused before any read or API call.
 - Files larger than 500 KB are refused.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй unslop-file.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй unslop-file.
+Реши задачу в области «unslop file» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |

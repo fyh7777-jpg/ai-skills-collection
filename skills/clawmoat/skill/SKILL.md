@@ -1,14 +1,18 @@
 ---
-name: clawmoat
+name: skill
 description: >
-  Real-time AI agent security scanner. Detects prompt injection, jailbreak attempts,
-  credential/secret leaks, PII exposure, and dangerous tool calls. Activate when:
-  (1) scanning inbound messages or tool outputs for prompt injection,
-  (2) checking outbound content for credential leaks or PII,
-  (3) auditing agent session logs for security events,
-  (4) evaluating tool call safety before execution,
-  (5) user asks about security scanning or threat detection.
-  Covers OWASP Top 10 Agentic AI risks.
+  Real-time AI agent security scanner. Detects prompt injection, jailbreak
+  attempts, credential/secret leaks, PII exposure, and dangerous tool calls.
+  Activate when: (1) scanning inbound messages or tool outputs for prompt
+  injection, (2) checking outbound content for credential leaks or PII, (3)
+  auditing agent session logs for security events, (4) evaluating tool call
+  safety before execution, (5) user asks about security scanning or threat
+  detection. Covers OWASP Top 10 Agentic AI risks. Use when the user asks for
+  skill or mentions skill.
+version: 1.0.0
+tags: [skill, ai-skill]
+trigger: skill
+tools: []
 ---
 
 # ClawMoat — Security Moat for AI Agents
@@ -73,3 +77,38 @@ Each finding has a severity: `CRITICAL`, `HIGH`, `MEDIUM`, `LOW`, `INFO`.
 - Before executing tool calls from external sources
 - When sending outbound messages that might contain credentials
 - Periodically via `audit` on session logs
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй skill.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй skill.
+Реши задачу в области «skill» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |
+| `README.md` | Описание пакета |

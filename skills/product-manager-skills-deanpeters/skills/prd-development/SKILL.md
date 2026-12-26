@@ -13,6 +13,10 @@ scenarios:
   - "I need a PRD for a new AI-powered recommendation feature in our e-commerce platform"
   - "I've completed a discovery sprint and need to turn the findings into a PRD my engineers can act on"
 estimated_time: "60-120 min"
+version: 1.0.0
+tags: [prd, development, ai-skill]
+trigger: prd-development, prd, development
+tools: []
 ---
 
 
@@ -653,3 +657,24 @@ Mini example excerpt:
 **Suggested filename:** `prd-development.md`
 **Suggested placement:** `/skills/workflows/`
 **Dependencies:** Orchestrates 8+ component and interactive skills across 8 phases
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй prd-development.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

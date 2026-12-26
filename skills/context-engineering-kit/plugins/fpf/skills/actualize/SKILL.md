@@ -1,6 +1,12 @@
 ---
 name: actualize
-description: "Reconcile the project's FPF state with recent repository changes"
+description: >
+  Reconcile the project's FPF state with recent repository changes. Use when
+  the user asks for actualize or mentions actualize.
+version: 1.0.0
+tags: [actualize, ai-skill]
+trigger: actualize
+tools: []
 ---
 
 # Actualize Knowledge Base
@@ -130,3 +136,36 @@ branch: main
 - **After major changes**: Sync evidence with code changes
 - **Weekly maintenance**: Part of regular hygiene
 - **Before decisions**: Ensure evidence is still valid
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй actualize.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй actualize.
+Реши задачу в области «actualize» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

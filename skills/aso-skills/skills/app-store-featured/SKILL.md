@@ -3,6 +3,10 @@ name: app-store-featured
 description: When the user wants to get featured on the App Store or understand the editorial process. Also use when the user mentions "get featured", "App Store editorial", "App of the Day", "Today tab", "Apple featuring", or "how to get Apple to feature my app". For launch strategy, see app-launch. For ASO optimization, see aso-audit.
 metadata:
   version: 1.0.0
+version: 1.0.0
+tags: [app, store, featured, ai-skill]
+trigger: app-store-featured, app, store, featured
+tools: []
 ---
 
 # App Store Featured Strategy
@@ -211,3 +215,24 @@ Rating:             [X]/10  ████████░░
 - `screenshot-optimization` — Screenshots matter for editorial review
 - `app-launch` — Feature timing around launches
 - `review-management` — Rating must be 4.5+ before pitching
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй app-store-featured.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

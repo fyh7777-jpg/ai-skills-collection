@@ -12,6 +12,10 @@ scenarios:
   - "What is the formula for NRR and what is a good benchmark?"
   - "Give me a quick reference for CAC payback and Rule of 40"
   - "I need a fast SaaS metrics cheat sheet for a business review"
+version: 1.0.0
+tags: [finance, metrics, quickref, ai-skill]
+trigger: finance-metrics-quickref, finance, metrics, quickref
+tools: []
 ---
 
 
@@ -307,3 +311,24 @@ Quick output:
 - Adapted from `research/finance/Finance_QuickRef.md`
 - Formulas from `research/finance/Finance for Product Managers.md`
 - Decision frameworks from `research/finance/Finance_For_PMs.Putting_It_Together_Synthesis.md`
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй finance-metrics-quickref.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

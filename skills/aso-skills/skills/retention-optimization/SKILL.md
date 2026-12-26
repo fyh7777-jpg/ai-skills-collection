@@ -3,6 +3,10 @@ name: retention-optimization
 description: When the user wants to reduce churn, improve user engagement, or increase lifetime value. Also use when the user mentions "retention", "churn", "users leaving", "engagement", "DAU/MAU", "user activation", or "why are users uninstalling". For onboarding-specific issues, see app-launch. For monetization, see monetization-strategy.
 metadata:
   version: 1.0.0
+version: 1.0.0
+tags: [retention, optimization, ai-skill]
+trigger: retention-optimization, retention, optimization
+tools: []
 ---
 
 # Retention Optimization
@@ -163,3 +167,24 @@ Estimated Impact: [X]% improvement = [Y] additional monthly users
 - `monetization-strategy` — Retention's impact on revenue
 - `review-management` — Retention issues surface in reviews
 - `app-launch` — First-time user experience
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй retention-optimization.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

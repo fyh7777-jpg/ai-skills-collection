@@ -1,6 +1,10 @@
 ---
-name: qdrant-hybrid-search-prefetches
+name: search-types
 description: "Use when someone asks 'how to combine lexical and semantic retrieval', 'dense and sparse in one search?', 'how to combine multiple fields for retrieval?', 'payloads or sparse vectors for lexical?', 'which sparse embedding model to use?', 'BM25 vs SPLADE?'"
+version: 1.0.0
+tags: [search, types, ai-skill]
+trigger: search-types, search, types
+tools: []
 ---
 
 # Different Searches in One Query API Request
@@ -60,3 +64,35 @@ There are ways to make multivector retrieval cheaper (MUVERA, pooling), you can 
 - Choose any search method (for example, BM25) without evaluation of its quality & resources used.
 - Use any search method (for example, BM25) without paying attention to the specifics of their configuration and applicability to the use case.
 
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй search-types.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй search-types.
+Реши задачу в области «search types» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

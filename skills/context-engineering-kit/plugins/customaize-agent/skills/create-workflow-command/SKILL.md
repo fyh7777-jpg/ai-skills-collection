@@ -1,8 +1,15 @@
 ---
 name: create-workflow-command
-description: Create a workflow command that orchestrates multi-step execution through sub-agents with file-based task prompts
+description: >
+  Create a workflow command that orchestrates multi-step execution through
+  sub-agents with file-based task prompts. Use when the user asks for create
+  workflow command or mentions create, workflow, command.
 argument-hint: "[workflow-name] [description]"
 allowed-tools: Read, Write, Glob, Grep, Bash(mkdir:*)
+version: 1.0.0
+tags: [create, workflow, command, ai-skill]
+trigger: create-workflow-command, create, workflow, command
+tools: []
 ---
 
 # Create Workflow Command
@@ -432,3 +439,24 @@ Based on user input, create:
 5. **Update plugin.json**: Add command to plugin manifest if needed
 
 After creation, suggest testing with `/customaize-agent:test-prompt` command.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй create-workflow-command.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

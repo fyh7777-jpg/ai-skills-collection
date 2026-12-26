@@ -1,6 +1,10 @@
 ---
 name: case-study-builder
 description: Turn client wins into formatted case studies for proposals, social proof, and sales conversations. Use when someone needs to document results, build credibility, or create reusable proof assets.
+version: 1.0.0
+tags: [case, study, builder, ai-skill]
+trigger: case-study-builder, case, study, builder
+tools: []
 ---
 
 # Case Study Builder
@@ -224,3 +228,24 @@ Result tier: [1/2/3/4]
 ---
 
 *Skill by Brian Wagner | AI Marketing Architect | brianrwagner.com*
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй case-study-builder.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

@@ -1,10 +1,14 @@
 ---
-name: web-design-guidelines
+name: web
 description: Web platform design and accessibility guidelines. Use when building web interfaces, auditing accessibility, implementing responsive layouts, or reviewing web UI code. Triggers on tasks involving HTML, CSS, web components, WCAG compliance, responsive design, or web performance.
 license: MIT
 metadata:
   author: platform-design-skills
   version: "1.0.0"
+version: 1.0.0
+tags: [web, ai-skill]
+trigger: web
+tools: []
 ---
 
 # Web Platform Design Guidelines
@@ -1452,3 +1456,36 @@ Use this checklist when building or reviewing web interfaces.
 | `margin-left` / `padding-right` | Use `margin-inline-start` / `padding-inline-end` |
 | `<img>` without dimensions | Add `width` and `height` attributes |
 | Hover-only disclosure | Add `:focus-within` and click handler |
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй web.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй web.
+Реши задачу в области «web» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

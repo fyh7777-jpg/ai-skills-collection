@@ -3,6 +3,10 @@ name: app-marketing-context
 description: When the user wants to create or update their app marketing context document. Also use when the user mentions "app context", "marketing brief", "app positioning", or when starting any ASO or app marketing project. This is the foundation skill — all other skills check for this context first.
 metadata:
   version: 1.0.0
+version: 1.0.0
+tags: [app, marketing, context, ai-skill]
+trigger: app-marketing-context, app, marketing, context
+tools: []
 ---
 
 # App Marketing Context
@@ -127,3 +131,36 @@ All other skills reference this context. Start here before using:
 - `aso-audit` — Full ASO health check
 - `keyword-research` — Keyword discovery
 - `competitor-analysis` — Deep competitive analysis
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй app-marketing-context.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй app-marketing-context.
+Реши задачу в области «app marketing context» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

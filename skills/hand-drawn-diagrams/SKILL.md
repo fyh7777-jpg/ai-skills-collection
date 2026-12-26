@@ -39,28 +39,31 @@ Without it, PNG and video rendering falls back to Playwright (slower, requires b
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
 Используй hand-drawn-diagrams.
-[Опиши задачу и входные данные здесь.]
+Create hand-drawn Excalidraw diagrams, flows, explainers, wireframes, and page mockups.
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
-Используй hand-drawn-diagrams.
-Реши задачу в области «hand drawn diagrams» по запросу ниже.
+{
+  "mcpServers": {
+    "chrome-devtools-mcp": {
+      "command": "npx",
+      "args": ["chrome-devtools-mcp"]
+    }
+  }
+}
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат по назначению навыка (Create hand-drawn Excalidraw diagrams, flows, explainers, wireframes, and page mockups). Ключевые разделы тела: Recommended: Chrome DevTools MCP.
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Create hand-drawn Excalidraw diagrams, flows, explainers, wireframes, and page mockups. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

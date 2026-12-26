@@ -1,6 +1,12 @@
 ---
 name: query
-description: "Search the FPF knowledge base and display hypothesis details with assurance information"
+description: >
+  Search the FPF knowledge base and display hypothesis details with assurance
+  information. Use when the user asks for query or mentions query.
+version: 1.0.0
+tags: [query, ai-skill]
+trigger: query
+tools: []
 ---
 
 # Query Knowledge
@@ -175,3 +181,24 @@ User: /fpf:query DRR
 |-----|------|--------|----------|
 | DRR-2025-01-15-caching | 2025-01-15 | redis-caching | cdn-edge |
 ```
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй query.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

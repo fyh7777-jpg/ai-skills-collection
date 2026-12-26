@@ -1,6 +1,16 @@
 ---
 name: venice-models
-description: Discover Venice models, their capabilities, constraints, and pricing. Covers GET /models (with ?type filter), /models/traits, /models/compatibility_mapping, the ModelResponse schema (capabilities, constraints, pricing per type), and how to use this to pick the right model programmatically.
+description: >
+  Discover Venice models, their capabilities, constraints, and pricing. Covers
+  GET /models (with ?type filter), /models/traits,
+  /models/compatibility_mapping, the ModelResponse schema (capabilities,
+  constraints, pricing per type), and how to use this to pick the right model
+  programmatically. Use when the user asks for venice models or mentions
+  venice, models.
+version: 1.0.0
+tags: [venice, models, ai-skill]
+trigger: venice-models, venice, models
+tools: []
 ---
 
 # Venice Models
@@ -181,3 +191,36 @@ For extended-context runs, check if `inputTokens > p.extended?.context_token_thr
 - `model_spec.pricing` can be **missing** on free / internal models — guard against `undefined`.
 - `traits` differ by `type` — there's no "global default"; always pass `?type=...`.
 - `compatibility_mapping` resolves model IDs, not capabilities. If your caller sends `openai-gpt-54-pro` but needs vision, verify via the resolved Venice model's `capabilities.supportsVision`.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй venice-models.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй venice-models.
+Реши задачу в области «venice models» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

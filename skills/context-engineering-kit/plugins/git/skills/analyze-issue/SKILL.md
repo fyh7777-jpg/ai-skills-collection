@@ -1,8 +1,14 @@
 ---
 name: analyze-issue
-description: Analyze a GitHub issue and create a detailed technical specification
+description: >
+  Analyze a GitHub issue and create a detailed technical specification. Use
+  when the user asks for analyze issue or mentions analyze, issue.
 argument-hint: Issue number (e.g., 42)
 allowed-tools: Bash(gh issue:*), Read, Write, Glob, Grep
+version: 1.0.0
+tags: [analyze, issue, ai-skill]
+trigger: analyze-issue, analyze, issue
+tools: []
 ---
 
 Please analyze GitHub issue #$ARGUMENTS and create a technical specification.
@@ -78,3 +84,36 @@ After saving, provide a brief summary to the user confirming:
 - Issue number and title analyzed
 - File path where the specification was saved
 - Key highlights from the specification (2-3 bullet points)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй analyze-issue.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй analyze-issue.
+Реши задачу в области «analyze issue» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

@@ -9,13 +9,17 @@ description: >
   "pillar page", "hub and spoke", "content architecture", "keyword grouping",
   or "cluster plan".
 user-invokable: true
-argument-hint: "<seed-keyword or url>"
+argument-hint: ""
 license: MIT
 metadata:
   author: AgriciDaniel
   original_author: "Lutfiya Miller (Pro Hub Challenge Winner)"
   version: "1.9.9"
   category: seo
+version: 1.0.0
+tags: [seo, cluster, ai-skill]
+trigger: seo-cluster, seo, cluster
+tools: []
 ---
 
 # Semantic Topic Clustering (v1.9.0)
@@ -320,3 +324,37 @@ After cluster planning or execution completes, offer:
 ## FLOW Framework Integration
 
 For prompt-guided keyword research and gap analysis, use `/seo flow find [url|topic]` — FLOW's 5 find-stage prompts complement the SERP-overlap clustering methodology with structured discovery prompts.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй seo-cluster.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй seo-cluster.
+Реши задачу в области «seo cluster» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |

@@ -1,6 +1,10 @@
 ---
-name: qdrant-monitoring-setup
+name: setup
 description: "Guides Qdrant monitoring setup including Prometheus scraping, health probes, Hybrid Cloud metrics, alerting, and log centralization. Use when someone asks 'how to set up monitoring', 'Prometheus config', 'Grafana dashboard', 'health check endpoints', 'how to scrape Hybrid Cloud', 'what alerts to set', 'how to centralize logs', or 'audit logging'."
+version: 1.0.0
+tags: [setup, ai-skill]
+trigger: setup
+tools: []
 ---
 
 # How to Set Up Qdrant Monitoring
@@ -59,3 +63,24 @@ Use when: enterprise compliance requires centralized logs or audit trails.
 - Scrape only Qdrant nodes in Hybrid Cloud (miss cluster-exporter and operator metrics)
 - Skip monitoring setup before going to production (you will regret it)
 - Alert on page cache memory usage (it's supposed to fill available RAM, normal OS behavior)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй setup.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

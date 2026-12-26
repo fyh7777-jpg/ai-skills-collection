@@ -1,7 +1,14 @@
 ---
 name: implement-task
-description: Implement a task with automated LLM-as-Judge verification for critical steps
+description: >
+  Implement a task with automated LLM-as-Judge verification for critical
+  steps. Use when the user asks for implement task or mentions implement,
+  task.
 argument-hint: Task file [options] (e.g., "add-validation.feature.md --continue --human-in-the-loop")
+version: 1.0.0
+tags: [implement, task, ai-skill]
+trigger: implement-task, implement, task
+tools: []
 ---
 
 # Implement Task with Verification
@@ -1783,3 +1790,24 @@ This specification tells you to:
 - Use the 5-criterion rubric with specified weights
 - Do not pass threshold to judges, only use it to compare it with the average score of the judges
 - Reference existing NestJS patterns for comparison
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй implement-task.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

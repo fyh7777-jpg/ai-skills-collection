@@ -1,6 +1,13 @@
 ---
 name: write-concisely
-description: Apply writing rules to any documentation that humans will read. Makes your writing clearer, stronger, and more professional.
+description: >
+  Apply writing rules to any documentation that humans will read. Makes your
+  writing clearer, stronger, and more professional. Use when the user asks for
+  write concisely or mentions write, concisely.
+version: 1.0.0
+tags: [write, concisely, ai-skill]
+trigger: write-concisely, write, concisely
+tools: []
 ---
 
 # Writing Clearly and Concisely
@@ -1042,3 +1049,36 @@ To express habitual or repeated action, the past tense, without *would*, is usua
 | Original | Revision |
 | --- | --- |
 | Once a year he would visit the old mansion. | Once a year he visited the old mansion. |
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй write-concisely.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй write-concisely.
+Реши задачу в области «write concisely» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

@@ -3,6 +3,10 @@ name: ab-test-store-listing
 description: When the user wants to A/B test App Store product page elements to improve conversion rate. Also use when the user mentions "A/B test", "product page optimization", "test my screenshots", "test my icon", "conversion rate optimization", "CPP", or "custom product pages". For screenshot design, see screenshot-optimization. For metadata optimization, see metadata-optimization.
 metadata:
   version: 1.0.0
+version: 1.0.0
+tags: [ab, test, store, ai-skill]
+trigger: ab-test-store-listing, ab, test, store, listing
+tools: []
 ---
 
 # A/B Test Store Listing
@@ -218,3 +222,24 @@ Provide a 3-month testing calendar:
 - `metadata-optimization` — Optimize non-testable elements
 - `app-analytics` — Track conversion metrics
 - `aso-audit` — Identify what to test first
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй ab-test-store-listing.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

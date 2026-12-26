@@ -1,6 +1,16 @@
 ---
 name: venice-x402
-description: Manage Venice x402 wallet credits. Covers POST /x402/top-up (payment discovery + signed USDC settlement), GET /x402/balance/{walletAddress}, GET /x402/transactions/{walletAddress}, USDC on Base (chain 8453), minimum $5 top-up, transaction types TOP_UP/CHARGE/REFUND, and the x402 v2 PAYMENT-REQUIRED response shape returned by all inference endpoints.
+description: >
+  Manage Venice x402 wallet credits. Covers POST /x402/top-up (payment
+  discovery + signed USDC settlement), GET /x402/balance/{walletAddress}, GET
+  /x402/transactions/{walletAddress}, USDC on Base (chain 8453), minimum $5
+  top-up, transaction types TOP_UP/CHARGE/REFUND, and the x402 v2
+  PAYMENT-REQUIRED response shape returned by all inference endpoints. Use
+  when the user asks for venice x402 or mentions venice, x402.
+version: 1.0.0
+tags: [venice, x402, ai-skill]
+trigger: venice-x402, venice, x402
+tools: []
 ---
 
 # Venice x402 (wallet credits)
@@ -226,3 +236,36 @@ Use `offset + limit` and `pagination.hasMore` for paging.
 - On `/x402/balance` and `/x402/transactions`, **missing** the SIWE header returns `402` (not 401). Only a present-but-invalid header returns `401` with a `X402_SIGN_IN_*` code.
 - The x402 v2 `accepts[].amount` is in **base units** (e.g. `"5000000"` = 5 USDC). Don't multiply by decimals again.
 - `DIEM`, `BUNDLED_CREDITS`, and Bearer-account `USD` are independent from wallet credits. For account balance, use [`venice-billing`](../venice-billing/SKILL.md).
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй venice-x402.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй venice-x402.
+Реши задачу в области «venice x402» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

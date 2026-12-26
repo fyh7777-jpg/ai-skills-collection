@@ -1,7 +1,15 @@
 ---
 name: do-in-parallel
-description: Launch multiple sub-agents in parallel to execute tasks across files or targets with intelligent model selection, quality-focused prompting, and meta-judge → LLM-as-a-judge verification
-argument-hint: Task description [--files "file1.ts,file2.ts,..."] [--targets "target1,target2,..."] [--model opus|sonnet|haiku] [--output <path>]
+description: >
+  Launch multiple sub-agents in parallel to execute tasks across files or
+  targets with intelligent model selection, quality-focused prompting, and
+  meta-judge → LLM-as-a-judge verification. Use when the user asks for do in
+  parallel or mentions do, in, parallel.
+argument-hint: Task description [--files "file1.ts,file2.ts,..."] [--targets "target1,target2,..."] [--model opus|sonnet|haiku] [--output ]
+version: 1.0.0
+tags: [do, in, parallel, ai-skill]
+trigger: do-in-parallel, do, in, parallel
+tools: []
 ---
 
 # do-in-parallel
@@ -2206,3 +2214,24 @@ Use Task tool:
 - NEVER skip judge verification
 - STOP and report if context is missing (don't guess)
 - ISOLATE failures - one target failing doesn't stop others
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй do-in-parallel.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

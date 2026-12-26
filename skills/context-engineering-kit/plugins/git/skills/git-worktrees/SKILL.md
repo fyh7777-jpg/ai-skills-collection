@@ -1,6 +1,10 @@
 ---
 name: git-worktrees
 description: Use when working on multiple branches simultaneously, context switching without stashing, reviewing PRs while developing, testing in isolation, or comparing implementations across branches - provides git worktree commands and workflow patterns for parallel development with multiple working directories.
+version: 1.0.0
+tags: [git, worktrees, ai-skill]
+trigger: git-worktrees, git, worktrees
+tools: []
 ---
 
 # Git Worktrees
@@ -1360,3 +1364,24 @@ The command will prompt you about cleanup after each successful merge to help ma
 > /worktrees merge src/module.js --from ../project-feature-branch
 # After merge, cleanup is offered automatically
 ```
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй git-worktrees.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

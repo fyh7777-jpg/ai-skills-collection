@@ -1,6 +1,10 @@
 ---
 name: qdrant-model-migration
 description: "Guides embedding model migration in Qdrant without downtime. Use when someone asks 'how to switch embedding models', 'how to migrate vectors', 'how to update to a new model', 'zero-downtime model change', 'how to re-embed my data', or 'can I use two models at once'. Also use when upgrading model dimensions, switching providers, or A/B testing models."
+version: 1.0.0
+tags: [qdrant, model, migration, ai-skill]
+trigger: qdrant-model-migration, qdrant, model, migration
+tools: []
 ---
 
 # What to Do When Changing Embedding Models
@@ -83,3 +87,36 @@ For 400GB+ datasets, expect days. For small datasets (<25MB), re-indexing from s
 - Skip payload migration when using alias swap (aliases redirect queries, they do not copy data)
 - Keep ColBERT vectors co-located with dense vectors during a long migration (I/O cost degrades all queries)
 - Migrate to hybrid search without testing BM25 quality at chunk level
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй qdrant-model-migration.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй qdrant-model-migration.
+Реши задачу в области «qdrant model migration» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

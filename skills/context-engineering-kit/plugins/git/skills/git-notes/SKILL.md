@@ -1,6 +1,10 @@
 ---
 name: git-notes
 description: Use when adding metadata to commits without changing history, tracking review status, test results, code quality annotations, or supplementing commit messages post-hoc - provides git notes commands and patterns for attaching non-invasive metadata to Git objects.
+version: 1.0.0
+tags: [git, notes, ai-skill]
+trigger: git-notes, git, notes
+tools: []
 ---
 
 # Git Notes
@@ -435,3 +439,24 @@ git log --format="%H" --author="Alice" --since="2024-01-01" | \
 # Remove notes from range of commits
 git log --format="%H" HEAD~10..HEAD | xargs git notes remove --ignore-missing
 ```
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй git-notes.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

@@ -1,7 +1,13 @@
 ---
 name: setup-arxiv-mcp
-description: Guide for setup arXiv paper search MCP server using Docker MCP
+description: >
+  Guide for setup arXiv paper search MCP server using Docker MCP. Use when the
+  user asks for setup arxiv mcp or mentions setup, arxiv, mcp.
 argument-hint: Optional - specific research topics or paper sources to configure
+version: 1.0.0
+tags: [setup, arxiv, mcp, ai-skill]
+trigger: setup-arxiv-mcp, setup, arxiv, mcp
+tools: []
 ---
 
 User Input:
@@ -114,3 +120,36 @@ mcp-add name: "arxiv-mcp-server" activate: true
 ```
 
 Note: This server requires configuration of a storage path for downloaded papers.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй setup-arxiv-mcp.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй setup-arxiv-mcp.
+Реши задачу в области «setup arxiv mcp» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

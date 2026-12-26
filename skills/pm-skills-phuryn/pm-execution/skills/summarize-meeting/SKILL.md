@@ -1,6 +1,10 @@
 ---
 name: summarize-meeting
 description: "Summarize a meeting transcript into structured notes with date, participants, topic, key decisions, summary points, and action items. Use when processing meeting recordings, creating meeting notes, writing meeting minutes, or recapping discussions."
+version: 1.0.0
+tags: [summarize, meeting, ai-skill]
+trigger: summarize-meeting, summarize, meeting
+tools: []
 ---
 
 # Summarize Meeting
@@ -79,3 +83,36 @@ Meeting summaries are how knowledge spreads and accountability stays clear in pr
 - Highlight action items clearly so nothing falls through the cracks
 - If the meeting was large or complex, consider breaking points into sections by topic
 - Use "we" language to keep the team feel inclusive and collaborative
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй summarize-meeting.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй summarize-meeting.
+Реши задачу в области «summarize meeting» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

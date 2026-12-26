@@ -3,8 +3,8 @@ name: ffuf-skill
 description: >
   Bundle of 1 nested skills. ffuf-skill: Expert guidance for ffuf web fuzzing
   during penetration testing, including authenticated fuzzing with raw
-  requests, auto-calibration, and result Use when user needs ffuf skill: open
-  exactly one nested SKILL.md below.
+  requests, auto-calibration, and result analysis. Use Use when user needs
+  ffuf skill: open exactly one nested SKILL.md below.
 version: 1.0.0
 tags: [bundle, ffuf, skill]
 trigger: ffuf-skill

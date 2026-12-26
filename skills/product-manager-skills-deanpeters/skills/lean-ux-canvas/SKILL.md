@@ -12,6 +12,10 @@ scenarios:
   - "Help me run a Lean UX Canvas workshop for onboarding drop-off"
   - "Use Lean UX Canvas to frame a new AI product idea"
   - "We have a business problem but too many assumptions. Run a Lean UX Canvas session."
+version: 1.0.0
+tags: [lean, ux, canvas, ai-skill]
+trigger: lean-ux-canvas, lean, ux, canvas
+tools: []
 ---
 
 ## Purpose
@@ -559,3 +563,24 @@ Mini example excerpt:
 - **Miro / Mural** — Digital whiteboard for collaborative canvas filling
 - **Google Slides / PowerPoint** — Template available from Jeff Gothelf's site
 - **Notion / Coda** — Database view for tracking multiple canvases
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй lean-ux-canvas.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

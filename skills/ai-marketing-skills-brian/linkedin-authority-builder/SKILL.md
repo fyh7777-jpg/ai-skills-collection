@@ -1,6 +1,10 @@
 ---
 name: linkedin-authority-builder
 description: Build a LinkedIn content system for thought leadership. Use when someone needs to establish authority, attract inbound leads, or build a consistent content presence. Covers positioning, content pillars, formats, and posting rhythm.
+version: 1.0.0
+tags: [linkedin, authority, builder, ai-skill]
+trigger: linkedin-authority-builder, linkedin, authority, builder
+tools: []
 ---
 
 # LinkedIn Authority Builder
@@ -231,3 +235,24 @@ After 30 days, review with these questions:
 ---
 
 *Skill by Brian Wagner | AI Marketing Architect | brianrwagner.com*
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй linkedin-authority-builder.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

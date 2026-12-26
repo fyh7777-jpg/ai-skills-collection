@@ -1,6 +1,16 @@
 ---
 name: venice-image-generate
-description: Generate images with Venice. Covers POST /image/generate (Venice-native), POST /images/generations (OpenAI-compatible), GET /image/styles (style presets), request fields (prompt, dimensions, cfg_scale, seed, variants, style_preset, aspect_ratio, resolution, safe_mode, watermark), and response formats.
+description: >
+  Generate images with Venice. Covers POST /image/generate (Venice-native),
+  POST /images/generations (OpenAI-compatible), GET /image/styles (style
+  presets), request fields (prompt, dimensions, cfg_scale, seed, variants,
+  style_preset, aspect_ratio, resolution, safe_mode, watermark), and response
+  formats. Use when the user asks for venice image generate or mentions
+  venice, image, generate.
+version: 1.0.0
+tags: [venice, image, generate, ai-skill]
+trigger: venice-image-generate, venice, image, generate
+tools: []
 ---
 
 # Venice Image Generation
@@ -208,3 +218,36 @@ await fs.writeFile('out.webp', buf)
 - `hide_watermark: true` is advisory — Venice may still watermark content flagged by safety classifiers.
 - Old `inpaint` field is deprecated; don't use it.
 - For OpenAI-compat, `response_format: "url"` returns a **data URL**, not a hosted URL — plan for that if you're saving to storage.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй venice-image-generate.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй venice-image-generate.
+Реши задачу в области «venice image generate» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

@@ -1,7 +1,14 @@
 ---
 name: setup-codemap-cli
-description: Guide for setup Codemap CLI for intelligent codebase visualization and navigation
+description: >
+  Guide for setup Codemap CLI for intelligent codebase visualization and
+  navigation. Use when the user asks for setup codemap cli or mentions setup,
+  codemap, cli.
 argument-hint: Optional - specific configuration preferences or OS type
+version: 1.0.0
+tags: [setup, codemap, cli, ai-skill]
+trigger: setup-codemap-cli, setup, codemap, cli
+tools: []
 ---
 
 User Input:
@@ -241,3 +248,24 @@ codemap --diff
   }
 }
 ```
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй setup-codemap-cli.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

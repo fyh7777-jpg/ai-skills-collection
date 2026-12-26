@@ -1,7 +1,15 @@
 ---
 name: ios-simulator-skill
 version: 1.4.0
-description: 22 production-ready scripts for iOS app testing, building, and automation. Provides semantic UI navigation, build automation, accessibility testing, and simulator lifecycle management. Optimized for AI agents with minimal token output.
+description: >
+  22 production-ready scripts for iOS app testing, building, and automation.
+  Provides semantic UI navigation, build automation, accessibility testing,
+  and simulator lifecycle management. Optimized for AI agents with minimal
+  token output. Use when the user asks for ios simulator skill or mentions
+  ios, simulator, skill.
+tags: [ios, simulator, skill, ai-skill]
+trigger: ios-simulator-skill, ios, simulator, skill
+tools: []
 ---
 
 # iOS Simulator Skill
@@ -245,3 +253,37 @@ Screenshots cost 1,600–6,300 tokens depending on size. The accessibility tree 
 ---
 
 Use these scripts directly or let Claude Code invoke them automatically when your request matches the skill description.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй ios-simulator-skill.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй ios-simulator-skill.
+Реши задачу в области «ios simulator skill» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |

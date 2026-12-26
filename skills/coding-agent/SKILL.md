@@ -127,28 +127,25 @@ This skill makes NO network requests.
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
 Используй coding-agent.
-[Опиши задачу и входные данные здесь.]
+Coding workflow with planning, implementation, verification, and testing for clean software development.
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
-Используй coding-agent.
-Реши задачу в области «coding agent» по запросу ниже.
+~/code/
+  - memory.md    # User-provided preferences only
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат по назначению навыка (Coding workflow with planning, implementation, verification, and testing for clean software development). Ключевые разделы тела: When to Use; Architecture; Quick Reference; Scope; Core Rules.
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Coding workflow with planning, implementation, verification, and testing for clean software development. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

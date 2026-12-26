@@ -1,6 +1,16 @@
 ---
 name: venice-audio-speech
-description: Generate speech from text via POST /audio/speech. Covers TTS models (Kokoro, Qwen 3, xAI, Inworld, Chatterbox, Orpheus, ElevenLabs Turbo, MiniMax, Gemini Flash), voices per family, output formats (mp3/opus/aac/flac/wav/pcm), streaming, prompt/emotion styling, temperature/top_p, and language hints.
+description: >
+  Generate speech from text via POST /audio/speech. Covers TTS models (Kokoro,
+  Qwen 3, xAI, Inworld, Chatterbox, Orpheus, ElevenLabs Turbo, MiniMax, Gemini
+  Flash), voices per family, output formats (mp3/opus/aac/flac/wav/pcm),
+  streaming, prompt/emotion styling, temperature/top_p, and language hints.
+  Use when the user asks for venice audio speech or mentions venice, audio,
+  speech.
+version: 1.0.0
+tags: [venice, audio, speech, ai-skill]
+trigger: venice-audio-speech, venice, audio, speech
+tools: []
 ---
 
 # Venice TTS (`/audio/speech`)
@@ -150,3 +160,24 @@ For other families, emotion comes from the **voice choice itself** (e.g. Inworld
 - `streaming: true` + SDKs: some OpenAI SDK versions don't expose streaming for `audio.speech.create`; call the REST endpoint directly and consume the HTTP body.
 - `speed` compounds with model internal speech rate — extreme values (`0.25`, `4.0`) often sound unnatural; keep within `0.8–1.3` for narration.
 - Voice names are case-sensitive (`eve` ≠ `EVE`, `af_sky` ≠ `AF_SKY`).
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй venice-audio-speech.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

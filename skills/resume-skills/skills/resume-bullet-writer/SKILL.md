@@ -1,6 +1,13 @@
 ---
-name: Resume Bullet Writer
-description: Transform weak resume bullets into achievement-focused statements with metrics and impact
+name: resume-bullet-writer
+description: >
+  Transform weak resume bullets into achievement-focused statements with
+  metrics and impact. Use when the user asks for resume bullet writer or
+  mentions resume, bullet, writer.
+version: 1.0.0
+tags: [resume, bullet, writer, ai-skill]
+trigger: resume-bullet-writer, resume, bullet, writer
+tools: []
 ---
 
 # Resume Bullet Writer
@@ -435,3 +442,24 @@ For each resume bullet:
 5. ✅ Test length → Keep to 1-2 lines
 6. ✅ Read aloud → Ensure it sounds natural
 7. ✅ Verify relevance → Aligns with target role
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй resume-bullet-writer.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

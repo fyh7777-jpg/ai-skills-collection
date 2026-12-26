@@ -1,6 +1,10 @@
 ---
-name: qdrant-scaling-qps
+name: scaling-qps
 description: "Guides Qdrant query throughput (QPS) scaling. Use when someone asks 'how to increase QPS', 'need more throughput', 'queries per second too low', 'batch search', 'read replicas', or 'how to handle more concurrent queries'."
+version: 1.0.0
+tags: [scaling, qps, ai-skill]
+trigger: scaling-qps, scaling, qps
+tools: []
 ---
 
 # Scaling for Query Throughput (QPS)
@@ -54,3 +58,24 @@ In this case:
 - Do not use many small segments for throughput workloads (increases per-query overhead)
 - Do not scale horizontally when IOPS-bound without also upgrading disk tier
 - Do not run at >90% RAM (OS cache eviction = severe performance degradation)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй scaling-qps.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

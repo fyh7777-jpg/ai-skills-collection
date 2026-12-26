@@ -1,6 +1,20 @@
 ---
 name: classifying-tax-transactions
-description: Content skill for classifying business bank transactions into US federal Schedule C (Form 1040) line items for sole proprietors and single-member LLCs disregarded for federal tax. Tax year 2025. Federal only. Supplies the Tier 1 deterministic vendor pattern library, Tier 2 conservative-default table, and refusal catalog. MUST be loaded alongside the tax-workflow-base skill which provides the three-state contract, citation discipline, structured-question form, and reviewer-attention output spec. This skill alone supplies rules but no workflow; the base alone supplies workflow but no rules.
+description: >
+  Content skill for classifying business bank transactions into US federal
+  Schedule C (Form 1040) line items for sole proprietors and single-member
+  LLCs disregarded for federal tax. Tax year 2025. Federal only. Supplies the
+  Tier 1 deterministic vendor pattern library, Tier 2 conservative-default
+  table, and refusal catalog. MUST be loaded alongside the tax-workflow-base
+  skill which provides the three-state contract, citation discipline,
+  structured-question form, and reviewer-attention output spec. This skill
+  alone supplies rules but no workflow; the base alone supplies workflow but
+  no rules. Use when the user asks for classifying tax transactions or
+  mentions classifying, tax, transactions.
+version: 1.0.0
+tags: [classifying, tax, transactions, ai-skill]
+trigger: classifying-tax-transactions, classifying, tax, transactions
+tools: []
 ---
 
 # Schedule C Transaction Classifier
@@ -101,3 +115,36 @@ This skill is provided "AS IS", without warranty of any kind, express or implied
 The authors, contributors, distributors, and any party referenced by this skill assume **no liability whatsoever** for any direct, indirect, incidental, consequential, special, exemplary, or punitive damages arising from the use of, or inability to use, this skill or any output it produces — including but not limited to: incorrect classifications, missed deductions, incorrect tax positions, IRS penalties, interest, audit costs, professional fees, or any other loss.
 
 The user assumes **all risk** associated with using this skill and any output it produces. Every output must be independently reviewed and signed off by a qualified human professional credentialed under Treasury Department Circular 230 (Enrolled Agent, CPA, or attorney) before any reliance, filing, or communication with the Internal Revenue Service or any other taxing authority. The reviewing professional, not this skill, is responsible for the final tax positions and the accuracy of any return filed. Use of this skill constitutes acceptance of these terms.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй classifying-tax-transactions.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй classifying-tax-transactions.
+Реши задачу в области «classifying tax transactions» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

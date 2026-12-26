@@ -4,6 +4,10 @@ description: Run an end-to-end product strategy session across positioning, disc
 intent: >-
   Guide product managers through a comprehensive product strategy session by orchestrating positioning, problem framing, customer discovery, and roadmap planning skills into a cohesive end-to-end process. Use this to move from vague strategic direction to concrete, validated product strategy with clear positioning, target customers, problem statements, and prioritized roadmap—ensuring alignment across stakeholders before committing to execution.
 type: workflow
+version: 1.0.0
+tags: [product, strategy, session, ai-skill]
+trigger: product-strategy-session, product, strategy, session
+tools: []
 ---
 
 
@@ -424,3 +428,24 @@ Mini example excerpt:
 **Suggested filename:** `product-strategy-session.md`
 **Suggested placement:** `/skills/workflows/`
 **Dependencies:** Orchestrates 15+ component and interactive skills across 6 phases
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй product-strategy-session.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

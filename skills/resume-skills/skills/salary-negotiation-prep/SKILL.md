@@ -1,6 +1,13 @@
 ---
-name: Salary Negotiation Prep
-description: Research market rates, build negotiation strategy, and create counter-offer scripts
+name: salary-negotiation-prep
+description: >
+  Research market rates, build negotiation strategy, and create counter-offer
+  scripts. Use when the user asks for salary negotiation prep or mentions
+  salary, negotiation, prep.
+version: 1.0.0
+tags: [salary, negotiation, prep, ai-skill]
+trigger: salary-negotiation-prep, salary, negotiation, prep
+tools: []
 ---
 
 # Salary Negotiation Prep
@@ -376,3 +383,36 @@ When preparing salary negotiation:
 8. ✅ Get agreement in writing
 9. ✅ Review final offer letter carefully
 10. ✅ Sign and celebrate!
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй salary-negotiation-prep.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй salary-negotiation-prep.
+Реши задачу в области «salary negotiation prep» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

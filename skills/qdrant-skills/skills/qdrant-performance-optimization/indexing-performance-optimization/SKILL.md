@@ -1,6 +1,10 @@
 ---
-name: qdrant-indexing-performance-optimization
+name: indexing-performance-optimization
 description: "Diagnoses and fixes slow Qdrant indexing and data ingestion. Use when someone reports 'uploads are slow', 'indexing takes forever', 'optimizer is stuck', 'HNSW build time too long', or 'data uploaded but search is bad'. Also use when optimizer status shows errors, segments won't merge, or indexing threshold questions arise."
+version: 1.0.0
+tags: [indexing, performance, optimization, ai-skill]
+trigger: indexing-performance-optimization, indexing, performance, optimization
+tools: []
 ---
 
 # What to Do When Qdrant Indexing Is Too Slow
@@ -78,3 +82,36 @@ Read more about ACORN in [documentation](https://search.qdrant.tech/md/documenta
 - Do not create payload indexes AFTER HNSW is built (breaks filterable vector index)
 - Do not use `m=0` for bulk uploads into an existing collection, it might drop the existing HNSW and cause long reindexing 
 - Do not upload one point at a time (per-request overhead dominates)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй indexing-performance-optimization.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй indexing-performance-optimization.
+Реши задачу в области «indexing performance optimization» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

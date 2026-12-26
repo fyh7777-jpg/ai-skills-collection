@@ -13,6 +13,10 @@ scenarios:
   - "I need to map the customer journey for our B2B SaaS onboarding experience from signup to first value"
   - "Create a journey map for a PM leader evaluating our skills repo — from discovery through loyalty"
 estimated_time: "20-30 min"
+version: 1.0.0
+tags: [customer, journey, map, ai-skill]
+trigger: customer-journey-map, customer, journey, map
+tools: []
 ---
 
 
@@ -344,3 +348,24 @@ Mini example excerpt:
 **Suggested filename:** `customer-journey-map.md`
 **Suggested placement:** `/skills/components/`
 **Dependencies:** References `skills/proto-persona/SKILL.md`, `skills/jobs-to-be-done/SKILL.md`, `skills/problem-statement/SKILL.md`
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй customer-journey-map.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

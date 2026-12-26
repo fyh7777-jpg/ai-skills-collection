@@ -1,6 +1,13 @@
 ---
-name: Job Description Analyzer
-description: Analyze job postings, calculate match scores, identify gaps, and create application strategy
+name: job-description-analyzer
+description: >
+  Analyze job postings, calculate match scores, identify gaps, and create
+  application strategy. Use when the user asks for job description analyzer or
+  mentions job, description, analyzer.
+version: 1.0.0
+tags: [job, description, analyzer, ai-skill]
+trigger: job-description-analyzer, job, description, analyzer
+tools: []
 ---
 
 # Job Description Analyzer
@@ -455,3 +462,36 @@ When analyzing a job:
 - May indicate: Previous hire didn't work out, role expanded, or first search failed
 - Worth applying, but research why it was reposted
 - Check if requirements changed from original posting
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй job-description-analyzer.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй job-description-analyzer.
+Реши задачу в области «job description analyzer» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

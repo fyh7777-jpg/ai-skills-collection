@@ -1,13 +1,18 @@
 ---
 name: memory-triage
 description: >
-  Persistent long-term memory protocol powered by mem0.
-  Evaluate conversations for durable facts worth storing via memory_add.
-  Handles identity, preferences, decisions, configurations, rules,
-  projects, and relationships. Loaded by the openclaw-mem0 plugin when skills mode is active.
+  Persistent long-term memory protocol powered by mem0. Evaluate conversations
+  for durable facts worth storing via memory_add. Handles identity,
+  preferences, decisions, configurations, rules, projects, and relationships.
+  Loaded by the openclaw-mem0 plugin when skills mode is active. Use when the
+  user asks for memory triage or mentions memory, triage.
 user-invocable: false
 metadata:
   {"openclaw": {"always": false, "injected": true, "emoji": "🧠", "requires": {"env": ["MEM0_API_KEY", "OPENAI_API_KEY", "ANTHROPIC_API_KEY"], "bins": []}}}
+version: 1.0.0
+tags: [memory, triage, ai-skill]
+trigger: memory-triage, memory, triage
+tools: []
 ---
 
 # Memory Protocol
@@ -387,3 +392,24 @@ User: "Hi"
 Agent: "Hello! How can I help?"
 → No memory operations. No extractable facts.
 ```
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй memory-triage.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

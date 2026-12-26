@@ -14,6 +14,10 @@ scenarios:
   - "I'm evaluating a CPO offer and want to know what questions to ask the hiring CEO"
   - "I'm two months into a new role and want to validate what I've learned before I start acting"
 estimated_time: "20-30 min"
+version: 1.0.0
+tags: [executive, onboarding, playbook, ai-skill]
+trigger: executive-onboarding-playbook, executive, onboarding, playbook
+tools: []
 ---
 
 ## Purpose
@@ -278,3 +282,24 @@ See `examples/sample.md` for a full 30-60-90 diagnostic walkthrough with concret
 - Michael Watkins, *The First 90 Days* — Foundational reference for structured leadership transitions
 - Patrick Lencioni, *Five Dysfunctions of a Team* — Diagnostic for executive team dysfunction
 - Marty Cagan, *Empowered* — Organizational dynamics and product leadership at scale
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй executive-onboarding-playbook.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

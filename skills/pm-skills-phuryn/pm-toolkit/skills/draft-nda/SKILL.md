@@ -1,6 +1,10 @@
 ---
 name: draft-nda
 description: "Draft a detailed Non-Disclosure Agreement between two parties covering information types, jurisdiction, and clauses needing legal review. Use when creating confidentiality agreements or preparing an NDA for a partnership."
+version: 1.0.0
+tags: [draft, nda, ai-skill]
+trigger: draft-nda, draft, nda
+tools: []
 ---
 # NDA (Non-Disclosure Agreement) Drafting
 
@@ -158,3 +162,24 @@ Guidance on:
 - Consider mutual vs. one-way requirements
 - Think about duration: How long should the information be protected?
 - Always have an attorney review before any party signs
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй draft-nda.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

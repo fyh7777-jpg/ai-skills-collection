@@ -13,6 +13,10 @@ scenarios:
   - "My team uses AI tools but I'm not sure if we're working differently or just automating the same tasks"
   - "I want to assess my product org's AI maturity and prioritize where to invest next quarter"
 estimated_time: "15-20 min"
+version: 1.0.0
+tags: [ai, shaped, readiness, ai-skill]
+trigger: ai-shaped-readiness-advisor, ai, shaped, readiness, advisor
+tools: []
 ---
 
 ## Purpose
@@ -921,3 +925,24 @@ Would you like me to create a progress tracker for your AI-shaped transformation
 - **Ethan Mollick** — *Co-Intelligence* (on AI as co-intelligence, not replacement)
 - **Shreyas Doshi** — Twitter threads on PM judgment augmentation with AI
 - **Lenny Rachitsky** — Newsletter interviews with AI-forward PMs
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй ai-shaped-readiness-advisor.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

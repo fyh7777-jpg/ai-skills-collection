@@ -1,11 +1,16 @@
 ---
 name: mem0-mcp
 description: >
-  Mem0 memory protocol for agents using the mem0 MCP tools (Claude Code, Cursor,
-  Codex, and any other MCP-aware runtime). Decide deliberately when memory context
-  would help, run targeted searches with metadata filters when it would, and store
-  key learnings as work completes. Use the mem0 MCP tools (add_memory,
-  search_memories, get_memories, etc.) for all memory operations.
+  Mem0 memory protocol for agents using the mem0 MCP tools (Claude Code,
+  Cursor, Codex, and any other MCP-aware runtime). Decide deliberately when
+  memory context would help, run targeted searches with metadata filters when
+  it would, and store key learnings as work completes. Use the mem0 MCP tools
+  (add_memory, search_memories, get_memories, etc.) for all memory operations.
+  Use when the user asks for mem0 mcp or mentions mem0, mcp.
+version: 1.0.0
+tags: [mem0, mcp, ai-skill]
+trigger: mem0-mcp, mem0, mcp
+tools: []
 ---
 
 # Mem0 MCP Memory Protocol
@@ -168,3 +173,36 @@ Include metadata: `{"type": "session_state"}`
 - Do NOT write to MEMORY.md or any file-based memory. Use mem0 MCP tools exclusively.
 - Only store genuinely useful learnings. Skip trivial interactions.
 - Use specific, searchable language in memory content.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй mem0-mcp.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй mem0-mcp.
+Реши задачу в области «mem0 mcp» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

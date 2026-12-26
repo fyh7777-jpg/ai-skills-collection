@@ -97,6 +97,23 @@ def categories_from_development(root, dir_names):
     return mapping
 
 
+def submodule_map(root):
+    """path -> url из .gitmodules."""
+    out = {}
+    gm = os.path.join(root, ".gitmodules")
+    if not os.path.exists(gm):
+        return out
+    cur_path = None
+    for line in open(gm, encoding="utf-8", errors="replace"):
+        s = line.strip()
+        if s.startswith("path"):
+            cur_path = s.split("=", 1)[-1].strip()
+        elif s.startswith("url") and cur_path:
+            out[cur_path] = s.split("=", 1)[-1].strip()
+            cur_path = None
+    return out
+
+
 def count_nested(dir_path):
     n = 0
     for _root, _dirs, files in os.walk(dir_path):
@@ -114,6 +131,7 @@ def build_catalog(root="."):
         cat_map.setdefault(k, v)
     sub_paths = _submodule_paths(root)
     submodule_names = {os.path.basename(p.rstrip("/")) for p in sub_paths}
+    sub_urls = submodule_map(root)
 
     skills, total_files = [], 0
     for d in dir_names:
@@ -126,13 +144,17 @@ def build_catalog(root="."):
                 "name": d, "path": f"skills/{d}", "skill_md": None, "kind": "submodule",
                 "category": cat_map.get(d), "description": "Submodule: требуется git submodule update --init -- skills/" + d,
                 "trigger": "", "tags": ["submodule"], "nested_count": nested_total,
+                "lines": 0, "upstream": sub_urls.get(f"skills/{d}"),
+                "init_command": f"git submodule update --init skills/{d}",
             })
             continue
         kind = "leaf"
         desc = trigger = ""
         tags = []
+        lines = 0
         if os.path.exists(md_path):
             text = open(md_path, encoding="utf-8", errors="replace").read()
+            lines = len(text.splitlines())
             if "<!-- generated: bundle-index" in text:
                 kind = "bundle"
             meta, _ = parse_frontmatter(text)
@@ -147,9 +169,11 @@ def build_catalog(root="."):
             "kind": kind, "category": cat_map.get(d),
             "description": " ".join(desc.split()), "trigger": " ".join(trigger.split()),
             "tags": [str(t) for t in tags], "nested_count": max(nested_total - 1, 0),
+            "lines": lines, "upstream": None, "init_command": None,
         })
 
-    counts = {"leaf": 0, "bundle": 0, "submodule": 0}
+    counts = {"leaf": 0, "bundle": 0, "submodule": 0,
+              "long_body": sum(1 for s in skills if s["lines"] >= 500)}
     cat_counts = {}
     for s in skills:
         counts[s["kind"]] = counts.get(s["kind"], 0) + 1
@@ -161,7 +185,7 @@ def build_catalog(root="."):
             categories[slug] = {"name": title, "count": cat_counts[slug]}
     known = sum(1 for s in skills if s["category"])
     catalog = {
-        "version": "3.0.0",
+        "version": "3.1.0",
         "generated_by": "scripts/generate_catalog.py",
         "standard": "https://agentskills.io/specification",
         "repository": "https://github.com/fyh7777-jpg/ai-skills-collection",
@@ -201,9 +225,19 @@ def render_catalog_md(catalog):
             desc = s["description"]
             if len(desc) > 130:
                 desc = desc[:127].rsplit(" ", 1)[0] + "…"
-            path = f"`{s['skill_md']}`" if s["skill_md"] else f"`{s['path']}` (инициализировать сабмодуль)"
+            path = f"`{s['skill_md']}`" if s["skill_md"] else f"`{s['path']}` (init: `{s['init_command']}`)"
             extra = f", вложенных: {s['nested_count']}" if s["nested_count"] else ""
             lines.append(f"- `{s['name']}` ({s['kind']}{extra}) — {desc} → {path}")
+        lines.append("")
+    longs = sorted((s for s in catalog["skills"] if s["lines"] >= 500),
+                   key=lambda s: -s["lines"])
+    if longs:
+        lines.append(f"## Длинные тела (≥500 строк, {len(longs)})")
+        lines.append("")
+        lines.append("Спека agentskills.io рекомендует <500 строк: кандидаты на вынос справочных разделов в `references/`.")
+        lines.append("")
+        for s in longs:
+            lines.append(f"- `{s['name']}` — {s['lines']} строк → `{s['skill_md']}`")
         lines.append("")
     lines += ["## Перегенерация", "", "```bash", "python3 scripts/generate_catalog.py", "```", ""]
     return "\n".join(lines)

@@ -1,6 +1,10 @@
 ---
 name: integrate-whatsapp
 description: "Connect WhatsApp to your product with Kapso: onboard customers with setup links, detect connections, receive events via webhooks, and send messages/templates/media. Also manage WhatsApp Flows (create/update/publish, data endpoints, encryption). Use when integrating WhatsApp end-to-end."
+version: 1.0.0
+tags: [integrate, whatsapp, ai-skill]
+trigger: integrate-whatsapp, integrate, whatsapp
+tools: []
 ---
 
 # Integrate WhatsApp
@@ -398,3 +402,27 @@ node scripts/openapi-explore.mjs --spec platform search "setup link"
 |scripts/lib/webhooks:{args.js,kapso-api.js,webhook.js}
 ```
 <!-- FILEMAP:END -->
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй integrate-whatsapp.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |
+| `references/` | Справочные материалы (по требованию) |
+| `assets/` | Ресурсы и шаблоны |

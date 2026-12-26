@@ -1,6 +1,17 @@
 ---
 name: venice-errors
-description: Handle Venice API errors correctly. Covers the StandardError / DetailedError / ContentViolationError / X402InferencePaymentRequired body shapes, every meaningful status code (400, 401, 402, 403, 415, 422, 429, 500, 503, 504), the 402 PAYMENT-REQUIRED header used by x402 inference, 422 content-policy suggested_prompt retry pattern, 429 rate-limit headers, and an exponential-backoff retry strategy with idempotency.
+description: >
+  Handle Venice API errors correctly. Covers the StandardError / DetailedError
+  / ContentViolationError / X402InferencePaymentRequired body shapes, every
+  meaningful status code (400, 401, 402, 403, 415, 422, 429, 500, 503, 504),
+  the 402 PAYMENT-REQUIRED header used by x402 inference, 422 content-policy
+  suggested_prompt retry pattern, 429 rate-limit headers, and an
+  exponential-backoff retry strategy with idempotency. Use when the user asks
+  for venice errors or mentions venice, errors.
+version: 1.0.0
+tags: [venice, errors, ai-skill]
+trigger: venice-errors, venice, errors
+tools: []
 ---
 
 # Venice errors & retries
@@ -207,3 +218,36 @@ When present on a response, keep the `X-Request-ID` header. Include it in suppor
 - `DetailedError.details` is a Zod `_errors` tree, not a flat map. Walk it recursively.
 - Some endpoints (image generation) echo `X-Rate-Limit` variants — treat any header whose name starts with `X-RateLimit` as advisory.
 - Don't treat an empty `stream` chunk as an error — send-keepalives look like `data: [DONE]` or empty lines.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй venice-errors.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй venice-errors.
+Реши задачу в области «venice errors» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

@@ -12,6 +12,10 @@ scenarios:
   - "Which prioritization framework should my startup use right now?"
   - "Help me choose between RICE and value/effort for roadmap planning"
   - "We keep arguing about prioritization. Recommend a framework."
+version: 1.0.0
+tags: [prioritization, advisor, ai-skill]
+trigger: prioritization-advisor, prioritization, advisor
+tools: []
 ---
 
 
@@ -446,3 +450,24 @@ After collecting responses, the agent recommends a framework:
 **Suggested filename:** `prioritization-advisor.md`
 **Suggested placement:** `/skills/interactive/`
 **Dependencies:** None (standalone, but informs roadmap and backlog decisions)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй prioritization-advisor.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

@@ -1,6 +1,10 @@
 ---
 name: swiftui-wcag-accessibility-auditor
 description: Audit SwiftUI iOS feature code for accessibility against WCAG 2.2 Level A/AA and return patch-ready fixes. Use when reviewing SwiftUI views/screens (including auth, forms, settings, and custom controls) and you need both standards traceability (WCAG + WCAG2Mobile interpretation) and practical, minimal code changes in a concise priority-grouped Markdown format with user follow-up checks for code-indeterminate behavior.
+version: 1.0.0
+tags: [swiftui, wcag, accessibility, ai-skill]
+trigger: swiftui-wcag-accessibility-auditor, swiftui, wcag, accessibility, auditor
+tools: []
 ---
 
 # SwiftUI WCAG Accessibility Auditor
@@ -117,3 +121,25 @@ Then consult `references/ios-accessibility-api-examples.md` for pattern interpre
 - `references/ios-accessibility-api-examples.md`: SwiftUI + UIKit API examples (use SwiftUI sections first in this skill).
 - `references/swiftui-remediation-guide.md`: SwiftUI patch strategy, non-goals, priorities, and fix patterns.
 - `references/swiftui-manual-checklist.md`: compact user manual validation checklist for follow-up checks.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй swiftui-wcag-accessibility-auditor.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |

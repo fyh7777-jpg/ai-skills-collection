@@ -3,6 +3,10 @@ name: custom-product-pages
 description: When the user wants to design, deploy, or measure Apple Custom Product Pages (CPP) — the alternate App Store product pages with different screenshots, preview videos, and promo text shown to users coming from specific URLs (typically ad campaigns or social posts). Use when the user mentions "Custom Product Page", "CPP", "alternate product page", "App Store URL variant", "ASA CPP", "campaign-specific landing page", "product page per audience", "App Store Connect CPP", "ppoUrl", "?cpp=" parameter, or "show different screenshots to different ad audiences". For App Store A/B tests on the default page, see ab-test-store-listing. For paid ad campaigns that route to CPPs, see apple-search-ads or ua-campaign.
 metadata:
   version: 1.0.0
+version: 1.0.0
+tags: [custom, product, pages, ai-skill]
+trigger: custom-product-pages, custom, product, pages
+tools: []
 ---
 
 # Custom Product Pages (CPP)
@@ -150,3 +154,24 @@ Cross-reference with MMP / ASA / Meta to tie CPP performance to upstream campaig
 - Meta/TikTok/Google ads that route to these CPPs → `ua-campaign`
 - Designing the screenshot variants for each CPP → `screenshot-optimization`
 - Designing the preview video variants → `app-preview-video`
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй custom-product-pages.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

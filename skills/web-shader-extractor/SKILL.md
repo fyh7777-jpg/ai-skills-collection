@@ -150,28 +150,37 @@ URL 或 HTML 特征匹配已知平台 → 直接跳转专用工作流（跳过�
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
 Используй web-shader-extractor.
-[Опиши задачу и входные данные здесь.]
+从网页中提取 WebGL/Canvas/Shader 视觉特效代码，反混淆后移植为独立原生 JS 项目。 触发条件：用户提供网址并要求提取 shader、提取特效、提取动画效果、提取 canvas 效果、 复刻某网站的视觉效果、"把这个网站的背景效果扒下来" 等。.
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
-Используй web-shader-extractor.
-Реши задачу в области «web shader extractor» по запросу ниже.
+canvas-info.json 的 dataEngine 字段：
+├─ "three.js rXXX" → Three.js（r170+ 可能是 TSL → references/tsl-extraction.md）
+├─ "Babylon.js vX.X" → Babylon.js
+├─ null → 进一步区分：
+│   ├─ bundle 含 createShader/shaderSource → Raw WebGL / PixiJS
+│   └─ bundle 含 getContext('2d') 且无 WebGL 调用 → 2D Canvas（→ references/porting-strategy.md § 2D Canvas）
+└─ 无 canvas → CSS/SVG 动画
+
+URL 或 HTML 特征匹配已知平台 → 直接跳转专用工作流（跳过通用 Phase 3-4）：
+├─ unicorn.studio → references/unicorn-studio.md（Firestore REST API 直取配置+shader）
+└─ shaders.com → references/shaders-com.md（Nuxt payload + XOR 解码 + TSL→GLSL 翻译）
+
+扫描确认：bash scripts/scan-bundle.sh /tmp/*.js
+→ 框架特征速查 references/tech-signatures.md
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат по назначению навыка (从网页中提取 WebGL/Canvas/Shader 视觉特效代码，反混淆后移植为独立原生 JS 项目。 触发条件：用户提供网址并要求提取 shader、提取特效、提取动画效果、提取 canvas 效果、 复刻某网站的视觉效果、"把这个网站的背景效果扒下来" 等。). Ключевые разделы тела: Phase 0: 环境检查（首次自动执行）; Phase 1: 获取源码; 目标效果（一句话描述）; 提取思路与时间线（每个迭代的问题→修复）; 场景结构（组件树/图层结构）.
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: 从网页中提取 WebGL/Canvas/Shader 视觉特效代码，反混淆后移植为独立原生 JS 项目。 触发条件：用户提供网址并要求提取 shader、提取特效、提取动画效果、提取 canvas 效果、 复刻某网站的视觉效果、"把这个网站的背景效果扒下来" 等。. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

@@ -1,10 +1,14 @@
 ---
-name: android-design-guidelines
+name: android
 description: Material Design 3 and Android platform guidelines. Use when building Android apps with Jetpack Compose or XML layouts, implementing Material You, navigation, or accessibility. Triggers on tasks involving Android UI, Compose components, dynamic color, or Material Design compliance.
 license: MIT
 metadata:
   author: platform-design-skills
   version: "1.0.0"
+version: 1.0.0
+tags: [android, ai-skill]
+trigger: android
+tools: []
 ---
 
 # Android Platform Design Guidelines — Material Design 3
@@ -1049,3 +1053,36 @@ Use this checklist to evaluate Android UI implementations:
 | `READ_EXTERNAL_STORAGE` for photos | Unnecessary since Android 13 | Use Photo Picker API |
 | Blocking UI on permission denial | Punishes the user | Graceful degradation |
 | Manual color palette selection | Inconsistent tonal relationships | Use Material Theme Builder |
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй android.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй android.
+Реши задачу в области «android» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

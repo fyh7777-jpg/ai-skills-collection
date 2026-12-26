@@ -326,14 +326,6 @@ Keep going until:
 
 ---
 
-## Advanced: Blind comparison
-
-For situations where you want a more rigorous comparison between two versions of a skill (e.g., the user asks "is the new version actually better?"), there's a blind comparison system. Read `agents/comparator.md` and `agents/analyzer.md` for the details. The basic idea is: give two outputs to an independent agent without telling it which is which, and let it judge quality. Then analyze why the winner won.
-
-This is optional, requires subagents, and most users won't need it. The human review loop is usually sufficient.
-
----
-
 ## Description Optimization
 
 The description field in SKILL.md frontmatter is the primary mechanism that determines whether GLM invokes a skill. After creating or improving a skill, offer to optimize the description for better triggering accuracy.
@@ -421,44 +413,9 @@ After packaging, direct the user to the resulting `.skill` file path so they can
 
 ---
 
-## GLM.ai-specific instructions
+## Платформенные инструкции
 
-In GLM.ai, the core workflow is the same (draft → test → review → improve → repeat), but because GLM.ai doesn't have subagents, some mechanics change. Here's what to adapt:
-
-**Running test cases**: No subagents means no parallel execution. For each test case, read the skill's SKILL.md, then follow its instructions to accomplish the test prompt yourself. Do them one at a time. This is less rigorous than independent subagents (you wrote the skill and you're also running it, so you have full context), but it's a useful sanity check — and the human review step compensates. Skip the baseline runs — just use the skill to complete the task as requested.
-
-**Reviewing results**: If you can't open a browser (e.g., GLM.ai's VM has no display, or you're on a remote server), skip the browser reviewer entirely. Instead, present results directly in the conversation. For each test case, show the prompt and the output. If the output is a file the user needs to see (like a .docx or .xlsx), save it to the filesystem and tell them where it is so they can download and inspect it. Ask for feedback inline: "How does this look? Anything you'd change?"
-
-**Benchmarking**: Skip the quantitative benchmarking — it relies on baseline comparisons which aren't meaningful without subagents. Focus on qualitative feedback from the user.
-
-**The iteration loop**: Same as before — improve the skill, rerun the test cases, ask for feedback — just without the browser reviewer in the middle. You can still organize results into iteration directories on the filesystem if you have one.
-
-**Description optimization**: This section requires the `glm` CLI tool (specifically `glm -p`) which is only available in GLM Code. Skip it if you're on GLM.ai.
-
-**Blind comparison**: Requires subagents. Skip it.
-
-**Packaging**: The `package_skill.py` script works anywhere with Python and a filesystem. On GLM.ai, you can run it and the user can download the resulting `.skill` file.
-
-**Updating an existing skill**: The user might be asking you to update an existing skill, not create a new one. In this case:
-- **Preserve the original name.** Note the skill's directory name and `name` frontmatter field -- use them unchanged. E.g., if the installed skill is `research-helper`, output `research-helper.skill` (not `research-helper-v2`).
-- **Copy to a writeable location before editing.** The installed skill path may be read-only. Copy to `/tmp/skill-name/`, edit there, and package from the copy.
-- **If packaging manually, stage in `/tmp/` first**, then copy to the output directory -- direct writes may fail due to permissions.
-
----
-
-## Cowork-Specific Instructions
-
-If you're in Cowork, the main things to know are:
-
-- You have subagents, so the main workflow (spawn test cases in parallel, run baselines, grade, etc.) all works. (However, if you run into severe problems with timeouts, it's OK to run the test prompts in series rather than parallel.)
-- You don't have a browser or display, so when generating the eval viewer, use `--static <output_path>` to write a standalone HTML file instead of starting a server. Then proffer a link that the user can click to open the HTML in their browser.
-- For whatever reason, the Cowork setup seems to disincline GLM from generating the eval viewer after running the tests, so just to reiterate: whether you're in Cowork or in GLM Code, after running tests, you should always generate the eval viewer for the human to look at examples before revising the skill yourself and trying to make corrections, using `generate_review.py` (not writing your own boutique html code). Sorry in advance but I'm gonna go all caps here: GENERATE THE EVAL VIEWER *BEFORE* evaluating inputs yourself. You want to get them in front of the human ASAP!
-- Feedback works differently: since there's no running server, the viewer's "Submit All Reviews" button will download `feedback.json` as a file. You can then read it from there (you may have to request access first).
-- Packaging works — `package_skill.py` just needs Python and a filesystem.
-- Description optimization (`run_loop.py` / `run_eval.py`) should work in Cowork just fine since it uses `glm -p` via subprocess, not a browser, but please save it until you've fully finished making the skill and the user agrees it's in good shape.
-- **Updating an existing skill**: The user might be asking you to update an existing skill, not create a new one. Follow the update guidance in the glm.ai section above.
-
----
+Advanced-разделы и инструкции под конкретные платформы (GLM.ai / Claude.ai / Cowork) вынесены в [references/platform-instructions.md](references/platform-instructions.md) — открывай только если твоя среда совпадает.
 
 ## Reference files
 
@@ -488,26 +445,29 @@ Please add steps to your TodoList, if you have such a thing, to make sure you do
 
 Good luck!
 
+
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+Процесс: решить задачу навыка → написать драфт → тест-промпты и прогон `glm-with-access-to-the-skill` → оценка с пользователем (качественно + количественно: черновик evals, `eval-viewer/generate_review.py`, benchmark.json) → переписать по фидбеку → повторять до удовлетворительного результата → расширить тест-сет → упаковать навык.
+
 ```
 Используй skill-creator.
-[Опиши задачу и входные данные здесь.]
+Хочу навык, который: [задача и критерии].
 ```
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
-- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
-- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+- Держи в поле зрения все стадии процесса и добавляй шаги в TodoList.
+- В Cowork обязательно: «Create evals JSON and run `eval-viewer/generate_review.py` so human can review test cases».
+- Не упаковывай навык до цикла evals, если результаты не удовлетворили пользователя.
 
 ## Ключевые файлы
 
 | Файл | Назначение |
 |------|-----------|
 | `SKILL.md` | Основная инструкция (этот файл) |
+| `references/platform-instructions.md` | Платформенные инструкции (вынесены из тела) |
 | `scripts/` | Скрипты автоматизации |
 | `references/` | Справочные материалы (по требованию) |
 | `assets/` | Ресурсы и шаблоны |
+| `eval-viewer/` | Вьюер результатов evals |

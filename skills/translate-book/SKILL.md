@@ -338,28 +338,25 @@ Tell the user:
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
 Используй translate-book.
-[Опиши задачу и входные данные здесь.]
+Translate books (PDF/DOCX/EPUB) into any language using parallel sub-agents.
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
-Используй translate-book.
-Реши задачу в области «translate book» по запросу ниже.
+echo '{"auto_apply": [...], "decisions": [...], "consumed_chunk_ids": [...]}' \
+     | python3 {baseDir}/scripts/merge_meta.py apply-merge "<temp_dir>"
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат по назначению навыка (Translate books (PDF/DOCX/EPUB) into any language using parallel sub-agents). Ключевые разделы тела: Workflow.
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Translate books (PDF/DOCX/EPUB) into any language using parallel sub-agents. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

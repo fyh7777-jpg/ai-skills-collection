@@ -302,28 +302,41 @@ scoring              — 权重和阈值配置
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
-Используй humanize-chinese.
-[Опиши задачу и входные данные здесь.]
+./humanize detect 文本.txt -v                              # 检测 + 详细
+./humanize detect 章节.txt --scene novel                   # 长文本/小说显式 scene
+./humanize detect 稿件.txt --scene auto                    # 按长度自动切 (≥1500 走 longform LR)
+./humanize rewrite 文本.txt -o 改后.txt                    # 改写（默认 best-of-10）
+./humanize rewrite 文本.txt -o 改后.txt --best-of-n 5      # 自调 best-of-N
+./humanize rewrite 文本.txt -o 改后.txt --quick            # 快速模式（跳统计/best-of）
+./humanize academic 论文.txt -o 改后.txt --compare          # 学术降重 + 双评分对比
+./humanize style 章节.txt --style novel                    # 长篇叙事专属 (剔除 AI prompt artifact + markdown headers)
+./humanize style 文本.txt --style xiaohongshu              # 风格转换
+./humanize compare 文本.txt -a                              # 前后对比
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
-Используй humanize-chinese.
-Реши задачу в области «humanize chinese» по запросу ниже.
+./humanize detect 文本.txt -v                              # 检测 + 详细
+./humanize detect 章节.txt --scene novel                   # 长文本/小说显式 scene
+./humanize detect 稿件.txt --scene auto                    # 按长度自动切 (≥1500 走 longform LR)
+./humanize rewrite 文本.txt -o 改后.txt                    # 改写（默认 best-of-10）
+./humanize rewrite 文本.txt -o 改后.txt --best-of-n 5      # 自调 best-of-N
+./humanize rewrite 文本.txt -o 改后.txt --quick            # 快速模式（跳统计/best-of）
+./humanize academic 论文.txt -o 改后.txt --compare          # 学术降重 + 双评分对比
+./humanize style 章节.txt --style novel                    # 长篇叙事专属 (剔除 AI prompt artifact + markdown headers)
+./humanize style 文本.txt --style xiaohongshu              # 风格转换
+./humanize compare 文本.txt -a                              # 前后对比
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат по назначению навыка (Detect and humanize AI-generated Chinese text). Ключевые разделы тела: CLI Tools; LLM 直接使用指南; 配置说明; 外部配置字段.
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Detect and humanize AI-generated Chinese text. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

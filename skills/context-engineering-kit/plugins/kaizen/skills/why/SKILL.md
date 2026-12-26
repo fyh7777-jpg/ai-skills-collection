@@ -1,7 +1,13 @@
 ---
 name: why
-description: Iterative Five Whys root cause analysis drilling from symptoms to fundamentals
+description: >
+  Iterative Five Whys root cause analysis drilling from symptoms to
+  fundamentals. Use when the user asks for why or mentions why.
 argument-hint: Optional issue or symptom description
+version: 1.0.0
+tags: [why, ai-skill]
+trigger: why
+tools: []
 ---
 
 # Five Whys Analysis
@@ -98,3 +104,24 @@ B) Fix flaky tests, re-enable parallel test execution
 - Document every "why" for future reference
 - Root cause usually involves: missing validation, missing docs, unclear process, or missing automation
 - Test solutions: implement → verify symptom resolved → monitor for recurrence
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй why.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

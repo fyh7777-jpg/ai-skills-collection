@@ -1,6 +1,10 @@
 ---
 name: linkedin-profile-optimizer
 description: Audit and rewrite your LinkedIn profile to attract the right people. Scores each section, rewrites headline and about copy, and includes an AI visibility checklist so you show up in ChatGPT, Perplexity, and Claude search. Use when someone says "optimize my LinkedIn," "LinkedIn profile help," "rewrite my about section," or "how do I show up in AI search."
+version: 1.0.0
+tags: [linkedin, profile, optimizer, ai-skill]
+trigger: linkedin-profile-optimizer, linkedin, profile, optimizer
+tools: []
 ---
 
 # LinkedIn Profile Optimizer
@@ -330,3 +334,24 @@ Write 5 LinkedIn posts that reinforce the new positioning. Each post should:
 *Version 1.0.0 — LinkedIn Profile Optimizer*
 *Part of the AI Marketing Skills library by Brian Wagner*
 *[github.com/BrianRWagner/ai-marketing-skills](https://github.com/BrianRWagner/ai-marketing-skills)*
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй linkedin-profile-optimizer.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

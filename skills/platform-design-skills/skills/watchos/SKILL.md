@@ -1,10 +1,14 @@
 ---
-name: watchos-design-guidelines
+name: watchos
 description: Apple Human Interface Guidelines for Apple Watch. Use when building watchOS apps, complications, or workout features. Triggers on tasks involving Watch UI, Digital Crown, glanceable interfaces, or wrist-based interactions.
 license: MIT
 metadata:
   author: platform-design-skills
   version: "1.0.0"
+version: 1.0.0
+tags: [watchos, ai-skill]
+trigger: watchos
+tools: []
 ---
 
 # watchOS Design Guidelines
@@ -365,3 +369,36 @@ Use this checklist when reviewing a watchOS design or implementation.
 - [ ] Animations respect Reduce Motion (`@Environment(\.accessibilityReduceMotion)`)
 - [ ] Bold Text preference is respected (SwiftUI handles automatically; custom text checks `@Environment(\.legibilityWeight)`)
 - [ ] Increase Contrast preference is respected (custom colors provide higher-contrast variants)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй watchos.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй watchos.
+Реши задачу в области «watchos» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

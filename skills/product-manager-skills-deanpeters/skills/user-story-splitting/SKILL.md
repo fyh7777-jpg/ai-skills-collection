@@ -4,6 +4,10 @@ description: Break a large story or epic into smaller deliverable stories using 
 intent: >-
   Break down large user stories, epics, or features into smaller, independently deliverable stories using systematic splitting patterns. Use this to make work more manageable, reduce risk, enable faster feedback cycles, and maintain flow in agile development. This skill applies to user stories, epics, and any work that's too large to complete in a single sprint.
 type: component
+version: 1.0.0
+tags: [user, story, splitting, ai-skill]
+trigger: user-story-splitting, user, story, splitting
+tools: []
 ---
 
 
@@ -301,3 +305,24 @@ As a team admin, I want to manage team members so that I can control access.
 **Suggested placement:** `/skills/components/`
 **Dependencies:** References `skills/user-story/SKILL.md`, `skills/epic-hypothesis/SKILL.md`
 **Applies to:** User stories, epics, and any work that's too large to complete in a single sprint
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй user-story-splitting.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

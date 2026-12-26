@@ -1,6 +1,13 @@
 ---
-name: Executive Resume Writer
-description: Create C-suite and VP level resumes emphasizing strategic leadership
+name: executive-resume-writer
+description: >
+  Create C-suite and VP level resumes emphasizing strategic leadership. Use
+  when the user asks for executive resume writer or mentions executive,
+  resume, writer.
+version: 1.0.0
+tags: [executive, resume, writer, ai-skill]
+trigger: executive-resume-writer, executive, resume, writer
+tools: []
 ---
 
 # Executive Resume Writer
@@ -304,3 +311,24 @@ When writing an executive resume:
 - Your resume will be fact-checked
 - Relationships and reputation matter
 - The resume opens doors; relationships close deals
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй executive-resume-writer.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

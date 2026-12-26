@@ -2,6 +2,10 @@
 name: x-article-publisher
 description: |
   Publish Markdown articles to X (Twitter) Articles editor with proper formatting. Use when user wants to publish a Markdown file/URL to X Articles, or mentions "publish to X", "post article to Twitter", "X article", or wants help with X Premium article publishing. Handles cover image upload and converts Markdown to rich text automatically.
+version: 1.0.0
+tags: [x, article, publisher, ai-skill]
+trigger: x-article-publisher, x, article, publisher
+tools: []
 ---
 
 # X Article Publisher
@@ -543,3 +547,25 @@ pkill -f "Chrome.*--remote-debugging"
 1. 检查 JSON 输出中的 `missing_images` 字段
 2. 手动将图片复制到 Markdown 文件同目录的 `assets/` 子目录
 3. 或修改 Markdown 中的图片路径为绝对路径
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй x-article-publisher.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `scripts/` | Скрипты автоматизации |

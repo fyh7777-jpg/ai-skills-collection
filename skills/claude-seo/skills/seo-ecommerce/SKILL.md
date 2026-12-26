@@ -8,7 +8,7 @@ description: >
   "Google Shopping", "marketplace SEO", "product schema", "Amazon SEO",
   "product listings", "shopping ads", or "merchant SEO".
 user-invokable: true
-argument-hint: "<url or keyword>"
+argument-hint: ""
 license: MIT
 compatibility: "Enhanced with DataForSEO Merchant API (optional)"
 metadata:
@@ -16,6 +16,10 @@ metadata:
   original_author: "Matej Marjanovic (Pro Hub Challenge)"
   version: "1.9.9"
   category: seo
+version: 1.0.0
+tags: [seo, ecommerce, ai-skill]
+trigger: seo-ecommerce, seo, ecommerce
+tools: []
 ---
 
 # E-commerce SEO Analysis
@@ -339,3 +343,37 @@ Validate and generate Product schema following Google's current requirements.
 
 Generate a PDF report? Use `/seo google report`
 ```
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй seo-ecommerce.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй seo-ecommerce.
+Реши задачу в области «seo ecommerce» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |

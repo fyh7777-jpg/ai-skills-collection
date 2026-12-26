@@ -41,13 +41,30 @@ SYNONYM_GROUPS = [
     {"skill", "skills", "навык", "скилл"},
     {"music", "музык", "song"},
     {"docx", "word", "ворд"},
+    {"research", "ресёрч", "тренд", "trends", "trend", "исследован"},
+    {"chart", "charts", "diagram", "диаграмм", "график", "визуализ", "visual"},
+    {"blog", "article", "стать", "блог", "контент", "writing", "write"},
+    {"finance", "stock", "финанс", "акци", "инвестиц", "бирж", "market"},
+    {"social", "postiz", "соцсет", "опублик", "publish", "posting", "канал"},
+    {"tutor", "репетитор", "обучен", "объясн", "teach", "lesson", "урок"},
+    {"reader", "read", "reading", "страниц", "url", "извлеч", "extract"},
+    {"methodology", "методолог", "superpower", "tdd"},
+    {"debug", "debugging", "отладк", "багфикс"},
+    {"vlm", "vision", "зрени", "ocr", "multimodal", "картинк"},
+    {"create", "creator", "созда", "новый", "new", "build"},
+    {"orchestrator", "orchestration", "мультиагент", "декомпозиц", "координац", "агентный"},
 ]
 TOKEN_RE = re.compile(r"[a-zа-яё0-9]+(?:-[a-z0-9]+)*")
 
 
 def tokenize(text):
-    return [t for t in TOKEN_RE.findall(str(text).lower())
-            if len(t) >= 3 and t not in STOP]
+    out = []
+    for t in TOKEN_RE.findall(str(text).lower()):
+        if "-" in t:  # части дефисных токенов важны сами по себе (веб-страниц → страниц)
+            out.extend(p for p in t.split("-") if len(p) >= 3 and p not in STOP)
+        if (len(t) >= 3 or t.isdigit()) and t not in STOP:
+            out.append(t)
+    return out
 
 
 def _field_tokens(text):
@@ -55,6 +72,7 @@ def _field_tokens(text):
     for t in tokenize(text):
         toks.add(t)
         toks.update(p for p in t.split("-") if len(p) >= 3)
+        toks.update(re.findall(r"[a-zа-яё]+|\d+", t))  # last30days → last/30/days
     return toks
 
 
@@ -124,19 +142,23 @@ def collect_entries(skills_dir="skills", include_nested=False):
     return entries
 
 
-def score_entry(entry, qtokens, qphrase):
+def score_entry(entry, qtokens, qphrase, original_tokens=()):
     score = 0
     if qphrase and qphrase in entry.name:
         score += 25
-    for q in qtokens:
+    # Оригинальные токены запроса считаются дважды: точное слово пользователя
+    # весомее синонима из расширения (pptx ≠ ppt).
+    trig_w = 3 if entry.kind == "bundle" else 6  # у бандла в trigger — чужие вложенные имена
+    desc_w = 2 if entry.kind == "bundle" else 3
+    for q in list(qtokens) + list(original_tokens):
         if _match(q, entry.name_toks):
             score += 2 if q in ("skill", "skills") else 12  # «skill» в именах — шум
         if _match(q, entry.trig_toks):
-            score += 6
+            score += trig_w
         if _match(q, entry.tag_toks):
             score += 5
         if _match(q, entry.desc_toks):
-            score += 3
+            score += desc_w
     return score
 
 
@@ -152,11 +174,12 @@ def expand_synonyms(qtokens):
 
 
 def route(query, skills_dir="skills", include_nested=False, limit=5):
-    qtokens = expand_synonyms(tokenize(query))
+    original = tokenize(query)
+    qtokens = expand_synonyms(original)
     qphrase = " ".join(query.lower().split())
     scored = []
     for e in collect_entries(skills_dir, include_nested):
-        s = score_entry(e, qtokens, qphrase)
+        s = score_entry(e, qtokens, qphrase, original)
         if s > 0:
             scored.append((s, e))
     scored.sort(key=lambda x: (-x[0], x[1].path))

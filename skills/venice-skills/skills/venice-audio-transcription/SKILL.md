@@ -1,6 +1,16 @@
 ---
 name: venice-audio-transcription
-description: Transcribe audio files to text via POST /audio/transcriptions. Covers supported models (Parakeet, Whisper, Wizper, Scribe, xAI STT), supported formats (wav/flac/m4a/aac/mp4/mp3/ogg/webm), response formats (json/text), timestamps, and language hints. OpenAI-compatible multipart.
+description: >
+  Transcribe audio files to text via POST /audio/transcriptions. Covers
+  supported models (Parakeet, Whisper, Wizper, Scribe, xAI STT), supported
+  formats (wav/flac/m4a/aac/mp4/mp3/ogg/webm), response formats (json/text),
+  timestamps, and language hints. OpenAI-compatible multipart. Use when the
+  user asks for venice audio transcription or mentions venice, audio,
+  transcription.
+version: 1.0.0
+tags: [venice, audio, transcription, ai-skill]
+trigger: venice-audio-transcription, venice, audio, transcription
+tools: []
 ---
 
 # Venice Transcription (`/audio/transcriptions`)
@@ -104,3 +114,36 @@ ffmpeg -i long.mp3 -f segment -segment_time 600 -c copy chunk_%03d.mp3
 - `language` is Whisper-specific. Parakeet / Scribe ignore it and auto-detect.
 - Peak concurrency limits apply — on `429`, back off; big batches should throttle to ~5 parallel requests.
 - Content-policy rejection on the transcript is returned as `422` with an error string; it does not surface `suggested_prompt` on this path.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй venice-audio-transcription.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй venice-audio-transcription.
+Реши задачу в области «venice audio transcription» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

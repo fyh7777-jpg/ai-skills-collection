@@ -1,8 +1,14 @@
 ---
 name: create-pr
-description: Create pull requests using GitHub CLI with proper templates and formatting
+description: >
+  Create pull requests using GitHub CLI with proper templates and formatting.
+  Use when the user asks for create pr or mentions create, pr.
 argument-hint: None required - interactive guide for PR creation
 allowed-tools: Bash(gh pr:*), Bash(gh auth:*), Bash(git status:*), Bash(git push:*), Bash(git branch:*), Skill(git:commit)
+version: 1.0.0
+tags: [create, pr, ai-skill]
+trigger: create-pr, create, pr
+tools: []
 ---
 
 # How to Create a Pull Request Using GitHub CLI
@@ -141,3 +147,24 @@ gh pr create --draft --title "feat(scope): Your title" --body-file pr-template.m
 - [PR Template](.github/pull_request_template.md)
 - [Conventional Commits](https://www.conventionalcommits.org/)
 - [GitHub CLI documentation](https://cli.github.com/manual/)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй create-pr.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

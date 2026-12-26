@@ -56,8 +56,8 @@ tools: []
 | `avatar-extraction` | `skills/foundations/avatar-extraction/SKILL.md` | Use when you need to define exactly who the buyer is, what they want, what they’ve tried, and what’s driving t |
 | `offer-extraction` | `skills/foundations/offer-extraction/SKILL.md` | Use when you need to turn a product or service into a compelling, high-converting offer. Trigger on "offer", " |
 | `ad-angle-multiplier` | `skills/operator-os/ad-angle-multiplier/SKILL.md` | Expand a core idea into multiple distinct ad angles. Trigger on "more ads", "creative testing", "scale campaig |
-| `conversion-path-builder` | `skills/operator-os/conversion-path-builder/SKILL.md` | Design the optimal funnel from click to conversion. Trigger on "funnel", "conversion path", "booked calls". |
-| `performance-diagnosis` | `skills/operator-os/performance-diagnosis/SKILL.md` | Diagnose why campaigns are underperforming. Trigger on "low performance", "high CPL", "bad ads". |
+| `conversion-path-builder` | `skills/operator-os/conversion-path-builder/SKILL.md` | Design the optimal funnel from click to conversion. Trigger on "funnel", "conversion path", "booked calls". Us |
+| `performance-diagnosis` | `skills/operator-os/performance-diagnosis/SKILL.md` | Diagnose why campaigns are underperforming. Trigger on "low performance", "high CPL", "bad ads". Use when the  |
 | `scroll-stopping-creative` | `skills/operator-os/scroll-stopping-creative/SKILL.md` | Create ad concepts that stop attention in the first 3 seconds. Trigger on "ad creative", "thumbstopper", "vide |
 | `full-funnel-campaign-orchestrator` | `skills/orchestrators/full-funnel-campaign-orchestrator/SKILL.md` | Coordinate all skills to build a complete advertising campaign. Trigger on "build a campaign", "full funnel",  |
 | `generic-language-killer` | `skills/qa/generic-language-killer/SKILL.md` | Remove vague, corporate, or AI-sounding language and replace it with clear, specific, human wording. Trigger o |

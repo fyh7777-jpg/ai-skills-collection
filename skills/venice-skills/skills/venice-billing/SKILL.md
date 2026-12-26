@@ -1,6 +1,16 @@
 ---
 name: venice-billing
-description: Venice billing and usage analytics - GET /billing/balance, GET /billing/usage (paginated per-request ledger, JSON or CSV), and GET /billing/usage-analytics (aggregated by date/model/key). Covers the DIEM/USD/BUNDLED_CREDITS consumption priority and building dashboards. (Beta)
+description: >
+  Venice billing and usage analytics - GET /billing/balance, GET
+  /billing/usage (paginated per-request ledger, JSON or CSV), and GET
+  /billing/usage-analytics (aggregated by date/model/key). Covers the
+  DIEM/USD/BUNDLED_CREDITS consumption priority and building dashboards.
+  (Beta). Use when the user asks for venice billing or mentions venice,
+  billing.
+version: 1.0.0
+tags: [venice, billing, ai-skill]
+trigger: venice-billing, venice, billing
+tools: []
 ---
 
 # Venice Billing
@@ -208,3 +218,36 @@ const a = await fetch(`${base}/billing/usage-analytics?lookback=30d`, { headers 
 - `byModelDaily.date` is a **Unix milliseconds integer**; `byDate.date` is a **`YYYY-MM-DD` string**. Don't mix them.
 - Usage entries from the Venice web app have `apiKeyId: null` — don't drop them when reconciling.
 - For x402 (wallet) balance, don't use this endpoint — use `GET /x402/balance/{walletAddress}`.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй venice-billing.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй venice-billing.
+Реши задачу в области «venice billing» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

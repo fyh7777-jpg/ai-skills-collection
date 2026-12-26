@@ -1,6 +1,15 @@
 ---
 name: social-card-gen
-description: Generate platform-specific social post variants (Twitter/X, LinkedIn, Reddit) from one source input. Works with or without Node.js script. Includes platform reasoning, quality review, and guardrails against cross-posting spam.
+description: >
+  Generate platform-specific social post variants (Twitter/X, LinkedIn,
+  Reddit) from one source input. Works with or without Node.js script.
+  Includes platform reasoning, quality review, and guardrails against
+  cross-posting spam. Use when the user asks for social card gen or mentions
+  social, card, gen.
+version: 1.0.0
+tags: [social, card, gen, ai-skill]
+trigger: social-card-gen, social, card, gen
+tools: []
 ---
 
 # Social Card Generator
@@ -205,3 +214,25 @@ Title: [Post title]
 ---
 
 *Skill by Brian Wagner | AI Marketing Architect | brianrwagner.com*
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй social-card-gen.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `README.md` | Описание пакета |

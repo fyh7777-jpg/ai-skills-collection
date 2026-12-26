@@ -1,8 +1,16 @@
 ---
 name: create-agent
-description: Comprehensive guide for creating Claude Code agents with proper structure, triggering conditions, system prompts, and validation - combines official Anthropic best practices with proven patterns
+description: >
+  Comprehensive guide for creating Claude Code agents with proper structure,
+  triggering conditions, system prompts, and validation - combines official
+  Anthropic best practices with proven patterns. Use when the user asks for
+  create agent or mentions create, agent.
 argument-hint: "[agent-name] [optional description of agent purpose]"
 allowed-tools: Read, Write, Glob, Grep, Bash(mkdir:*), Task
+version: 1.0.0
+tags: [create, agent, ai-skill]
+trigger: create-agent, create, agent
+tools: []
 ---
 
 # Create Agent Command
@@ -667,3 +675,24 @@ Based on user input, create:
 4. **Testing suggestions**: Scenarios to verify triggering
 
 After creation, suggest testing with `/customaize-agent:test-prompt` command to verify agent behavior under various scenarios.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй create-agent.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

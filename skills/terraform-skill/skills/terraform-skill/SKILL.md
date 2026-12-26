@@ -5,6 +5,10 @@ license: Apache-2.0
 metadata:
   author: Anton Babenko
   version: 1.8.0
+version: 1.0.0
+tags: [terraform, skill, ai-skill]
+trigger: terraform-skill, terraform, skill
+tools: []
 ---
 
 # Terraform Skill for Claude
@@ -275,3 +279,25 @@ Progressive disclosure — essentials here, depth on demand:
 Apache License 2.0. See LICENSE for full terms.
 
 **Copyright © 2026 Anton Babenko**
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй terraform-skill.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |

@@ -1,7 +1,14 @@
 ---
 name: reflect
-description: Reflect on previus response and output, based on Self-refinement framework for iterative improvement with complexity triage and verification
+description: >
+  Reflect on previus response and output, based on Self-refinement framework
+  for iterative improvement with complexity triage and verification. Use when
+  the user asks for reflect or mentions reflect.
 argument-hint: Optional focus area or confidence threshold to use, for example "security" or "deep reflect if less than 90% confidence"
+version: 1.0.0
+tags: [reflect, ai-skill]
+trigger: reflect
+tools: []
 ---
 
 # Self-Refinement and Iterative Improvement Framework
@@ -648,3 +655,24 @@ Document patterns for future use:
 ---
 
 **REMEMBER**: The goal is not perfection on the first try, but continuous improvement through structured reflection. Each iteration should bring the solution closer to optimal.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй reflect.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

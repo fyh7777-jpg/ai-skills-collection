@@ -1,6 +1,13 @@
 ---
 name: mcp-cli
-description: Use MCP servers on-demand via the mcp CLI tool - discover tools, resources, and prompts without polluting context with pre-loaded MCP integrations
+description: >
+  Use MCP servers on-demand via the mcp CLI tool - discover tools, resources,
+  and prompts without polluting context with pre-loaded MCP integrations. Use
+  when the user asks for mcp cli or mentions mcp, cli.
+version: 1.0.0
+tags: [mcp, cli, ai-skill]
+trigger: mcp-cli, mcp, cli
+tools: []
 ---
 
 # MCP CLI: On-Demand MCP Server Usage
@@ -373,3 +380,24 @@ Some servers take time to start. The mcp CLI waits for initialization automatica
 
 ### Permission denied
 For filesystem server, ensure the allowed directory path is correct and accessible.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй mcp-cli.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

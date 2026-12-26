@@ -1,9 +1,15 @@
 ---
 name: commit
-description: Create well-formatted commits with conventional commit messages and emoji
+description: >
+  Create well-formatted commits with conventional commit messages and emoji.
+  Use when the user asks for commit or mentions commit.
 argument-hint: Optional flags like --no-verify to skip pre-commit checks
 model: haiku
 allowed-tools: Bash(git status:*), Bash(git add:*), Bash(git diff:*), Bash(git commit:*), Bash(git config:*), Bash(git branch:*), Bash(git checkout:*), Bash(pnpm lint:*), Bash(npm run lint:*), Bash(yarn lint:*), Bash(bun lint:*)
+version: 1.0.0
+tags: [commit, ai-skill]
+trigger: commit
+tools: []
 ---
 
 # Claude Command: Commit
@@ -184,3 +190,24 @@ When committing on `master` or `main`, the command will ask if you want to creat
 - Before committing, the command will review the diff to identify if multiple commits would be more appropriate
 - If suggesting multiple commits, it will help you stage and commit the changes separately
 - Always reviews the commit diff to ensure the message matches the changes
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй commit.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

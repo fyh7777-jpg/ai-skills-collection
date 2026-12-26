@@ -1,7 +1,13 @@
 ---
 name: cause-and-effect
-description: Systematic Fishbone analysis exploring problem causes across six categories
+description: >
+  Systematic Fishbone analysis exploring problem causes across six categories.
+  Use when the user asks for cause and effect or mentions cause, and, effect.
 argument-hint: Optional problem description to analyze
+version: 1.0.0
+tags: [cause, and, effect, ai-skill]
+trigger: cause-and-effect, cause, and, effect
+tools: []
 ---
 
 # Cause and Effect Analysis
@@ -196,3 +202,23 @@ SOLUTIONS:
 - Prioritize solutions by: impact × feasibility ÷ effort
 - Address root causes, not just symptoms
 
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй cause-and-effect.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

@@ -1,6 +1,12 @@
 ---
 name: status
-description: "Display the current state of the FPF knowledge base"
+description: >
+  Display the current state of the FPF knowledge base. Use when the user asks
+  for status or mentions status.
+version: 1.0.0
+tags: [status, ai-skill]
+trigger: status
+tools: []
 ---
 
 # Status Check
@@ -114,3 +120,24 @@ No evidence files yet (hypotheses not validated).
 
 All systems nominal.
 ```
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй status.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

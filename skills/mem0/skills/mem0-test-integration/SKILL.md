@@ -2,19 +2,19 @@
 name: mem0-test-integration
 description: >
   Verify a Mem0 integration produced by /mem0-integrate. Runs in the same
-  workspace on the same branch (loose coupling) — installs dependencies,
-  runs the repo's native test suite, then exercises a real end-to-end
-  smoke flow against the user's API key. Produces a scorecard.
-  TRIGGER when: user has just run /mem0-integrate and says "verify",
-  "test the integration", "run /mem0-test-integration", or when a
-  .mem0-integration/ directory exists and tests have not been run yet
-  on the current branch.
-  DO NOT TRIGGER when: the user wants to run general project tests
-  (defer to the repo's native test command), or when no prior /mem0-integrate
-  run exists in the current branch (ask them to run /mem0-integrate first).
-  This skill ONLY catches compile and runtime bugs by design. Logical
-  integration errors — wrong data stored, wrong time retrieved, wrong
-  user scoping — are on the human reviewer.
+  workspace on the same branch (loose coupling) — installs dependencies, runs
+  the repo's native test suite, then exercises a real end-to-end smoke flow
+  against the user's API key. Produces a scorecard. TRIGGER when: user has
+  just run /mem0-integrate and says "verify", "test the integration", "run
+  /mem0-test-integration", or when a .mem0-integration/ directory exists and
+  tests have not been run yet on the current branch. DO NOT TRIGGER when: the
+  user wants to run general project tests (defer to the repo's native test
+  command), or when no prior /mem0-integrate run exists in the current branch
+  (ask them to run /mem0-integrate first). This skill ONLY catches compile and
+  runtime bugs by design. Logical integration errors — wrong data stored,
+  wrong time retrieved, wrong user scoping — are on the human reviewer. Use
+  when the user asks for mem0 test integration or mentions mem0, test,
+  integration.
 license: Apache-2.0
 metadata:
   author: mem0ai
@@ -23,6 +23,10 @@ metadata:
   tags: "memory, integration, testing, tdd, platform, oss"
   coupling: loose
   mem0_tested_versions: "mem0ai (PyPI) >=2.0.0,<3.0.0; mem0ai (npm) >=3.0.0,<4.0.0"
+version: 1.0.0
+tags: [mem0, test, integration, ai-skill]
+trigger: mem0-test-integration, mem0, test, integration
+tools: []
 ---
 
 # mem0-test-integration
@@ -366,3 +370,37 @@ other flags.
   scorecard reflects this branch only.
 - **Running against production data.** Every smoke test uses a disposable
   random user_id and cleans up after. Never touches any other user's data.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй mem0-test-integration.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй mem0-test-integration.
+Реши задачу в области «mem0 test integration» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `README.md` | Описание пакета |

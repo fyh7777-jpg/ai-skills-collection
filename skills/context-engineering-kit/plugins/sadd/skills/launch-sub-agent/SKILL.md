@@ -1,7 +1,15 @@
 ---
 name: launch-sub-agent
-description: Launch an intelligent sub-agent with automatic model selection based on task complexity, specialized agent matching, Zero-shot CoT reasoning, and mandatory self-critique verification
-argument-hint: Task description (e.g., "Implement user authentication" or "Research caching strategies") [--model opus|sonnet|haiku] [--agent <agent-name>] [--output <path>]
+description: >
+  Launch an intelligent sub-agent with automatic model selection based on task
+  complexity, specialized agent matching, Zero-shot CoT reasoning, and
+  mandatory self-critique verification. Use when the user asks for launch sub
+  agent or mentions launch, sub, agent.
+argument-hint: Task description (e.g., "Implement user authentication" or "Research caching strategies") [--model opus|sonnet|haiku] [--agent ] [--output ]
+version: 1.0.0
+tags: [launch, sub, agent, ai-skill]
+trigger: launch-sub-agent, launch, sub, agent
+tools: []
 ---
 
 # launch-sub-agent
@@ -328,3 +336,24 @@ Use Task tool:
 - Self-critique loop is non-negotiable
 - Sub-agents must answer verification questions before completing
 - Review sub-agent output before accepting
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй launch-sub-agent.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

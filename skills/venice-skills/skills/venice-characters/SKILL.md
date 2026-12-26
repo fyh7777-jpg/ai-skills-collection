@@ -1,6 +1,16 @@
 ---
 name: venice-characters
-description: Discover and use Venice public characters (persona-driven system prompts with a bound model). Covers GET /characters (search/filter/sort), /characters/{slug}, /characters/{slug}/reviews, the Character schema, and how to apply a character via venice_parameters.character_slug in chat completions.
+description: >
+  Discover and use Venice public characters (persona-driven system prompts
+  with a bound model). Covers GET /characters (search/filter/sort),
+  /characters/{slug}, /characters/{slug}/reviews, the Character schema, and
+  how to apply a character via venice_parameters.character_slug in chat
+  completions. Use when the user asks for venice characters or mentions
+  venice, characters.
+version: 1.0.0
+tags: [venice, characters, ai-skill]
+trigger: venice-characters, venice, characters
+tools: []
 ---
 
 # Venice Characters
@@ -182,3 +192,36 @@ await chat({
 - `photoUrl` / `shareUrl` / `userAvatarUrl` can be `null` — don't assume they exist.
 - Character `modelId` may be gated (Pro, beta). If you always reuse the character's `modelId`, handle `401 "only available to Pro users"` gracefully.
 - Adult-flagged characters are omitted unless `isAdult=true` is explicitly passed.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй venice-characters.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй venice-characters.
+Реши задачу в области «venice characters» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

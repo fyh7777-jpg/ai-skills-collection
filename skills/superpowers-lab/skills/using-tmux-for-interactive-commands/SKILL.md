@@ -1,6 +1,10 @@
 ---
 name: using-tmux-for-interactive-commands
 description: Use when you need to run interactive CLI tools (vim, git rebase -i, Python REPL, etc.) that require real-time input/output - provides tmux-based approach for controlling interactive sessions through detached sessions and send-keys
+version: 1.0.0
+tags: [using, tmux, for, ai-skill]
+trigger: using-tmux-for-interactive-commands, using, tmux, for, interactive, commands
+tools: []
 ---
 
 # Using tmux for Interactive Commands
@@ -176,3 +180,36 @@ tmux kill-session -t session_name
 - Makes REPL-based testing/debugging possible
 - Unblocks any tool that requires terminal interaction
 - No need to build custom PTY management - tmux handles it all
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй using-tmux-for-interactive-commands.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй using-tmux-for-interactive-commands.
+Реши задачу в области «using tmux for interactive commands» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

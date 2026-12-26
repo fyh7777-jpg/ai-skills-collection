@@ -13,6 +13,10 @@ scenarios:
   - "My AI outputs are mediocre even though I'm giving it lots of information — diagnose what's wrong"
   - "I want to architect context properly for a multi-step AI workflow in my product team"
 estimated_time: "15-20 min"
+version: 1.0.0
+tags: [context, engineering, advisor, ai-skill]
+trigger: context-engineering-advisor, context, engineering, advisor
+tools: []
 ---
 
 ## Purpose
@@ -761,3 +765,24 @@ Would you like me to:
 - **Vector Databases** — Semantic search for long-term memory (Pinecone, Weaviate, Chroma)
 - **Contextual Retrieval (Anthropic)** — Prepend explanatory context to chunks before embedding
 - **LLM-as-Judge** — Automated evaluation of context quality
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй context-engineering-advisor.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

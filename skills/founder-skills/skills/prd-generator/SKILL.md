@@ -1,6 +1,14 @@
 ---
 name: prd-generator
-description: Generates professional PRD (Product Requirements Document) files optimized for AI coding tools. Takes a rough product idea, asks clarifying questions, and outputs a structured PDF ready to feed into AI coding assistants.
+description: >
+  Generates professional PRD (Product Requirements Document) files optimized
+  for AI coding tools. Takes a rough product idea, asks clarifying questions,
+  and outputs a structured PDF ready to feed into AI coding assistants. Use
+  when the user asks for prd generator or mentions prd, generator.
+version: 1.0.0
+tags: [prd, generator, ai-skill]
+trigger: prd-generator, prd, generator
+tools: []
 ---
 
 # PRD Generator
@@ -257,3 +265,37 @@ Use these unless the user specifies otherwise:
 - **API style:** REST unless GraphQL is specified
 
 Document any assumptions made in the PRD output.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй prd-generator.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй prd-generator.
+Реши задачу в области «prd generator» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |

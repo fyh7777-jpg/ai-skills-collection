@@ -3,6 +3,10 @@ name: subscription-lifecycle
 description: When the user wants to optimize their subscription business end-to-end — from trial start through renewal, cancellation, and win-back. Use when the user mentions "subscription lifecycle", "trial conversion", "churn", "cancellation", "win-back", "lapsed subscribers", "dunning", "billing retry", "grace period", "renewal rate", "subscriber LTV", or "resubscribe". For paywall design and pricing strategy, see monetization-strategy. For subscription analytics dashboards, see app-analytics.
 metadata:
   version: 1.0.0
+version: 1.0.0
+tags: [subscription, lifecycle, ai-skill]
+trigger: subscription-lifecycle, subscription, lifecycle
+tools: []
 ---
 
 # Subscription Lifecycle
@@ -204,3 +208,36 @@ Priority action:
 - `app-analytics` — Track the metrics above with Firebase + RevenueCat
 - `onboarding-optimization` — Fix early-stage drop-off that prevents trial starts
 - `rating-prompt-strategy` — Satisfied subscribers are your best raters
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй subscription-lifecycle.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй subscription-lifecycle.
+Реши задачу в области «subscription lifecycle» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

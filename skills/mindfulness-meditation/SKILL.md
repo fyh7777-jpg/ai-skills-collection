@@ -72,28 +72,25 @@ Review detailed logs of past sessions: type, duration, date, and personal notes.
 
 ## Как использовать
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ```
 Используй mindfulness-meditation.
-[Опиши задачу и входные данные здесь.]
+Build a meditation practice with guided sessions, streaks, and mindfulness reminders.
 ```
 
 ## Пример
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
 ### Вход
 ```
 Используй mindfulness-meditation.
-Реши задачу в области «mindfulness meditation» по запросу ниже.
+Build a meditation practice with guided sessions, streaks, and mindfulness reminders.
 ```
 
 ### Выход
-Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+Результат строго по назначению выше (Build a meditation practice with guided sessions, streaks, and mindfulness reminders); проверка — по разделу «Ограничения».
 
 ## Ограничения
 
-<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
-- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Работай только внутри назначения навыка: Build a meditation practice with guided sessions, streaks, and mindfulness reminders. Задачи вне области — назови и подбери профильный навык через `scripts/route.py`.
 - Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
 - Перед завершением сверь результат с запросом и покажи доказательства проверки.
 

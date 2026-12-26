@@ -1,10 +1,14 @@
 ---
-name: qdrant-hybrid-search
+name: hybrid-search
 description: "Explains hybrid search in Qdrant. Use when someone asks 'how do I setup hybrid search?', 'how to combine keyword and semantic search?', 'sparse plus dense vectors?', 'missing keyword matches', 'how to combine results from multiple searches?' and 'combining multiple representations'"
 allowed-tools:
   - Read
   - Grep
   - Glob
+version: 1.0.0
+tags: [hybrid, search, ai-skill]
+trigger: hybrid-search, hybrid, search
+tools: []
 ---
 
 # Hybrid Search in Qdrant
@@ -37,3 +41,36 @@ If user wants to isolate/share hybrid search pipelines between tenants, consider
 
 - Choose a hybrid search pattern based on "vibes" without any [hybrid search quality evaluation](https://search.qdrant.tech/md/articles/hybrid-search/?s=how-effective-is-your-search-system) in-place.
 - Create too many named vectors without a need. An unfilled named vector might take as much resources as a filled one.
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй hybrid-search.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй hybrid-search.
+Реши задачу в области «hybrid search» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

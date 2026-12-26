@@ -14,6 +14,10 @@ scenarios:
   - "I have a CPO offer I'm evaluating — what are the right questions to ask the CEO?"
   - "I've been a VP for 18 months and my executive peer relationships aren't working"
 estimated_time: "15-20 min"
+version: 1.0.0
+tags: [vp, cpo, readiness, ai-skill]
+trigger: vp-cpo-readiness-advisor, vp, cpo, readiness, advisor
+tools: []
 ---
 
 ## Purpose
@@ -407,3 +411,24 @@ See `examples/conversation-flow.md` for a full interaction covering the evaluati
 - Marty Cagan, *Empowered* — Organizational dynamics and product leadership at scale
 - Patrick Lencioni, *Five Dysfunctions of a Team* — Diagnostic for executive team dysfunction
 - Michael Watkins, *The First 90 Days* — Structured approach to senior leadership transitions
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй vp-cpo-readiness-advisor.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

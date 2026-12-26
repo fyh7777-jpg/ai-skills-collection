@@ -1,14 +1,16 @@
 ---
 name: mem0-cli
 description: >
-  Mem0 CLI -- the command-line interface for mem0 memory operations.
-  TRIGGER when: user mentions "mem0 cli", "mem0 command line", "@mem0/cli",
-  "mem0-cli", "pip install mem0-cli", "npm install -g @mem0/cli", or is running
-  mem0 commands in a terminal/shell (mem0 add, mem0 search, mem0 list, mem0 get,
-  mem0 init, mem0 config, mem0 import). Also triggers when query includes CLI flags
-  like --user-id, --output, --json, --agent, or describes bash/zsh/terminal/shell usage.
-  DO NOT TRIGGER when: user asks about programmatic SDK integration in Python/TS
-  code (use mem0 skill), or Vercel AI SDK provider (use mem0-vercel-ai-sdk skill).
+  Mem0 CLI -- the command-line interface for mem0 memory operations. TRIGGER
+  when: user mentions "mem0 cli", "mem0 command line", "@mem0/cli",
+  "mem0-cli", "pip install mem0-cli", "npm install -g @mem0/cli", or is
+  running mem0 commands in a terminal/shell (mem0 add, mem0 search, mem0 list,
+  mem0 get, mem0 init, mem0 config, mem0 import). Also triggers when query
+  includes CLI flags like --user-id, --output, --json, --agent, or describes
+  bash/zsh/terminal/shell usage. DO NOT TRIGGER when: user asks about
+  programmatic SDK integration in Python/TS code (use mem0 skill), or Vercel
+  AI SDK provider (use mem0-vercel-ai-sdk skill). Use when the user asks for
+  mem0 cli or mentions mem0, cli.
 license: Apache-2.0
 metadata:
   author: mem0ai
@@ -16,6 +18,10 @@ metadata:
   category: ai-memory
   tags: "cli, terminal, memory, ai, command-line"
 compatibility: Node.js 18+ (npm install -g @mem0/cli) or Python 3.10+ (pip install mem0-cli), MEM0_API_KEY env var
+version: 1.0.0
+tags: [mem0, cli, ai-skill]
+trigger: mem0-cli, mem0, cli
+tools: []
 ---
 
 # Mem0 CLI
@@ -167,3 +173,38 @@ Load these on demand for deeper detail:
 |-------|-------------|------|
 | mem0 | Python/TypeScript SDK, REST API, framework integrations | [local](../mem0/SKILL.md) / [GitHub](https://github.com/mem0ai/mem0/tree/main/skills/mem0) |
 | mem0-vercel-ai-sdk | Vercel AI SDK provider with automatic memory | [local](../mem0-vercel-ai-sdk/SKILL.md) / [GitHub](https://github.com/mem0ai/mem0/tree/main/skills/mem0-vercel-ai-sdk) |
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй mem0-cli.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй mem0-cli.
+Реши задачу в области «mem0 cli» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
+| `references/` | Справочные материалы (по требованию) |
+| `README.md` | Описание пакета |

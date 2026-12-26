@@ -1,8 +1,14 @@
 ---
 name: propose-hypotheses
-description: Execute complete FPF cycle from hypothesis generation to decision
+description: >
+  Execute complete FPF cycle from hypothesis generation to decision. Use when
+  the user asks for propose hypotheses or mentions propose, hypotheses.
 argument-hint: "[problem-statement]"
 allowed-tools: Task, Read, Write, Bash, AskUserQuestion
+version: 1.0.0
+tags: [propose, hypotheses, ai-skill]
+trigger: propose-hypotheses, propose, hypotheses
+tools: []
 ---
 
 # Propose Hypotheses Workflow
@@ -211,3 +217,36 @@ Workflow complete when:
 - `.fpf/knowledge/invalid/*.md` - Rejected hypotheses
 - `.fpf/evidence/*.md` - Evidence files
 - `.fpf/decisions/*.md` - Design Rationale Record
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй propose-hypotheses.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй propose-hypotheses.
+Реши задачу в области «propose hypotheses» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

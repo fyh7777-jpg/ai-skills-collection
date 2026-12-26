@@ -53,15 +53,15 @@ tools: []
 | `content-idea-generator` | `content-idea-generator/SKILL.md` | Generate content ideas rooted in positioning. Use when someone needs "content ideas," "what should I post," "b |
 | `daily-briefing-builder` | `daily-briefing-builder/SKILL.md` | Generate a clean morning brief in Claude Code — pulls today's priorities, unposted content, and weather from y |
 | `de-ai-ify` | `de-ai-ify/SKILL.md` | Remove AI-generated jargon and restore human voice to text. Built from analyzing 1,000+ AI vs human content pi |
-| `go-mode` | `go-mode/SKILL.md` | Autonomous goal execution — give a goal, get a plan, confirm, execute, report. You steer, Claude drives. |
+| `go-mode` | `go-mode/SKILL.md` | Autonomous goal execution — give a goal, get a plan, confirm, execute, report. You steer, Claude drives. Use w |
 | `homepage-audit` | `homepage-audit/SKILL.md` | Full conversion audit for any homepage or landing page. Use when someone asks to "review my homepage," "audit  |
 | `last30days` | `last30days/SKILL.md` | Research any topic across Reddit, X, and web from the last 30 days. Get current trends, real community sentime |
 | `linkedin-authority-builder` | `linkedin-authority-builder/SKILL.md` | Build a LinkedIn content system for thought leadership. Use when someone needs to establish authority, attract |
 | `linkedin-profile-optimizer` | `linkedin-profile-optimizer/SKILL.md` | Audit and rewrite your LinkedIn profile to attract the right people. Scores each section, rewrites headline an |
 | `marketing-principles` | `marketing-principles/SKILL.md` | Apply timeless marketing and business principles to any problem. Use when someone needs strategic thinking, wa |
 | `meeting-prep` | `meeting-prep/SKILL.md` | Generate a pre-meeting prep brief in Claude Code. Researches participants, pulls vault context, builds agenda, |
-| `newsletter-creation-curation` | `newsletter-creation-curation/SKILL.md` | Industry-adaptive B2B newsletter creation with stage, role, and geography-aware workflows |
-| `plan-my-day` | `plan-my-day/SKILL.md` | Generate an energy-optimized, time-blocked daily plan based on circadian rhythm research and GTD principles |
+| `newsletter-creation-curation` | `newsletter-creation-curation/SKILL.md` | Industry-adaptive B2B newsletter creation with stage, role, and geography-aware workflows. Use when the user a |
+| `plan-my-day` | `plan-my-day/SKILL.md` | Generate an energy-optimized, time-blocked daily plan based on circadian rhythm research and GTD principles. U |
 | `positioning-basics` | `positioning-basics/SKILL.md` | Help founders and marketers nail their positioning. Use when someone mentions "positioning," "value propositio |
 | `reddit-insights` | `reddit-insights/SKILL.md` | Search and analyze Reddit content using semantic AI search via reddit-insights.com MCP server. Use when you ne |
 | `social-card-gen` | `social-card-gen/SKILL.md` | Generate platform-specific social post variants (Twitter/X, LinkedIn, Reddit) from one source input. Works wit |

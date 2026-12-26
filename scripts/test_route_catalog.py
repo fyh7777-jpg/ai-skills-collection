@@ -31,6 +31,9 @@ def t_catalog_submodule():
     c = G.build_catalog(".")
     by = {s["name"]: s for s in c["skills"]}
     assert by["spec-kit"]["kind"] == "submodule" and by["spec-kit"]["skill_md"] is None
+    assert by["spec-kit"]["upstream"].startswith("https://github.com/")
+    assert by["spec-kit"]["init_command"].endswith("skills/spec-kit")
+    assert by["grill-lite"]["lines"] > 100 and by["grill-lite"]["upstream"] is None
     assert by["agency-agents"]["kind"] == "submodule"
     assert by["claude-seo"]["kind"] == "bundle" and by["claude-seo"]["nested_count"] >= 20
     assert by["grill-lite"]["kind"] == "leaf"

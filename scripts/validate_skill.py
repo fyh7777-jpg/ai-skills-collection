@@ -16,7 +16,7 @@ import sys
 _KEY_RE = re.compile(r"^([A-Za-z0-9_-]+):\s*(.*)$")
 _SECRET_VALUE = re.compile(
     r"(?i)\b(api[_-]?key|secret[_-]?key|access[_-]?token|auth[_-]?token|token|password|passwd|private[_-]?key)\b"
-    r"\s*[:=]\s*['\"](?!YOUR_|REPLACE_|<|example|placeholder|xxx|fake|test|dummy)[A-Za-z0-9_\-\.]{8,}['\"]"
+    r"\s*[:=]\s*['\"](?!YOUR_|REPLACE_|<|example|placeholder|xxx|fake|test|dummy|password|changeme)[A-Za-z0-9_\-\.]{8,}['\"]"
 )
 _SECRET_PREFIX = re.compile(r"\b(ghp_[A-Za-z0-9]{20,}|gho_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9]{20,})\b")
 PLACEHOLDER = re.compile(r"YOUR_|REPLACE_|<your|example|placeholder|PLACEHOLDER", re.I)
@@ -208,7 +208,57 @@ def validate_all(skills_dir, root="."):
     return results, skipped
 
 
+def validate_nested(skills_dir):
+    """Отчёт по ВСЕМ SKILL.md в дереве (включая вложенные vendor-навыки).
+
+    Возвращает (total, passed, counter_fail, examples). Дубли имён не проверяются:
+    в бандлах одного апстрима легитимны повторы. Режим отчётный — exit 0."""
+    import collections
+    total = passed = 0
+    counter = collections.Counter()
+    examples = []
+    by_top = collections.defaultdict(lambda: [0, 0])  # top -> [total, passed]
+    for root, dirs, files in os.walk(skills_dir):
+        dirs.sort()
+        if "SKILL.md" not in files:
+            continue
+        md_path = os.path.join(root, "SKILL.md")
+        if os.path.islink(md_path):
+            continue  # симлинк-алиас топового навыка: валидируется по целевому пути
+        dir_name = os.path.basename(root)
+        top = os.path.relpath(root, skills_dir).split(os.sep)[0]
+        md = open(md_path, encoding="utf-8", errors="replace").read()
+        res = validate_skill(md, dir_name)
+        fails = [r for r in res if r[0] == "FAIL"]
+        total += 1
+        by_top[top][0] += 1
+        if fails:
+            for _l, c, _m in fails:
+                counter[c] += 1
+            if len(examples) < 15:
+                examples.append((md_path, ", ".join(c for _l, c, _m in fails)))
+        else:
+            passed += 1
+            by_top[top][1] += 1
+    return total, passed, counter, examples, dict(by_top)
+
+
 def main(argv):
+    if len(argv) > 1 and argv[1] == "--nested-report":
+        skills_dir = argv[2] if len(argv) > 2 else "skills"
+        total, passed, counter, examples, by_top = validate_nested(skills_dir)
+        for path, codes in examples:
+            print(f"FAIL {path}: {codes}")
+        print(f"nested-report: {passed}/{total} PASS ({passed/total:.0%})" if total else "nested-report: пусто")
+        if counter:
+            print("коды ошибок:", ", ".join(f"{c}×{n}" for c, n in counter.most_common()))
+        worst = sorted(((p / t, t, p, name) for name, (t, p) in by_top.items() if t >= 5))
+        if worst:
+            print("худшие бандлы (доля PASS, файлов≥5):")
+            for rate, t, p, name in worst[:8]:
+                print(f"  {name}: {p}/{t} ({rate:.0%})")
+        print("режим отчётный: вложенные vendor-навыки этим гейтом не блокируются")
+        return 0
     if len(argv) > 1 and argv[1] == "--all":
         skills_dir = argv[2] if len(argv) > 2 else "skills"
         root = os.path.dirname(os.path.abspath(skills_dir))

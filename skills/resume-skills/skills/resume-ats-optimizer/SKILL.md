@@ -1,6 +1,13 @@
 ---
-name: Resume ATS Optimizer
-description: Optimize resumes for Applicant Tracking Systems, check ATS compatibility, and analyze keyword match
+name: resume-ats-optimizer
+description: >
+  Optimize resumes for Applicant Tracking Systems, check ATS compatibility,
+  and analyze keyword match. Use when the user asks for resume ats optimizer
+  or mentions resume, ats, optimizer.
+version: 1.0.0
+tags: [resume, ats, optimizer, ai-skill]
+trigger: resume-ats-optimizer, resume, ats, optimizer
+tools: []
 ---
 
 # Resume ATS Optimizer
@@ -317,3 +324,24 @@ After optimization, the resume should:
 - Include all critical keywords 2-4x each
 - Read naturally (not keyword-stuffed)
 - Be ready to submit immediately
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй resume-ats-optimizer.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |

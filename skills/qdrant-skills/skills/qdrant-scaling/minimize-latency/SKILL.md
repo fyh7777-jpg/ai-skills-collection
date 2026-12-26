@@ -1,6 +1,10 @@
 ---
-name: qdrant-minimize-latency
+name: minimize-latency
 description: "Guides Qdrant query latency optimization. Use when someone asks 'search is slow', 'how to reduce latency', 'p99 is too high', 'tail latency', 'single query too slow', 'how to make search faster', or 'latency spikes'."
+version: 1.0.0
+tags: [minimize, latency, ai-skill]
+trigger: minimize-latency, minimize, latency
+tools: []
 ---
 
 # Scaling for Query Latency
@@ -39,3 +43,36 @@ More RAM and faster CPU directly reduce latency. See [Vertical Scaling](../scali
 - Do not run at >90% RAM (cache eviction causes severe latency degradation that can last days)
 - Do not ignore optimizer status during performance debugging
 - Do not scale down RAM without load testing (cache eviction causes days-long latency incidents)
+
+## Как использовать
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+```
+Используй minimize-latency.
+[Опиши задачу и входные данные здесь.]
+```
+
+## Пример
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+### Вход
+```
+Используй minimize-latency.
+Реши задачу в области «minimize latency» по запросу ниже.
+```
+
+### Выход
+Результат строго по назначению выше; перед сдачей — проверка по критериям из раздела «Ограничения».
+
+## Ограничения
+
+<!-- auto-stub: добавлен scripts/fix_skills.py; замените текст на содержательный при доработке навыка -->
+- Работай только внутри назначения выше; задачи вне области — назови и предложи профильный навык (см. `CATALOG.md`), не делай молча.
+- Не выдумывай факты, API и результаты проверок; непроверенное помечай «не проверено».
+- Перед завершением сверь результат с запросом и покажи доказательства проверки.
+
+## Ключевые файлы
+
+| Файл | Назначение |
+|------|-----------|
+| `SKILL.md` | Основная инструкция (этот файл) |
