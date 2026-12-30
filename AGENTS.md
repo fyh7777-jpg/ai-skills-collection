@@ -3,7 +3,7 @@
 Каталог установленных навыков для AI-агента (Claude Code / Claude.ai / совместимых сред).
 Все навыки расположены в `/home/z/my-project/skills/`.
 
-**Всего навыков: 122** | **Категорий: 10** | **Файлов: 13 000+**
+**Всего навыков: 136** | **Категорий: 10** | **Файлов: 20 288 tracked blobs**
 
 ---
 
@@ -29,7 +29,7 @@
 
 ## Ключевые навыки (Tier 1 — Core)
 
-Эти навыки образуют ядро системы и обязательны для любого проекта:
+Это ядро доступных инструментов. Выбирай только нужные навыки по типу и риску задачи; не загружай весь набор автоматически.
 
 | Навык | Роль | Когда |
 |-------|------|-------|
@@ -43,7 +43,7 @@
 | `grill-me` | Валидация | Стресстест идей |
 | `grill-lite` | Выравнивание + минимальный код | Быстрый цикл: вопросы раундами → мини-спека → минимальный дифф |
 
-Подробно про все 122 навыка — в [DEVELOPMENT.md](./DEVELOPMENT.md#карта-навыков-по-категориям).
+Подробно про 136 индексированных навыков (122 основных в ручной классификации + 14 дополнений в catalog.json) — в [DEVELOPMENT.md](./DEVELOPMENT.md#карта-навыков-по-категориям).
 
 ---
 
@@ -416,6 +416,21 @@ GATHER → DECOMPOSE → DEBATE → DELEGATE → EXECUTE → REFLECT → SYNTHES
 ```
 
 ---
+
+## Выбор и установка в Codex
+
+- CLI `skills` требует Node.js 22.20+; проверяй `node -v` перед установкой.
+- Ставь навыки выборочно: по умолчанию в проект, а не глобально. Для Codex используй `-a codex`; для глобальной установки добавляй `-g` только когда нужен доступ во всех проектах.
+- Рекомендуемый компактный набор: `grill-lite` из этой коллекции и точечные Superpowers skills: `test-driven-development`, `systematic-debugging`, `verification-before-completion`, `writing-plans`, `requesting-code-review`.
+- Не устанавливай автоматически все 136 навыков, `using-superpowers` bootstrap или always-on hooks Ponytail. Сначала проверь содержимое, побочные эффекты, хост-совместимость и необходимость.
+- `grill-lite` уже объединяет grilling + минимальный diff + TDD; отдельные `grill-me`/`grill-with-docs` обычно не нужны. Не создавай второй журнал решений поверх существующего Notion/ADR.
+- Для отказа от телеметрии CLI задай `DISABLE_TELEMETRY=1`.
+
+```bash
+# Node.js >= 22.20; из корня нужного проекта
+DISABLE_TELEMETRY=1 npx skills add fyh7777-jpg/ai-skills-collection --skill grill-lite -a codex
+DISABLE_TELEMETRY=1 npx skills add obra/superpowers --skill test-driven-development --skill systematic-debugging --skill verification-before-completion --skill writing-plans --skill requesting-code-review -a codex
+```
 
 ## Как использовать
 
