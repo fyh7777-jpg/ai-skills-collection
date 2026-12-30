@@ -1,12 +1,12 @@
 # AI Skills Collection
 
-> **122 AI agent skills** для chat.a.ai, Claude Code, Cursor, Windsurf, Cline, Gemini CLI и совместимых платформ.
+> **136 indexed AI agent skills** для chat.a.ai, Claude Code, Cursor, Windsurf, Cline, Gemini CLI и совместимых платформ.
 > Единая система с мастер-логикой разработки, quality gates, мульти-агентной оркестрацией и готовыми сценариями.
 > Powered by Z.ai (Zhipu AI) GLM models + multi-provider support.
 > Следует стандарту [Agent Skills Specification](https://agentskills.io/specification).
 
-[![Skills](https://img.shields.io/badge/skills-122-blue)](skills/)
-[![Categories](https://img.shields.io/badge/categories-12-green)](DEVELOPMENT.md)
+[![Skills](https://img.shields.io/badge/skills-136-blue)](skills/)
+[![Categories](https://img.shields.io/badge/categories-10-green)](DEVELOPMENT.md)
 [![Workflows](https://img.shields.io/badge/workflows-10-orange)](WORKFLOWS.md)
 [![License](https://img.shields.io/badge/license-MIT-informational)](LICENSE)
 [![SKILL.md Standard](https://img.shields.io/badge/standard-SKILL.md%20v1.0-purple)](https://agentskills.io/specification)
@@ -17,7 +17,7 @@
 
 ## Что это
 
-Коллекция из **122 навыков (skills)** для AI-агентов, организованных в единую систему агентской разработки. Соответствует **SKILL.md стандарту** (agentskills.io) — работает на chat.a.ai (Z.ai), Claude Code, Cline, Cursor, Windsurf, Roo Code, Kilo Code, Gemini CLI, JetBrains и других SKILL.md-совместимых платформах.
+Коллекция из **136 индексированных навыков (122 основных + 14 дополнений в каталоге 2.1.0)** для AI-агентов, организованных в единую систему агентской разработки. Соответствует **SKILL.md стандарту** (agentskills.io) — работает на chat.a.ai (Z.ai), Claude Code, Cline, Cursor, Windsurf, Roo Code, Kilo Code, Gemini CLI, JetBrains и других SKILL.md-совместимых платформах.
 
 ### Ключевые возможности
 
@@ -42,7 +42,7 @@ cd ai-skills-collection
 # 2. Изучи систему
 cat DEVELOPMENT.md    # Мастер-логика: архитектура, quality gates, пайплайны
 cat WORKFLOWS.md      # 10 готовых сценариев с промптами
-cat AGENTS.md         # Каталог всех 122 навыков
+cat AGENTS.md         # Каталог 136 индексированных навыков
 
 # 3. Установи Playwright (для тестирования)
 cd skills/playwright-skill && npm run setup
@@ -61,7 +61,7 @@ cd skills/playwright-skill && npm run setup
 | **Kilo Code** | Full | AGENTS.md как context file |
 | **Gemini CLI** | Full | SKILL.md стандарт (Google ADK) |
 | **JetBrains** | Full | Skills Manager plugin + SKILL.md |
-| **Codex** (OpenAI) | Full | SKILL.md как system prompt |
+| **Codex** (OpenAI) | Full | Нативные project/global skills через CLI `skills`; выборочная установка по имени |
 | **Любой LLM** | Partial | SKILL.md содержимое как system prompt |
 
 ## Структура
@@ -109,23 +109,23 @@ ai-skills-collection/
 │   ├── claude-seo/            # SEO (25 поднавыков)
 │   ├── email-marketing-bible/ # Email-маркетинг (908 источников)
 │   ├── postiz-agent/          # Публикация в 28+ каналов
-│   └── ... (122 навыка)
+│   └── ... (136 индексированных навыков)
 ```
 
 ## 12 категорий навыков
 
 | Категория | Кол-во | Примеры |
 |-----------|--------|---------|
-| Кодирование и разработка | 29 | `fullstack-dev`, `angular-skills`, `terraform-skill` |
-| Исследование и анализ | 13 | `last30days`, `aminer-academic-search`, `finance` |
+| Кодирование и разработка | 30 | `fullstack-dev`, `angular-skills`, `terraform-skill` |
+| Исследование и анализ | 14 | `last30days`, `aminer-academic-search`, `finance` |
 | Качество и безопасность | 9 | `playwright-skill`, `coderabbit-skills`, `clawmoat` |
 | PM и стратегия | 8 | `orchestrator-agent`, `pm-skills`, `charlie-cfo` |
 | Контент и письмо | 9 | `beautiful-prose`, `blog-writer`, `translate-book` |
-| Документы и визуализация | 8 | `docx`, `pdf`, `ppt`, `xlsx`, `charts` |
+| Документы и визуализация | 10 | `docx`, `pdf`, `ppt`, `xlsx`, `charts` |
 | Маркетинг и коммуникация | 15 | `claude-seo`, `email-marketing-bible`, `postiz-agent` |
-| Медиа и генерация | 10 | `image-generation`, `video-generation`, `ASR`, `TTS` |
-| Meta-навыки | 16 | `superpowers`, `spec-kit`, `handoff`, `claude-memory` |
-| Инфраструктура и интеграции | 5 | `mem0`, `mcp-servers`, `browser-use`, `agno-framework` |
+| Медиа и генерация | 13 | `image-generation`, `video-generation`, `ASR`, `TTS` |
+| Meta-навыки | 21 | `superpowers`, `spec-kit`, `handoff`, `claude-memory` |
+| Инфраструктура и интеграции | 7 | `mem0`, `mcp-servers`, `browser-use`, `agno-framework` |
 
 Полная карта — в [DEVELOPMENT.md](DEVELOPMENT.md#карта-навыков-по-категориям).
 
