@@ -6,7 +6,7 @@
 > Следует стандарту [Agent Skills Specification](https://agentskills.io/specification).
 
 [![Skills](https://img.shields.io/badge/skills-136-blue)](skills/)
-[![Categories](https://img.shields.io/badge/categories-12-green)](DEVELOPMENT.md)
+[![Categories](https://img.shields.io/badge/categories-10-green)](DEVELOPMENT.md)
 [![Workflows](https://img.shields.io/badge/workflows-10-orange)](WORKFLOWS.md)
 [![License](https://img.shields.io/badge/license-MIT-informational)](LICENSE)
 [![SKILL.md Standard](https://img.shields.io/badge/standard-SKILL.md%20v1.0-purple)](https://agentskills.io/specification)
@@ -116,16 +116,16 @@ ai-skills-collection/
 
 | Категория | Кол-во | Примеры |
 |-----------|--------|---------|
-| Кодирование и разработка | 29 | `fullstack-dev`, `angular-skills`, `terraform-skill` |
-| Исследование и анализ | 13 | `last30days`, `aminer-academic-search`, `finance` |
+| Кодирование и разработка | 30 | `fullstack-dev`, `angular-skills`, `terraform-skill` |
+| Исследование и анализ | 14 | `last30days`, `aminer-academic-search`, `finance` |
 | Качество и безопасность | 9 | `playwright-skill`, `coderabbit-skills`, `clawmoat` |
 | PM и стратегия | 8 | `orchestrator-agent`, `pm-skills`, `charlie-cfo` |
 | Контент и письмо | 9 | `beautiful-prose`, `blog-writer`, `translate-book` |
-| Документы и визуализация | 8 | `docx`, `pdf`, `ppt`, `xlsx`, `charts` |
+| Документы и визуализация | 10 | `docx`, `pdf`, `ppt`, `xlsx`, `charts` |
 | Маркетинг и коммуникация | 15 | `claude-seo`, `email-marketing-bible`, `postiz-agent` |
-| Медиа и генерация | 10 | `image-generation`, `video-generation`, `ASR`, `TTS` |
-| Meta-навыки | 16 | `superpowers`, `spec-kit`, `handoff`, `claude-memory` |
-| Инфраструктура и интеграции | 5 | `mem0`, `mcp-servers`, `browser-use`, `agno-framework` |
+| Медиа и генерация | 13 | `image-generation`, `video-generation`, `ASR`, `TTS` |
+| Meta-навыки | 21 | `superpowers`, `spec-kit`, `handoff`, `claude-memory` |
+| Инфраструктура и интеграции | 7 | `mem0`, `mcp-servers`, `browser-use`, `agno-framework` |
 
 Полная карта — в [DEVELOPMENT.md](DEVELOPMENT.md#карта-навыков-по-категориям).
 
