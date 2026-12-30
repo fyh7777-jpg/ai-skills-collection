@@ -61,7 +61,7 @@ cd skills/playwright-skill && npm run setup
 | **Kilo Code** | Full | AGENTS.md как context file |
 | **Gemini CLI** | Full | SKILL.md стандарт (Google ADK) |
 | **JetBrains** | Full | Skills Manager plugin + SKILL.md |
-| **Codex** (OpenAI) | Full | SKILL.md как system prompt |
+| **Codex** (OpenAI) | Full | Нативные project/global skills через CLI `skills`; выборочная установка по имени |
 | **Любой LLM** | Partial | SKILL.md содержимое как system prompt |
 
 ## Структура
@@ -109,7 +109,7 @@ ai-skills-collection/
 │   ├── claude-seo/            # SEO (25 поднавыков)
 │   ├── email-marketing-bible/ # Email-маркетинг (908 источников)
 │   ├── postiz-agent/          # Публикация в 28+ каналов
-│   └── ... (122 навыка)
+│   └── ... (136 индексированных навыков)
 ```
 
 ## 12 категорий навыков
