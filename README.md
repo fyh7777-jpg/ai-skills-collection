@@ -1,11 +1,11 @@
 # AI Skills Collection
 
-> **122 AI agent skills** для chat.a.ai, Claude Code, Cursor, Windsurf, Cline, Gemini CLI и совместимых платформ.
+> **136 indexed AI agent skills** для chat.a.ai, Claude Code, Cursor, Windsurf, Cline, Gemini CLI и совместимых платформ.
 > Единая система с мастер-логикой разработки, quality gates, мульти-агентной оркестрацией и готовыми сценариями.
 > Powered by Z.ai (Zhipu AI) GLM models + multi-provider support.
 > Следует стандарту [Agent Skills Specification](https://agentskills.io/specification).
 
-[![Skills](https://img.shields.io/badge/skills-122-blue)](skills/)
+[![Skills](https://img.shields.io/badge/skills-136-blue)](skills/)
 [![Categories](https://img.shields.io/badge/categories-12-green)](DEVELOPMENT.md)
 [![Workflows](https://img.shields.io/badge/workflows-10-orange)](WORKFLOWS.md)
 [![License](https://img.shields.io/badge/license-MIT-informational)](LICENSE)
@@ -17,7 +17,7 @@
 
 ## Что это
 
-Коллекция из **122 навыков (skills)** для AI-агентов, организованных в единую систему агентской разработки. Соответствует **SKILL.md стандарту** (agentskills.io) — работает на chat.a.ai (Z.ai), Claude Code, Cline, Cursor, Windsurf, Roo Code, Kilo Code, Gemini CLI, JetBrains и других SKILL.md-совместимых платформах.
+Коллекция из **136 индексированных навыков (122 основных + 14 дополнений в каталоге 2.1.0)** для AI-агентов, организованных в единую систему агентской разработки. Соответствует **SKILL.md стандарту** (agentskills.io) — работает на chat.a.ai (Z.ai), Claude Code, Cline, Cursor, Windsurf, Roo Code, Kilo Code, Gemini CLI, JetBrains и других SKILL.md-совместимых платформах.
 
 ### Ключевые возможности
 
@@ -42,7 +42,7 @@ cd ai-skills-collection
 # 2. Изучи систему
 cat DEVELOPMENT.md    # Мастер-логика: архитектура, quality gates, пайплайны
 cat WORKFLOWS.md      # 10 готовых сценариев с промптами
-cat AGENTS.md         # Каталог всех 122 навыков
+cat AGENTS.md         # Каталог 136 индексированных навыков
 
 # 3. Установи Playwright (для тестирования)
 cd skills/playwright-skill && npm run setup
